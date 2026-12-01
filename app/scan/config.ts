@@ -186,8 +186,8 @@ export const SOURCES: SourceConfig[] = [
   { key: "ndrc", name: "发改委 NDRC", kind: "html", url: "https://www.ndrc.gov.cn", layer: "S0", pillar: "geopolitics", enabled: true, cooldownDays: 7, slow: true, note: "规划与补贴细则，待接入" },
   { key: "mfa", name: "外交部 MFA", kind: "html", url: "https://www.mfa.gov.cn", layer: "S0", pillar: "geopolitics", enabled: true, cooldownDays: 7, slow: true, note: "元首外交成果文件/发言人表态兜底（首页 zyxw/wjbzhd/fyrbt/wjdt/wjbxw 栏目），解析已接入" },
   { key: "govcn", name: "国务院（中国政府网）", kind: "html", url: "https://www.gov.cn", layer: "S0", pillar: "geopolitics", enabled: true, cooldownDays: 7, slow: true, note: "政策文件库与官方解读，待接入" },
-  { key: "gta", name: "Global Trade Alert", kind: "firecrawl", url: "https://www.globaltradealert.org/", layer: "S1", pillar: "geopolitics", enabled: true, note: "Firecrawl 实验：Angular SPA" },
-  { key: "xinhua", name: "新华社（新华网）", kind: "firecrawl", url: "https://www.news.cn/energy/", layer: "S0", pillar: "geopolitics", enabled: true, fcUrlPattern: "\\d{8}", fcMaxAgeDays: 90, note: "Firecrawl 实验：403 已解锁；URL 日期段过滤导航 + 90 天时效" },
+  { key: "gta", name: "Global Trade Alert", kind: "firecrawl", url: "https://www.globaltradealert.org/", layer: "S1", pillar: "geopolitics", enabled: true, fcUrlPattern: "/(?:state-act|threads|blog)/", note: "Firecrawl 实验：Angular SPA；URL 只留 state-act/threads/blog 三类正文，丢掉 activity-tracker/notifications/mcp 等导航页" },
+  { key: "xinhua", name: "新华社（新华网）", kind: "firecrawl", url: "https://www.news.cn/energy/", layer: "S0", pillar: "geopolitics", enabled: true, fcUrlPattern: "\\d{8}", fcMaxAgeDays: 90, filterKeywords: [...BATTERY_KEYWORDS, "充电基础设施"], note: "Firecrawl 实验：403 已解锁；URL 日期段过滤导航 + 90 天时效；能源频道大半是光伏/城市更新/央企活动，按电池关键词闸门过滤" },
 
   /* ---------- ③ 市场信号 ---------- */
   { key: "em-quotes", name: "东方财富行情快照", kind: "em-quotes", url: "https://push2.eastmoney.com/api/qt/ulist.np/get", layer: "S1", pillar: "markets", enabled: true, note: "EM_WATCHLIST 行情快照（免费 JSON，无需密钥）；id 带扫描日期，每周扫描均算新增；summary 含环比上次扫描；CATL/BYD 附 H/A 溢价条目（HKD→CNY 用离岸价 133.HKDCNH）" },

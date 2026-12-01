@@ -337,6 +337,32 @@ function dateFromUrl(url: string): Date | null {
   return null
 }
 
+/** 清理 Firecrawl 链接文本：去加粗标记、行尾硬换行反斜杠与多余空白。
+ * GTA 等站点的卡片在 markdown 里长这样：`**标题** \\\n\\\n地区: 措施`，直接入库标题会带残渣。 */
+function cleanLinkText(raw: string): string {
+  return raw
+    .replace(/\*\*/g, "")
+    .replace(/\\+(?=\s|$)/g, "")
+    .replace(/\s+/g, " ")
+    .trim()
+}
+
+/** GTA 卡片标题以 “Announced: 19 Nov 2026” 开头（也有 Prolonged/Implemented 等动词）：
+ * 日期抽出来做 publishedAt，标题只留措施本身。 */
+function splitAnnouncedDate(text: string): { title: string; date: Date | null } {
+  const m =
+    /^(?:announced|prolonged|implemented|in force|removed|terminated|expired)\s*:\s*(\d{1,2})\s+([A-Za-z]{3})[a-z]*\.?\s+(\d{4})\s+/i.exec(
+      text
+    )
+  if (!m) return { title: text, date: null }
+  const months = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+  const month = months.indexOf(m[2].toLowerCase())
+  if (month < 0) return { title: text, date: null }
+  const date = new Date(Date.UTC(Number(m[3]), month, Number(m[1])))
+  if (isNaN(date.getTime())) return { title: text, date: null }
+  return { title: text.slice(m[0].length).trim(), date }
+}
+
 /** 内容红线时效门禁：URL 可解析日期且超过 fcMaxAgeDays 天 → 丢弃（无法解析日期的条目不拦）。 */
 function withinMaxAge(src: SourceConfig, url: string): boolean {
   if (!src.fcMaxAgeDays) return true
@@ -365,8 +391,9 @@ async function fcScrape(src: SourceConfig): Promise<ScannedItem[]> {
   const seen = new Set<string>()
   let m: RegExpExecArray | null
   while ((m = linkRe.exec(md)) !== null) {
-    const text = m[1].trim()
+    const text = cleanLinkText(m[1])
     const url = m[2].trim()
+    if (text.length < 4) continue
     if (!/^https?:\/\//i.test(url)) continue
     if (seen.has(url)) continue
     seen.add(url)
@@ -374,10 +401,12 @@ async function fcScrape(src: SourceConfig): Promise<ScannedItem[]> {
     if (src.fcUrlPattern && !new RegExp(src.fcUrlPattern).test(url)) continue
     if (!withinMaxAge(src, url)) continue
     if (!isArticleLike(url, text)) continue
-    const pub = dateFromUrl(url)
+    const announced = splitAnnouncedDate(text)
+    if (announced.title.length < 4) continue
+    const pub = announced.date ?? dateFromUrl(url)
     items.push({
       id: hashUrl(url),
-      title: text,
+      title: announced.title,
       url,
       source: src.key,
       layer: src.layer,
