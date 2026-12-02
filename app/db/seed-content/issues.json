@@ -1706,5 +1706,78 @@
         "date": "2026-11-04"
       }
     ]
-  }
+  },
+{
+  "number": 65,
+  "slug": "cell-tariff-inverter-list",
+  "title": "A 20% Tariff on the Cell, a Short List for the Inverter",
+  "dek": "USTR proposes up to 20% on Chinese goods outside its annexes, and the only lithium-ion line in Annex A is limited to aircraft. Seven days earlier, the FCC's list named seven conditionally approved inverter vendors, none of them Chinese.",
+  "publishedAt": "2026-12-03T06:00:00Z",
+  "isFree": false,
+  "pillars": [
+    "geopolitics",
+    "markets"
+  ],
+  "readingMinutes": 7,
+  "coverAsset": "/cover-065.svg",
+  "contentFile": "issue-065.md",
+  "highlights": [
+    {
+      "tag": "geopolitics",
+      "text": "USTR proposes up to 20% on Chinese goods outside its annexes. HTS 8507.60.00 sits in Annex A only for civil aircraft, so EV and storage cells are not in the 10% bracket."
+    },
+    {
+      "tag": "geopolitics",
+      "text": "Written comments close on 5 January 2027; the hearing opens on 25 January, two weeks after the Kuala Lumpur arrangement that set the current 20% rate expires."
+    },
+    {
+      "tag": "markets",
+      "text": "The FCC's 18 November attachment names seven inverter vendors approved between 9 October and 6 November, by model or series. None is Chinese, and the domestic-content test is 65% through 2028 and 75% from 2029."
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "Office of the United States Trade Representative",
+      "title": "Notice of Determination and Request for Comments: Section 301 investigation into structural excess capacity (China)",
+      "url": "https://ricardo-dashboard.s3.eu-west-1.amazonaws.com/reports/s301_excess_capacity_2026/261125-s301-excess-capacity-tariff-notice-china.pdf",
+      "date": "2026-11-25"
+    },
+    {
+      "outlet": "Global Trade Alert",
+      "title": "Section 301 Excess Capacity: The Proposed Rates, the Alternatives and the Exemptions, Economy by Economy",
+      "url": "https://globaltradealert.org/blog/section-301-excess-capacity-proposals-overview",
+      "date": "2026-11-25"
+    },
+    {
+      "outlet": "Gateway Lines",
+      "title": "Housed lithium-ion battery systems from China: 40.9% import duty (HTS 8507.60.00.30)",
+      "url": "https://tariff.gatewaylines.cn/examples/housed-lithium-ion-battery-systems-8507-60-00-30-from-china",
+      "date": "2026-12-02"
+    },
+    {
+      "outlet": "中国储能网",
+      "title": "美国逆变器禁令新变化！中国光储企业如何守住订单和新品？",
+      "url": "https://www.escn.com.cn/news/show-2342158.html",
+      "date": "2026-11-30"
+    },
+    {
+      "outlet": "Reuters",
+      "title": "US proposes new tariffs on 14 trading partners to fight excess factory capacity",
+      "url": "https://www.reuters.com/world/china/us-proposes-new-tariffs-14-trading-partners-fight-excess-factory-capacity-2026-11-25/",
+      "date": "2026-11-25"
+    },
+    {
+      "outlet": "Cooley",
+      "title": "Foreign-Produced Power Inverters and Advanced Robotic Devices Added to FCC Covered List",
+      "url": "https://www.cooley.com/news/insight/2026/2026-07-31-foreign-produced-power-inverters-and-advanced-robotic-devices-added-to-fcc-covered-list",
+      "date": "2026-07-31"
+    },
+    {
+      "outlet": "中关村储能产业技术联盟（CNESA）",
+      "title": "美国逆变器禁令，7 家拿到豁免",
+      "url": "https://www.cnesa.org/information/detail/?column_id=2&id=8846",
+      "date": "2026-11-26"
+    }
+  ]
+}
 ]

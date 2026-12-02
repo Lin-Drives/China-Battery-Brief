@@ -1,0 +1,77 @@
+{
+  "issue": 65,
+  "note": "L2 claim ledger for No.065. Unit-bearing numbers in the draft: the 500MW DC-side system, HiTHIUM's 10GWh assembly plant, EVE-Fluence 16GWh committed for 2027 and 190GWh reserved, and Deye's 3GW Malaysian inverter line. Percentages and HTS line counts are not unit-matched by the checker.",
+  "claims": [
+    {
+      "id": "c-estorage-gw",
+      "value": 0.5,
+      "unit": "GW",
+      "basis": "阿特斯 e-STORAGE 为美国大型公用事业客户供应的直流侧系统功率",
+      "asOf": "2026-03",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2342158.html",
+      "quote": "供应500MW／2493MWh直流侧储能系统",
+      "note": "正文只写 500MW 功率，MWh 数值留在脚注"
+    },
+    {
+      "id": "c-hithium-gwh",
+      "value": 10,
+      "unit": "GWh",
+      "basis": "海辰得州梅斯基特工厂模组与系统装配年产能",
+      "asOf": "2025-08",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2342158.html",
+      "quote": "建成年产能10GWh的电池模组和储能系统装配工厂"
+    },
+    {
+      "id": "c-eve-2027-gwh",
+      "value": 16,
+      "unit": "GWh",
+      "basis": "亿纬动力与 Fluence 框架协议 2027 年承诺采购量",
+      "asOf": "2026-09",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2342158.html",
+      "quote": "2027年承诺采购量为16GWh"
+    },
+    {
+      "id": "c-eve-reserve-gwh",
+      "value": 190,
+      "unit": "GWh",
+      "basis": "同一框架协议随后四年预留产能",
+      "asOf": "2026-09",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2342158.html",
+      "quote": "随后四年预留190GWh产能"
+    },
+    {
+      "id": "c-deye-gw",
+      "value": 3,
+      "unit": "GW",
+      "basis": "德业马来西亚基地规划组串式及储能式逆变器年产能",
+      "asOf": "2027-01",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2342158.html",
+      "quote": "当地规划年产3GW组串式及储能式逆变器"
+    },
+    {
+      "id": "t-domestic-65",
+      "value": 65,
+      "unit": "%",
+      "basis": "FCC 本土最终产品门槛，2024—2028 年交付",
+      "asOf": "2024-2028",
+      "kind": "threshold",
+      "from": [],
+      "note": "百分比阈值，由脚注 [^6][^7] 支撑，不进单位校验"
+    },
+    {
+      "id": "t-domestic-75",
+      "value": 75,
+      "unit": "%",
+      "basis": "FCC 本土最终产品门槛，2029 年起交付",
+      "asOf": "2029-",
+      "kind": "threshold",
+      "from": [],
+      "note": "百分比阈值，由脚注 [^6][^7] 支撑"
+    }
+  ]
+}

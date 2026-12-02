@@ -1,0 +1,41 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="封面 065 — 电芯加 20% 关税，逆变器七家有条件获批">
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="1.1" fill="#1B2A33"/>
+    </pattern>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C9F24B" stop-opacity="0.08"/>
+      <stop offset="0.6" stop-color="#C9F24B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#0C1017"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+
+  <text x="796" y="196" text-anchor="end" font-family="Georgia,serif" font-size="168" fill="#C9F24B" opacity="0.06">065</text>
+
+  <g stroke="#C9F24B" stroke-width="2" opacity="0.85">
+    <path d="M18 44 V26 a8 8 0 0 1 8 -8 H44" fill="none"/>
+    <path d="M782 44 V26 a8 8 0 0 0 -8 -8 H756" fill="none"/>
+    <path d="M18 556 V574 a8 8 0 0 0 8 8 H44" fill="none"/>
+    <path d="M782 556 V574 a8 8 0 0 1 -8 8 H756" fill="none"/>
+  </g>
+
+  <text x="48" y="52" font-family="Courier,monospace" font-size="13" letter-spacing="4" fill="#8E97A8">CHINA BATTERY BRIEF</text>
+  <text x="752" y="52" text-anchor="end" font-family="Courier,monospace" font-size="13" letter-spacing="2" fill="#C9F24B">第 065 期 · 周四 06:00 UTC</text>
+  <line x1="48" y1="72" x2="752" y2="72" stroke="#1B2A33" stroke-width="1"/>
+
+  <text x="48" y="140" font-family="Courier,monospace" font-size="13" letter-spacing="3" fill="#F0A832">关税 · 逆变器准入</text>
+
+  <text x="48" y="262" font-family="Georgia,serif" font-size="58" fill="#F4F0E6">电芯加 20% 关税</text>
+  <text x="48" y="340" font-family="Georgia,serif" font-size="52" fill="#C9F24B">逆变器七家有条件获批</text>
+
+  <text x="48" y="404" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8E97A8">14 份公告、2,121 项税目、7 家供应商</text>
+
+  <line x1="48" y1="440" x2="752" y2="440" stroke="#1B2A33" stroke-width="1"/>
+  <text x="48" y="468" font-family="Courier,monospace" font-size="12" letter-spacing="1.5" fill="#5C6675">HS 8507.60.00 · HS 8504.40.95</text>
+  <text x="48" y="498" font-family="Courier,monospace" font-size="13" letter-spacing="1" fill="#5ADFC3">整柜储能现行关税 40.9%</text>
+  <text x="48" y="522" font-family="Courier,monospace" font-size="13" letter-spacing="1" fill="#C9F24B">拟加 20%：48.4% 或 60.9%</text>
+  <text x="48" y="546" font-family="Courier,monospace" font-size="13" letter-spacing="1" fill="#8E97A8">本土零部件门槛 65%（2029 年起 75%）</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 065 — a cell pays a tariff, an inverter needs an authorisation">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0 H0 V30" fill="none" stroke="#1B2A33" stroke-width="1"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#C9F24B" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="#0C1017"/>
+  <rect width="1200" height="675" fill="url(#grid)" opacity="0.55"/>
+
+  <text x="48" y="56" font-family="Courier,monospace" font-size="13" letter-spacing="3" fill="#8E97A8">FIGURE 01 · TWO GATES, ONE GOOD</text>
+  <text x="48" y="110" font-family="Georgia,serif" font-size="34" fill="#F4F0E6">The cell pays a rate. The inverter needs a permission.</text>
+  <line x1="48" y1="136" x2="1152" y2="136" stroke="#1B2A33"/>
+
+  <!-- LEFT: CELL -->
+  <text x="48" y="186" font-family="Courier,monospace" font-size="13" letter-spacing="2" fill="#F0A832">THE CELL · HTS 8507.60.00</text>
+  <text x="48" y="214" font-family="Courier,monospace" font-size="12" fill="#5C6675">DUTY TODAY, THEN THE PROPOSED 20%</text>
+
+  <!-- stacked bar: total scale 0..65% across 560px => 8.6px per % -->
+  <g transform="translate(48,246)">
+    <rect x="0" y="0" width="29" height="64" fill="#5C6675"/>
+    <rect x="29" y="0" width="215" height="64" fill="#F0A832"/>
+    <rect x="244" y="0" width="108" height="64" fill="#8E97A8"/>
+    <rect x="352" y="0" width="112" height="64" fill="#0C1017" stroke="#C9F24B" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <rect x="352" y="0" width="112" height="64" fill="url(#hatch)" opacity="0.25"/>
+
+    <text x="14" y="38" text-anchor="middle" font-family="Courier,monospace" font-size="14" fill="#0C1017">3.4</text>
+    <text x="136" y="38" text-anchor="middle" font-family="Courier,monospace" font-size="16" fill="#0C1017">25</text>
+    <text x="298" y="38" text-anchor="middle" font-family="Courier,monospace" font-size="14" fill="#0C1017">12.5</text>
+    <text x="408" y="38" text-anchor="middle" font-family="Courier,monospace" font-size="14" fill="#C9F24B">+20</text>
+
+    <text x="0" y="88" font-family="Courier,monospace" font-size="11" fill="#8E97A8">MFN</text>
+    <text x="29" y="88" font-family="Courier,monospace" font-size="11" fill="#8E97A8">SECTION 301</text>
+    <text x="244" y="88" font-family="Courier,monospace" font-size="11" fill="#8E97A8">FORCED LABOUR</text>
+    <text x="352" y="88" font-family="Courier,monospace" font-size="11" fill="#C9F24B">PROPOSED</text>
+  </g>
+
+  <text x="48" y="380" font-family="Georgia,serif" font-size="26" fill="#F4F0E6">40.9% today</text>
+  <text x="48" y="412" font-family="Courier,monospace" font-size="12" fill="#C9F24B">48.4% IF THE 20% ABSORBS 12.5 · 60.9% IF IT STACKS</text>
+  <text x="48" y="446" font-family="Courier,monospace" font-size="11" fill="#8E97A8">ANNEX A: 2,121 LINES AT 10%, AIRCRAFT ONLY FOR 8507.60.00</text>
+  <text x="48" y="466" font-family="Courier,monospace" font-size="11" fill="#8E97A8">ANNEX B: 77 LINES EXEMPT · NO 232 CARVE-OUT</text>
+
+  <line x1="600" y1="170" x2="600" y2="560" stroke="#1B2A33"/>
+
+  <!-- RIGHT: INVERTER -->
+  <text x="648" y="186" font-family="Courier,monospace" font-size="13" letter-spacing="2" fill="#5ADFC3">THE INVERTER · HTS 8504.40.95</text>
+  <text x="648" y="214" font-family="Courier,monospace" font-size="12" fill="#5C6675">COVERED LIST, 28 JULY 2026</text>
+
+  <!-- gate -->
+  <g stroke="#5ADFC3" stroke-width="2" fill="none">
+    <path d="M660 250 V470 H860 V250"/>
+  </g>
+  <g stroke="#5ADFC3" stroke-width="1" opacity="0.5">
+    <line x1="700" y1="250" x2="700" y2="300"/>
+    <line x1="760" y1="250" x2="760" y2="300"/>
+    <line x1="820" y1="250" x2="820" y2="300"/>
+  </g>
+  <text x="760" y="356" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="#C9F24B">7</text>
+  <text x="760" y="386" text-anchor="middle" font-family="Courier,monospace" font-size="11" fill="#8E97A8">VENDORS APPROVED</text>
+  <text x="760" y="428" text-anchor="middle" font-family="Courier,monospace" font-size="12" fill="#F0A832">0 CHINESE</text>
+  <text x="760" y="452" text-anchor="middle" font-family="Courier,monospace" font-size="10" fill="#5C6675">9 OCT — 6 NOV 2026</text>
+
+  <text x="896" y="262" font-family="Courier,monospace" font-size="11" fill="#8E97A8">EXEMPT IF:</text>
+  <text x="896" y="288" font-family="Courier,monospace" font-size="12" fill="#F4F0E6">45X CREDIT</text>
+  <text x="896" y="314" font-family="Courier,monospace" font-size="12" fill="#F4F0E6">65% DOMESTIC</text>
+  <text x="896" y="334" font-family="Courier,monospace" font-size="11" fill="#5C6675">CONTENT, 2024–28</text>
+  <text x="896" y="360" font-family="Courier,monospace" font-size="12" fill="#F4F0E6">75% FROM 2029</text>
+
+  <text x="648" y="520" font-family="Courier,monospace" font-size="11" fill="#8E97A8">NEW AUTHORISATION REQUIRED · EXISTING GRANTS SURVIVE</text>
+  <text x="648" y="540" font-family="Courier,monospace" font-size="11" fill="#8E97A8">MODEL OR SERIES LEVEL, NOT COMPANY LEVEL</text>
+
+  <text x="48" y="626" font-family="Courier,monospace" font-size="11" fill="#5C6675">SOURCES: USTR NOTICE 25 NOV 2026 · FCC DA 26-1243 · GATEWAY LINES, 2 DEC 2026</text>
+</svg>
