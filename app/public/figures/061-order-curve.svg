@@ -25,11 +25,11 @@
     <line x1="150" y1="560" x2="1080" y2="560"/>
   </g>
   <g font-family="Courier,monospace" font-size="13" fill="#5C6675" text-anchor="end">
-    <text x="132" y="185">320</text>
-    <text x="132" y="280">240</text>
-    <text x="132" y="375">160</text>
-    <text x="132" y="470">80</text>
-    <text x="132" y="565">0</text>
+    <text x="132" y="185" font-family="Georgia,serif">320</text>
+    <text x="132" y="280" font-family="Georgia,serif">240</text>
+    <text x="132" y="375" font-family="Georgia,serif">160</text>
+    <text x="132" y="470" font-family="Georgia,serif">80</text>
+    <text x="132" y="565" font-family="Georgia,serif">0</text>
   </g>
 
   <rect x="190" y="426" width="150" height="134" fill="#2F6E77"/>

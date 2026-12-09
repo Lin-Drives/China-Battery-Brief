@@ -23,17 +23,17 @@
 
   <!-- panel A: PPM -->
   <rect x="48" y="192" width="356" height="168" fill="#0F141C" stroke="#2A3640" stroke-width="1"/>
-  <text x="74" y="228" font-family="Courier,monospace" font-size="20" font-weight="bold" letter-spacing="2" fill="#8E97A8">PPM</text>
+  <text x="74" y="228" font-family="Courier,monospace" font-size="20" letter-spacing="2" fill="#8E97A8">PPM</text>
   <text x="74" y="250" font-family="Courier,monospace" font-size="13" letter-spacing="1" fill="#8E97A8">parts per million</text>
   <text x="74" y="302" font-family="Courier,monospace" font-size="29" fill="#F4F0E6">1 in 1,000,000</text>
   <text x="74" y="334" font-family="Courier,monospace" font-size="13" letter-spacing="0.5" fill="#8E97A8">long-standing industry high bar</text>
 
   <!-- gap -->
-  <text x="450" y="290" text-anchor="middle" font-family="Courier,monospace" font-size="26" font-weight="bold" fill="#C9F24B">×1000</text>
+  <text x="450" y="290" text-anchor="middle" font-family="Courier,monospace" font-size="26" fill="#C9F24B">×1000</text>
 
   <!-- panel B: PPB -->
   <rect x="496" y="192" width="356" height="168" fill="#0F141C" stroke="#C9F24B" stroke-width="1.5"/>
-  <text x="522" y="228" font-family="Courier,monospace" font-size="20" font-weight="bold" letter-spacing="2" fill="#C9F24B">PPB</text>
+  <text x="522" y="228" font-family="Courier,monospace" font-size="20" letter-spacing="2" fill="#C9F24B">PPB</text>
   <text x="522" y="250" font-family="Courier,monospace" font-size="13" letter-spacing="1" fill="#8E97A8">parts per billion</text>
   <text x="522" y="302" font-family="Courier,monospace" font-size="26" fill="#F4F0E6">1 in 1,000,000,000</text>
   <text x="522" y="334" font-family="Courier,monospace" font-size="13" letter-spacing="0.5" fill="#8E97A8">2030 target — leading firms only</text>

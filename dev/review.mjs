@@ -682,6 +682,91 @@ function checkCoverFonts() {
   return issues;
 }
 
+/** Figure SVG typography (AGENTS.md 正文插图): a 1200x675 figure renders at about
+ *  712px in the reader column, so anything under 18px in SVG units lands under
+ *  11px on screen. Same three font stacks as the covers; source lines may be 16. */
+const FIG_MIN_SIZE = 18;
+const FIG_SOURCE_SIZE = 16;
+
+function checkFigureType() {
+  const dir = path.join(ROOT, "app", "public", "figures");
+  const issues = [];
+  // Figures shipped before the size rule are listed here; they are still held to the
+  // font rules, but their type sizes wait for a redesign pass.
+  let legacySize = new Set();
+  try {
+    const legacyFile = path.join(ROOT, "dev", "figures-legacy.json");
+    if (fs.existsSync(legacyFile)) legacySize = new Set(JSON.parse(fs.readFileSync(legacyFile, "utf8")).files || []);
+  } catch {
+    /* ignore a malformed allowlist */
+  }
+  let legacyCount = 0;
+  const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => /\.svg$/.test(f)).sort() : [];
+  const attr = (attrs, name) => (attrs.match(new RegExp(name + '="([^"]*)"')) || [])[1];
+  for (const name of files) {
+    const isZh = /-zh\.svg$/.test(name);
+    const svg = fs.readFileSync(path.join(dir, name), "utf8");
+    if (/font-weight=/.test(svg)) {
+      issues.push({ rule: "L1.figtype", level: "fail", text: name, detail: "插图不用 font-weight，粗细靠字号与颜色区分" });
+    }
+    const tagRe = /<(\/)?(g|text)\b([^>]*)>/g;
+    const stack = [];
+    let fam = null;
+    let size = null;
+    let m;
+    while ((m = tagRe.exec(svg))) {
+      const closing = !!m[1];
+      const tag = m[2];
+      if (tag === "g") {
+        if (closing) {
+          const prev = stack.pop() || {};
+          fam = prev.fam ?? null;
+          size = prev.size ?? null;
+        } else {
+          stack.push({ fam, size });
+          fam = attr(m[3], "font-family") ?? fam;
+          const sz = attr(m[3], "font-size");
+          size = sz ? Number(sz) : size;
+        }
+        continue;
+      }
+      if (closing) continue;
+      const endIdx = svg.indexOf("</text>", tagRe.lastIndex);
+      const body = svg.slice(tagRe.lastIndex, endIdx === -1 ? undefined : endIdx).replace(/<[^>]+>/g, "").trim();
+      if (endIdx !== -1) tagRe.lastIndex = endIdx + "</text>".length;
+      const f = attr(m[3], "font-family") ?? fam;
+      const sz = Number(attr(m[3], "font-size") ?? size ?? 0);
+      const label = name + (body ? " · " + body.slice(0, 24) : "");
+      const isSourceLine = /^(sources?:|来源[:：])/i.test(body);
+      const minSize = isSourceLine ? FIG_SOURCE_SIZE : FIG_MIN_SIZE;
+      if (!sz) {
+        issues.push({ rule: "L1.figtype", level: "fail", text: label, detail: "缺 font-size" });
+      } else if (sz < minSize) {
+        if (legacySize.has(name)) legacyCount += 1;
+        else issues.push({ rule: "L1.figtype", level: "fail", text: label, detail: "字号 " + sz + "px 太小（下限 " + minSize + "；1200 宽的图在正文里只显示约 712px）" });
+      }
+      if (!f) {
+        issues.push({ rule: "L1.figtype", level: "fail", text: label, detail: "缺 font-family" });
+        continue;
+      }
+      if (!Object.values(COVER_FONTS).includes(f)) {
+        issues.push({ rule: "L1.figtype", level: "fail", text: label, detail: "字体不在白名单：" + f });
+        continue;
+      }
+      if (CJK_CHAR.test(body) && f !== COVER_FONTS.zh) {
+        issues.push({ rule: "L1.figtype", level: "fail", text: label, detail: "中文必须用 'Noto Serif SC','Songti SC',Georgia,serif，否则回退到系统字体" });
+      }
+      if (!isZh && f === COVER_FONTS.zh) {
+        issues.push({ rule: "L1.figtype", level: "fail", text: label, detail: "英文插图不写中文字体栈" });
+      }
+    }
+  }
+  if (legacyCount) {
+    issues.push({ rule: "L1.figtype", level: "warn", text: legacySize.size + " 张遗留插图", detail: legacyCount + " 处字号仍低于下限，改版时放大并移出 dev/figures-legacy.json" });
+  }
+  return issues;
+}
+
 // ---- runner -------------------------------------------------------------
 
 function reviewFile(file) {
@@ -765,6 +850,21 @@ if (args[0] === "--fixtures") {
 }
 const asJson = args.includes("--json");
 const files = args.filter(a => !a.startsWith("--"));
+if (args.includes("--figures")) {
+  const found = checkFigureType();
+  if (!found.length) {
+    console.log("figures ok — 字号与字体合规");
+    process.exit(0);
+  }
+  const fails = found.filter(i => i.level === "fail");
+  for (const i of found) console.log((i.level === "fail" ? "  FAIL " : "  warn ") + i.rule + " " + i.text + " — " + i.detail);
+  if (!fails.length) {
+    console.log("\nfigures ok — 新图合规，遗留图仅剩字号待改版");
+    process.exit(0);
+  }
+  console.log("\n" + fails.length + " 处插图问题");
+  process.exit(1);
+}
 if (args.includes("--covers")) {
   const found = checkCoverFonts();
   if (!found.length) {
@@ -776,7 +876,7 @@ if (args.includes("--covers")) {
   process.exit(1);
 }
 if (!files.length) {
-  console.error("usage: node dev/review.mjs [--json] <file...> | --covers | --fixtures");
+  console.error("usage: node dev/review.mjs [--json] <file...> | --covers | --figures | --fixtures");
   process.exit(2);
 }
 process.exit(run(files, asJson) ? 0 : 1);

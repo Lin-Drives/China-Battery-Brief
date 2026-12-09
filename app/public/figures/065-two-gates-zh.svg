@@ -11,13 +11,13 @@
   <rect width="1200" height="675" fill="#0C1017"/>
   <rect width="1200" height="675" fill="url(#grid)" opacity="0.55"/>
 
-  <text x="48" y="56" font-family="Courier,monospace" font-size="13" letter-spacing="3" fill="#8E97A8">图 01 · 同一件货，两道门</text>
-  <text x="48" y="110" font-family="Georgia,serif" font-size="34" fill="#F4F0E6">电芯交税，逆变器要许可</text>
+  <text x="48" y="56" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="13" letter-spacing="3" fill="#8E97A8">图 01 · 同一件货，两道门</text>
+  <text x="48" y="110" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="34" fill="#F4F0E6">电芯交税，逆变器要许可</text>
   <line x1="48" y1="136" x2="1152" y2="136" stroke="#1B2A33"/>
 
   <!-- LEFT: CELL -->
-  <text x="48" y="186" font-family="Courier,monospace" font-size="13" letter-spacing="2" fill="#F0A832">电芯 · HS 8507.60.00</text>
-  <text x="48" y="214" font-family="Courier,monospace" font-size="12" fill="#5C6675">现行关税，以及拟加的 20%</text>
+  <text x="48" y="186" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="13" letter-spacing="2" fill="#F0A832">电芯 · HS 8507.60.00</text>
+  <text x="48" y="214" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="12" fill="#5C6675">现行关税，以及拟加的 20%</text>
 
   <g transform="translate(48,246)">
     <rect x="0" y="0" width="29" height="64" fill="#5C6675"/>
@@ -31,22 +31,22 @@
     <text x="298" y="38" text-anchor="middle" font-family="Courier,monospace" font-size="14" fill="#0C1017">12.5</text>
     <text x="408" y="38" text-anchor="middle" font-family="Courier,monospace" font-size="14" fill="#C9F24B">+20</text>
 
-    <text x="0" y="88" font-family="Courier,monospace" font-size="11" fill="#8E97A8">最惠国</text>
-    <text x="29" y="88" font-family="Courier,monospace" font-size="11" fill="#8E97A8">301 关税</text>
-    <text x="244" y="88" font-family="Courier,monospace" font-size="11" fill="#8E97A8">强迫劳动</text>
-    <text x="352" y="88" font-family="Courier,monospace" font-size="11" fill="#C9F24B">拟加征</text>
+    <text x="0" y="88" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="11" fill="#8E97A8">最惠国</text>
+    <text x="29" y="88" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="11" fill="#8E97A8">301 关税</text>
+    <text x="244" y="88" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="11" fill="#8E97A8">强迫劳动</text>
+    <text x="352" y="88" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="11" fill="#C9F24B">拟加征</text>
   </g>
 
-  <text x="48" y="380" font-family="Georgia,serif" font-size="26" fill="#F4F0E6">现在合计 40.9%</text>
-  <text x="48" y="412" font-family="Courier,monospace" font-size="12" fill="#C9F24B">吸收 12.5% 则 48.4% · 叠加则 60.9%</text>
-  <text x="48" y="446" font-family="Courier,monospace" font-size="11" fill="#8E97A8">附件 A：2,121 项税目 10%，8507.60.00 仅限航空用途</text>
-  <text x="48" y="466" font-family="Courier,monospace" font-size="11" fill="#8E97A8">附件 B：77 项豁免 · 无 232 一般豁免</text>
+  <text x="48" y="380" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="26" fill="#F4F0E6">现在合计 40.9%</text>
+  <text x="48" y="412" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="12" fill="#C9F24B">吸收 12.5% 则 48.4% · 叠加则 60.9%</text>
+  <text x="48" y="446" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="11" fill="#8E97A8">附件 A：2,121 项税目 10%，8507.60.00 仅限航空用途</text>
+  <text x="48" y="466" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="11" fill="#8E97A8">附件 B：77 项豁免 · 无 232 一般豁免</text>
 
   <line x1="600" y1="170" x2="600" y2="560" stroke="#1B2A33"/>
 
   <!-- RIGHT: INVERTER -->
-  <text x="648" y="186" font-family="Courier,monospace" font-size="13" letter-spacing="2" fill="#5ADFC3">逆变器 · HS 8504.40.95</text>
-  <text x="648" y="214" font-family="Courier,monospace" font-size="12" fill="#5C6675">受管制清单，2026 年 7 月 28 日</text>
+  <text x="648" y="186" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="13" letter-spacing="2" fill="#5ADFC3">逆变器 · HS 8504.40.95</text>
+  <text x="648" y="214" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="12" fill="#5C6675">受管制清单，2026 年 7 月 28 日</text>
 
   <g stroke="#5ADFC3" stroke-width="2" fill="none">
     <path d="M660 250 V470 H860 V250"/>
@@ -57,18 +57,18 @@
     <line x1="820" y1="250" x2="820" y2="300"/>
   </g>
   <text x="760" y="356" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="#C9F24B">7</text>
-  <text x="760" y="386" text-anchor="middle" font-family="Courier,monospace" font-size="11" fill="#8E97A8">家获批</text>
-  <text x="760" y="428" text-anchor="middle" font-family="Courier,monospace" font-size="12" fill="#F0A832">零家中国公司</text>
-  <text x="760" y="452" text-anchor="middle" font-family="Courier,monospace" font-size="10" fill="#5C6675">2026 年 10 月 9 日至 11 月 6 日</text>
+  <text x="760" y="386" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="11" fill="#8E97A8">家获批</text>
+  <text x="760" y="428" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="12" fill="#F0A832">零家中国公司</text>
+  <text x="760" y="452" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="10" fill="#5C6675">2026 年 10 月 9 日至 11 月 6 日</text>
 
-  <text x="896" y="262" font-family="Courier,monospace" font-size="11" fill="#8E97A8">豁免条件：</text>
-  <text x="896" y="288" font-family="Courier,monospace" font-size="12" fill="#F4F0E6">45X 抵免</text>
-  <text x="896" y="314" font-family="Courier,monospace" font-size="12" fill="#F4F0E6">本土零部件 65%</text>
-  <text x="896" y="334" font-family="Courier,monospace" font-size="11" fill="#5C6675">2024 至 2028 年交付</text>
-  <text x="896" y="360" font-family="Courier,monospace" font-size="12" fill="#F4F0E6">2029 年起 75%</text>
+  <text x="896" y="262" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="11" fill="#8E97A8">豁免条件：</text>
+  <text x="896" y="288" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="12" fill="#F4F0E6">45X 抵免</text>
+  <text x="896" y="314" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="12" fill="#F4F0E6">本土零部件 65%</text>
+  <text x="896" y="334" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="11" fill="#5C6675">2024 至 2028 年交付</text>
+  <text x="896" y="360" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="12" fill="#F4F0E6">2029 年起 75%</text>
 
-  <text x="648" y="520" font-family="Courier,monospace" font-size="11" fill="#8E97A8">新设备授权须获批 · 已发授权不撤销</text>
-  <text x="648" y="540" font-family="Courier,monospace" font-size="11" fill="#8E97A8">按型号或系列批准，不按企业批准</text>
+  <text x="648" y="520" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="11" fill="#8E97A8">新设备授权须获批 · 已发授权不撤销</text>
+  <text x="648" y="540" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="11" fill="#8E97A8">按型号或系列批准，不按企业批准</text>
 
-  <text x="48" y="626" font-family="Courier,monospace" font-size="11" fill="#5C6675">来源：USTR 2026-11-25 公告 · FCC DA 26-1243 · Gateway Lines 2026-12-02</text>
+  <text x="48" y="626" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="11" fill="#5C6675">来源：USTR 2026-11-25 公告 · FCC DA 26-1243 · Gateway Lines 2026-12-02</text>
 </svg>

@@ -13,9 +13,9 @@
   <line x1="72" y1="128" x2="1128" y2="128" stroke="#1B2A33" stroke-width="1"/>
 
   <g font-family="Courier,monospace" font-size="12" fill="#8E97A8">
-    <text x="240" y="158">0%</text>
-    <text x="540" y="158" text-anchor="middle">50%</text>
-    <text x="840" y="158" text-anchor="middle">100%</text>
+    <text x="240" y="158" font-family="Georgia,serif">0%</text>
+    <text x="540" y="158" text-anchor="middle" font-family="Georgia,serif">50%</text>
+    <text x="840" y="158" text-anchor="middle" font-family="Georgia,serif">100%</text>
   </g>
   <g stroke="#1B2A33" stroke-width="1">
     <line x1="240" y1="168" x2="240" y2="600"/>

@@ -15,33 +15,33 @@
   <!-- left column: US cuts -->
   <text x="48" y="116" font-family="Courier,monospace" font-size="13" letter-spacing="1.6" fill="#5ADFC3">US LOWERS TARIFFS ON ≈ $30BN OF CHINESE GOODS</text>
   <g font-family="Georgia,serif" font-size="22" fill="#F4F0E6">
-    <text x="48" y="158">Toys</text>
-    <text x="48" y="196">Home appliances</text>
-    <text x="48" y="234">Baby products</text>
-    <text x="48" y="272">Kitchen &amp; bath goods</text>
-    <text x="48" y="310">Holiday gifts</text>
+    <text x="48" y="158" font-family="Georgia,serif">Toys</text>
+    <text x="48" y="196" font-family="Georgia,serif">Home appliances</text>
+    <text x="48" y="234" font-family="Georgia,serif">Baby products</text>
+    <text x="48" y="272" font-family="Georgia,serif">Kitchen &amp; bath goods</text>
+    <text x="48" y="310" font-family="Georgia,serif">Holiday gifts</text>
   </g>
   <g font-family="Courier,monospace" font-size="12" fill="#8E97A8">
-    <text x="330" y="158">CONSUMER</text>
-    <text x="330" y="196">CONSUMER</text>
-    <text x="330" y="234">CONSUMER</text>
-    <text x="330" y="272">CONSUMER</text>
-    <text x="330" y="310">CONSUMER</text>
+    <text x="330" y="158" font-family="Georgia,serif">CONSUMER</text>
+    <text x="330" y="196" font-family="Georgia,serif">CONSUMER</text>
+    <text x="330" y="234" font-family="Georgia,serif">CONSUMER</text>
+    <text x="330" y="272" font-family="Georgia,serif">CONSUMER</text>
+    <text x="330" y="310" font-family="Georgia,serif">CONSUMER</text>
   </g>
 
   <!-- right column: China cuts -->
   <text x="500" y="116" font-family="Courier,monospace" font-size="13" letter-spacing="1.6" fill="#F0A832">CHINA LOWERS TARIFFS ON ≈ $30BN OF US GOODS</text>
   <g font-family="Georgia,serif" font-size="22" fill="#F4F0E6">
-    <text x="500" y="158">Farm products</text>
-    <text x="500" y="196">Personal care</text>
-    <text x="500" y="234">Medical devices</text>
-    <text x="500" y="272">Coal</text>
+    <text x="500" y="158" font-family="Georgia,serif">Farm products</text>
+    <text x="500" y="196" font-family="Georgia,serif">Personal care</text>
+    <text x="500" y="234" font-family="Georgia,serif">Medical devices</text>
+    <text x="500" y="272" font-family="Georgia,serif">Coal</text>
   </g>
   <g font-family="Courier,monospace" font-size="12" fill="#8E97A8">
-    <text x="762" y="158">COMMODITY</text>
-    <text x="762" y="196">CONSUMER</text>
-    <text x="762" y="234">EQUIPMENT</text>
-    <text x="762" y="272">ENERGY</text>
+    <text x="762" y="158" font-family="Georgia,serif">COMMODITY</text>
+    <text x="762" y="196" font-family="Georgia,serif">CONSUMER</text>
+    <text x="762" y="234" font-family="Georgia,serif">EQUIPMENT</text>
+    <text x="762" y="272" font-family="Georgia,serif">ENERGY</text>
   </g>
 
   <!-- divider -->

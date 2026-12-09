@@ -1,0 +1,25 @@
+{
+  "note": "No.066 之前产出的正文插图：字号下限（18/16）暂不强制，改版时逐张放大并移出本清单；字体栈、字重、中文用字仍按 L1.figtype 校验。",
+  "files": [
+    "056-ppb-vs-ppm-zh.svg",
+    "056-ppb-vs-ppm.svg",
+    "057-two-lists-zh.svg",
+    "057-two-lists.svg",
+    "058-two-baselines-zh.svg",
+    "058-two-baselines.svg",
+    "059-forty-percent-zh.svg",
+    "059-forty-percent.svg",
+    "060-control-stack-zh.svg",
+    "060-control-stack.svg",
+    "061-order-curve-zh.svg",
+    "061-order-curve.svg",
+    "062-override-gap-zh.svg",
+    "062-override-gap.svg",
+    "063-export-gap-zh.svg",
+    "063-export-gap.svg",
+    "064-shipment-split-zh.svg",
+    "064-shipment-split.svg",
+    "065-two-gates-zh.svg",
+    "065-two-gates.svg"
+  ]
+}
