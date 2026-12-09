@@ -22,3 +22,4 @@ dev/hero-live-*.png
 
 # claim-check page cache
 dev/.cache/
+dev/.pw/

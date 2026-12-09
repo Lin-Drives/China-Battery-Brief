@@ -2,10 +2,14 @@
 /**
  * Playwright 视觉识别脚本（开发辅助，不装进 app/ 依赖）
  *
- * Playwright 不随仓库安装。本机首次使用先临时安装（放哪都行，目标机自会找到）：
- *   mkdir -p /tmp/cbb-pw && cd /tmp/cbb-pw && npm i playwright && npx playwright install chromium
- * 然后把安装目录传给 PLAYWRIGHT_DIR：
- *   PLAYWRIGHT_DIR=/tmp/cbb-pw node dev/screenshot.mjs
+ * Playwright 不随仓库安装，但**装在仓库内的 dev/.pw 里就不会被系统清掉**（已 gitignore）：
+ *   mkdir -p dev/.pw && cd dev/.pw && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i playwright
+ * 浏览器不下载，直接复用本机 Google Chrome（脚本会自动退回 channel: "chrome"）。
+ * 解析顺序：PLAYWRIGHT_DIR → <repo>/dev/.pw → /tmp/cbb-pw（后者仅兼容旧机器）。
+ *
+ * 只在必须用真实浏览器判定时才跑（断点位置、遮挡/溢出、localStorage 与滚动行为、交付截图）；
+ * 数据类核对优先用 tRPC 接口与代码阅读。规则见 AGENTS.md 第九节。
+ * 前置：npm run dev（:3000）+ npm run db:seed。
  *
  * 用法：
  *   node dev/screenshot.mjs 全站        # 首页/档案/详情/tracker/tech/policy/markets/pricing × desktop+mobile
@@ -26,16 +30,25 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const require = createRequire(import.meta.url);
 
 // Playwright 不随仓库安装。优先从 PLAYWRIGHT_DIR（临时安装）解析，否则回退项目 node_modules。
+const PW_CANDIDATES = [
+  process.env.PLAYWRIGHT_DIR,
+  path.join(__dirname, ".pw"),
+  "/tmp/cbb-pw",
+].filter(Boolean);
+
 let chromium;
 try {
-  const pwDir = process.env.PLAYWRIGHT_DIR;
-  ({ chromium } = pwDir
-    ? require(path.join(pwDir, "node_modules/playwright"))
-    : require("playwright"));
+  let mod = null;
+  for (const dir of PW_CANDIDATES) {
+    try {
+      mod = require(path.join(dir, "node_modules/playwright"));
+      break;
+    } catch {}
+  }
+  ({ chromium } = mod ?? require("playwright"));
 } catch (e) {
-  console.error("找不到 playwright。请先临时安装并把目录传给 PLAYWRIGHT_DIR：");
-  console.error("  mkdir -p /tmp/cbb-pw && cd /tmp/cbb-pw && npm i playwright && npx playwright install chromium");
-  console.error("  PLAYWRIGHT_DIR=/tmp/cbb-pw node dev/screenshot.mjs 全站");
+  console.error("找不到 playwright（dev/.pw 缺失）。按 AGENTS.md 第九节：不要重新安装、不要下载浏览器，先向用户说明并询问。");
+  console.error("用户确认后的恢复命令：mkdir -p dev/.pw && cd dev/.pw && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i playwright");
   process.exit(1);
 }
 
@@ -72,7 +85,7 @@ const routePages = [
 const desktop = { width: 1440, height: 900 };
 const mobile = { width: 390, height: 844 };
 
-const browser = await chromium.launch();
+const browser = await chromium.launch().catch(() => chromium.launch({ channel: "chrome" }));
 const errors = [];
 const track = async (ctx) => {
   const page = await ctx.newPage();

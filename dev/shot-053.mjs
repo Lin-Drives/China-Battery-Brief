@@ -1,10 +1,13 @@
 #!/usr/bin/env node
-/** 一次性：No.053 阅读页截图（EN/ZH × desktop/mobile） */
+/**
+ * 一次性：No.053 阅读页截图（EN/ZH × desktop/mobile）
+ * 只在必须用真实浏览器判定时才跑；前置 npm run dev + db:seed。规则见 AGENTS.md 第九节。
+ */
 import path from "node:path";
 import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
-const pwDir = process.env.PLAYWRIGHT_DIR || "/tmp/cbb-pw";
+const pwDir = process.env.PLAYWRIGHT_DIR || new URL("./.pw", import.meta.url).pathname;
 const { chromium } = require(path.join(pwDir, "node_modules/playwright"));
 
 const BASE = "http://localhost:3000";
@@ -17,7 +20,7 @@ const shots = [
   ["053-zh-mobile", { width: 390, height: 844 }, "zh"],
 ];
 
-const browser = await chromium.launch();
+const browser = await chromium.launch().catch(() => chromium.launch({ channel: "chrome" }));
 for (const [name, vp, lang] of shots) {
   const ctx = await browser.newContext({ viewport: vp, deviceScaleFactor: 2, colorScheme: "dark" });
   const page = await ctx.newPage();

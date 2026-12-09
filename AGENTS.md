@@ -108,3 +108,26 @@ Kimi_Agent_一键中英切换.zip  ← 旧目录结构的历史打包存档，�
 - **抓取直奔目标 URL**：`webfetch` 直接访问已知的官方/媒体页面，**避免搜索引擎结果页**（体量大、噪声多、常被截断）。
 - **精简命令输出**：状态类命令用 `... | tail -n`、`rg -c`、`git diff --stat` 等压缩输出，不要 dump 大段日志或完整 diff。
 - **长任务分段、复用**：写长稿与多轮迭代时复用已读内容，不反复重读同一文件；切换到新选题（如新一期）时**开新会话**，或在上下文偏高时适时 `/compact`。
+
+## 九、浏览器与截图工具（Playwright）：默认不调用
+
+> 只有「必须用真实浏览器才能判定」时才调用，避免每周重复安装、也避免为一个 CSS 问题跑整站遍历。
+
+**该用的场景**：响应式断点在哪、元素是否被遮挡或溢出、依赖浏览器状态的判断（localStorage / 缩放 / 视口）、滚动触发行为（sticky、scrollspy、Lenis 接管滚动），以及要交付给用户的截图。
+
+**不该用的场景**：接口是否返回最新一期、字段对不对（`curl /api/trpc/...` 就够）；断点是多少、某个 class 是否生效（读 `tailwind.config.js` 与组件类名就够）；用户自己打开页面就能看清的；每周例行检查。
+
+**工具位置与硬约束**：
+
+- 包固定在仓库内 `dev/.pw`（已 gitignore，**不会被系统清理**）；**不下载浏览器**，脚本用 `channel: "chrome"` 调用本机 Google Chrome。
+- **禁止重装**：找不到 `dev/.pw` 时先停下来说明并询问用户，不执行 `npm i playwright`、`npx playwright install`，也不改 `PLAYWRIGHT_*` 去找绕过路径。
+- 前置条件：`npm run dev` 在 :3000 运行、库已 `npm run db:seed`；一次只开一个页面，视口最多试 2–3 档，不跑整站遍历。
+- 脚本解析顺序：`PLAYWRIGHT_DIR` → `<repo>/dev/.pw` → `/tmp/cbb-pw`（后者仅为兼容旧机器，已不作默认）。
+
+**现有入口**：
+
+- `node dev/screenshot.mjs hero`：首页 Hero 卡 DOM 校验（en/zh 文案 + console 报错），不发刊也值得在首页改动后跑一次。
+- `node dev/screenshot.mjs 全站 | 滚动`：七条路由 × desktop/mobile 截图（输出 `dev/shots/`），或按滚动深度截图（验证 ScrollTrigger）。
+- `node dev/shot-053.mjs`：单期阅读页截图的一次性脚本，可作模板改 slug。
+
+这些脚本只读页面、写 `dev/shots/`，不改 `app/` 依赖、不影响站点代码。
