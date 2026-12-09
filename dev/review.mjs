@@ -685,8 +685,12 @@ function checkCoverFonts() {
 /** Figure SVG typography (AGENTS.md 正文插图): a 1200x675 figure renders at about
  *  712px in the reader column, so anything under 18px in SVG units lands under
  *  11px on screen. Same three font stacks as the covers; source lines may be 16. */
-const FIG_MIN_SIZE = 18;
-const FIG_SOURCE_SIZE = 16;
+// The figure renders at about 712px in the reader column, so what matters is the
+// rendered size rather than the SVG number: a 1200-wide canvas is shrunk 0.59x,
+// a 900-wide one 0.79x. Thresholds are in rendered pixels, converted per file.
+const READER_FIGURE_PX = 712;
+const FIG_MIN_RENDERED = 13;
+const FIG_SOURCE_RENDERED = 11;
 
 function checkFigureType() {
   const dir = path.join(ROOT, "app", "public", "figures");
@@ -706,6 +710,10 @@ function checkFigureType() {
   for (const name of files) {
     const isZh = /-zh\.svg$/.test(name);
     const svg = fs.readFileSync(path.join(dir, name), "utf8");
+    const canvasW = Number((svg.match(/width="(\d+)"/) || [])[1] || 1200);
+    const scale = canvasW / READER_FIGURE_PX;
+    const minSize = Math.ceil(FIG_MIN_RENDERED * scale);
+    const minSource = Math.ceil(FIG_SOURCE_RENDERED * scale);
     if (/font-weight=/.test(svg)) {
       issues.push({ rule: "L1.figtype", level: "fail", text: name, detail: "插图不用 font-weight，粗细靠字号与颜色区分" });
     }
@@ -737,13 +745,14 @@ function checkFigureType() {
       const f = attr(m[3], "font-family") ?? fam;
       const sz = Number(attr(m[3], "font-size") ?? size ?? 0);
       const label = name + (body ? " · " + body.slice(0, 24) : "");
-      const isSourceLine = /^(sources?:|来源[:：])/i.test(body);
-      const minSize = isSourceLine ? FIG_SOURCE_SIZE : FIG_MIN_SIZE;
+      const isSourceLine = /^(sources?:|data source|来源[:：]|数据来源[:：])/i.test(body);
+      const limit = isSourceLine ? minSource : minSize;
       if (!sz) {
         issues.push({ rule: "L1.figtype", level: "fail", text: label, detail: "缺 font-size" });
-      } else if (sz < minSize) {
+      } else if (sz < limit) {
+        const shown = (sz / scale).toFixed(1);
         if (legacySize.has(name)) legacyCount += 1;
-        else issues.push({ rule: "L1.figtype", level: "fail", text: label, detail: "字号 " + sz + "px 太小（下限 " + minSize + "；1200 宽的图在正文里只显示约 712px）" });
+        else issues.push({ rule: "L1.figtype", level: "fail", text: label, detail: "字号 " + sz + "px（画布 " + canvasW + " 宽，正文里约 " + shown + "px）低于下限 " + limit + "px" });
       }
       if (!f) {
         issues.push({ rule: "L1.figtype", level: "fail", text: label, detail: "缺 font-family" });
