@@ -27,6 +27,8 @@ const ROOT = join(__dirname, "..", "scan");
 const CONCURRENCY = 4;
 // 规则模式下海外源直连单跳约 10s，301 跳转需两跳，12s 超时会被打断
 const FETCH_TIMEOUT_MS = 30000;
+/** RSSHub 公共实例单跳超时（毫秒）：实例常年抽风，长超时会把整个源拖死。 */
+const RSSHUB_TIMEOUT_MS = 15000;
 /** 慢速源（政府站等敏感站点）串行请求之间的最小间隔（毫秒），避免突发访问。 */
 const SLOW_GAP_MS = 6000;
 const UA =
@@ -42,6 +44,11 @@ export interface ScannedItem {
   publishedAt: string | null
   discoveredAt: string
   summary: string | null
+  /**
+   * 占位记录（HTML 已存档但解析规则未命中）。不是新闻：只留在单源文件里供排查，
+   * 不写入 `_all.json` / `_all_new.json`，也不计入汇总的新增条数。
+   */
+  placeholder?: boolean
 }
 
 interface RawFeedItem {
@@ -157,7 +164,7 @@ async function fetchRsshub(src: SourceConfig): Promise<ScannedItem[]> {
   let lastErr: unknown = null
   for (const inst of RSSHUB_INSTANCES) {
     try {
-      const xml = await fetchText(`${inst}/${src.rsshubRoute}`)
+      const xml = await fetchText(`${inst}/${src.rsshubRoute}`, RSSHUB_TIMEOUT_MS)
       const items = parseRss(xml)
       if (items.length === 0) throw new Error("empty feed")
       return toItems(src, items)
@@ -274,6 +281,7 @@ async function fetchHtmlRaw(src: SourceConfig): Promise<ScannedItem[]> {
         publishedAt: null,
         discoveredAt: stamp(),
         summary: `已抓取 ${html.length} 字节到 scan/${todayDir()}/raw-html/${src.key}.html，待补充解析规则`,
+        placeholder: true,
       } satisfies ScannedItem,
     ]
   }
@@ -863,6 +871,8 @@ async function main() {
 
   const fresh: ScannedItem[] = []
   const freshBySource = new Map<string, ScannedItem[]>()
+  /** 本次抓取产生的 HTML 解析占位（仅提示用，不计入汇总与新增数）。 */
+  const placeholders: ScannedItem[] = []
   let fail = 0
   let idx = 0
 
@@ -873,6 +883,9 @@ async function main() {
       const src = sources[n]
       try {
         const { items, fetched } = await runTask(src)
+        for (const i of items) {
+          if (i.placeholder && i.discoveredAt.startsWith(date)) placeholders.push(i)
+        }
         const newOnes = items.filter((i) => !seen.has(i.id))
         items.forEach((i) => seen.add(i.id))
         fresh.push(...newOnes)
@@ -896,7 +909,14 @@ async function main() {
 
   // 汇总：_all.json 写当日抓到的全量（供整理层），_all_new.json 写当日新增
   // --only 冒烟只落源文件，不写当日汇总，避免把真实扫描日的 _all.json 覆盖成残缺版
-  const allToday = fresh.filter((i) => i.discoveredAt.startsWith(date))
+  // 占位记录（placeholder）不是新闻，两个汇总文件都不收，只在下面提示一行。
+  const allToday = fresh.filter((i) => i.discoveredAt.startsWith(date) && !i.placeholder)
+  if (placeholders.length > 0) {
+    console.log(
+      `  ⚠ ${placeholders.length} 个 HTML 源解析未命中（已存档 raw-html/，不计入新增）：` +
+        placeholders.map((p) => p.source).join(", "),
+    )
+  }
   if (onlyArg) {
     console.log(`\nDone (--only): ${sources.length} sources, ${allToday.length} new, ${fail} failed. 汇总文件已跳过。`)
     return
@@ -910,9 +930,11 @@ async function main() {
       /* 该源失败无文件，跳过 */
     }
   }
-  // 按 id 去重
+  // 按 id 去重，并剔除 HTML 占位记录（归档在单源文件与 raw-html/ 里，不混入整理层输入）
   const seenFull = new Set<string>()
-  const dedupedFull = todayFull.filter((i) => (seenFull.has(i.id) ? false : (seenFull.add(i.id), true)))
+  const dedupedFull = todayFull.filter((i) =>
+    i.placeholder ? false : seenFull.has(i.id) ? false : (seenFull.add(i.id), true),
+  )
   writeFileSync(join(outDir, "_all.json"), JSON.stringify(dedupedFull, null, 2))
   writeFileSync(join(outDir, "_all_new.json"), JSON.stringify(allToday, null, 2))
   writeFileSync(join(outDir, "_summary.txt"), buildSummary(dedupedFull))

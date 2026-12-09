@@ -75,12 +75,25 @@ export interface SourceConfig {
   note?: string
 }
 
-/** RSSHub 公共实例（容错顺序）。 */
-export const RSSHUB_INSTANCES = [
+/** RSSHub 公共实例默认清单（容错顺序，实测可用者在前）。 */
+const DEFAULT_RSSHUB_INSTANCES = [
   "https://rsshub.liumingye.cn",
+  "https://hub.slarker.me",
+  "https://rsshub.woodland.cafe",
   "https://rsshub.rssforever.com",
-  "https://rsshub.app",
 ]
+
+/**
+ * 实际使用的 RSSHub 实例列表：环境变量 `RSSHUB_BASES`（逗号分隔，可含自建实例）
+ * 优先，未配置时退回默认清单。公共实例会频繁挂掉或超时，自建实例可显著提高稳定性。
+ */
+export const RSSHUB_INSTANCES = (() => {
+  const fromEnv = (process.env.RSSHUB_BASES ?? "")
+    .split(",")
+    .map((s) => s.trim().replace(/\/+$/, ""))
+    .filter(Boolean)
+  return fromEnv.length > 0 ? fromEnv : DEFAULT_RSSHUB_INSTANCES
+})()
 
 /**
  * 泛资讯源的电池/储能相关性闸门（正则片段，忽略大小写）。
