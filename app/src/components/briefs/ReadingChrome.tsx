@@ -75,8 +75,9 @@ export function TocRail({
     <nav
       aria-label="Table of contents"
       className={cn(
-        'fixed left-6 top-32 z-40 hidden transition-opacity duration-500 xl:block',
-        isEnglish ? 'w-[min(18rem,calc((100vw-760px)/2-3rem))]' : 'w-[320px]',
+        // 1150px 起就留出左侧目录（原为 xl=1280），窄窗口下宽度按纸张两侧余量收缩
+        'fixed left-6 top-32 z-40 hidden transition-opacity duration-500 min-[1150px]:block',
+        'w-[min(17rem,calc((100vw-760px)/2-2.5rem))]',
         visible ? 'opacity-100' : 'pointer-events-none opacity-0',
       )}
     >
@@ -100,14 +101,14 @@ export function TocRail({
                   <span
                     className={cn(
                       'text-[13px] font-semibold uppercase tracking-[0.12em]',
-                      isEnglish ? 'block truncate' : 'whitespace-nowrap',
+                      'block truncate',
                     )}
                     style={{ color: item.color }}
                   >
                     {item.kicker}
                   </span>
                 )}
-                <span className={cn(isEnglish ? 'block truncate text-text' : 'whitespace-nowrap text-text')}>
+                <span className="block truncate text-text">
                   {item.label}
                 </span>
               </button>
