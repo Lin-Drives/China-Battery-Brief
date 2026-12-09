@@ -40,15 +40,11 @@ Mexico is the more interesting destination because the tariff moved in the oppos
 BYD's battery money is going to a different buyer. The company has assembled LFP batteries at its Manaus plant since 2020, for electric buses and stationary storage, and in June earmarked up to R$500m to expand battery production in Brazil, with the site undecided[^9]. The trigger was a government rule: the mines and energy ministry's normative order 136/2026 set the terms for Brazil's first capacity-reserve auction for battery storage[^9]. That auction creates Brazilian domestic demand for cells that does not depend on Argentina or Mexico buying cars.
 
 <!-- k:#6B6558|THE TAKE -->
-## The plant is a tariff wall with a car factory behind it
+## Phase three equals 1.1 times Brazil's electrified market
 
-Nothing in the Camaçari schedule is set by an export customer. It is set by a duty that went to 35% in July, a local-content threshold at 35% for Mercosur and 50% for the company's own target, and a market where BYD now takes 8.9% of registrations[^3][^5][^6]. The plant exists so that the largest selling Chinese brand in Brazil is not paying the tariff on its own bestsellers.
+Phase three, at 600,000 units, is 1.1 times Brazil's entire electrified market in 2026: 492,889 registrations in eleven months, about 538,000 if annualised[^4]. Even taking half of that market, BYD fills about 270,000 and leaves roughly 330,000 to be sold abroad, where no order has shipped yet[^7].
 
-Measured that way the ladder tracks demand that already exists. Phase one was replaced before phase two was finished. Phase two is matched to a Brazilian run rate of about 236,000. Phase three, at 600,000, needs roughly 300,000 exports, and the signed export book is 100,000, none of it shipped[^3][^7].
-
-If BYD ships the Argentine and Mexican orders in the first half of 2027 and books a second tranche, the queue is real rather than paper. If phase three breaks ground with a named customer outside Mercosur, the 600,000 is no longer a Brazil-sizing exercise. If local content stalls below 50% into 2028, the Mercosur route closes and the export book has no duty advantage to sell.
-
-Until one of those happens, the constraint on BYD in South America is how fast Brazil, Argentina and Mexico can absorb cars that Brazil now builds.
+The risk is capacity that arrives two years before its customers do. Watch one date: whether a first sailing is booked in the first quarter of 2027. If the second quarter passes without one, the 600,000 stays on paper and the Manaus battery expansion slides with it[^9].
 
 ---
 
