@@ -79,7 +79,7 @@ BNEF 的写法是 `A new report from BloombergNEF, commissioned by …, indicate
 
 ### S9 · 小节上限三个
 
-中文稿的结语 kicker 写「小结」（英文稿写 `THE TAKE`），两者同等对待、不计入小节上限；`dev/review.mjs` 两个标签都识别。
+中文稿的结语 kicker 写「小结」（英文稿写 `THE TAKE`），两者同等对待、不计入小节上限；`dev/review.mjs` 两个标签都识别，且 `L1.takelabel` 会按语言校验标签本身——英文稿写「小结」或中文稿写 `THE TAKE` 都算 FAIL（复制另一语言草稿时最容易漏）。
 正文 PART 小节最多 3 个（`THE TAKE` 单列，不计入）。内容多就并进相邻小节，不加第 4 个。文末 `<!-- horizon -->` 时间小方块自 No.063 起停用：三个日期在导语和正文里都已出现过，小方块每期重复、没有信息增量。
 
 ### S10 · 标题命名对象
@@ -97,7 +97,7 @@ BNEF 的写法是 `A new report from BloombergNEF, commissioned by …, indicate
 
 判断方法：把标题的主语单独拎出来问「它会做这个动作吗？」。不会，就是翻译腔。把条件留在从句里（while / because / so），让承受条件的人做主语。
 
-S7–S10 由 `dev/review.mjs` 的 `L1.citation` / `L1.sections` / `L1.horizon` / `L1.heading` 机械检查，FAIL 不得进入发布流程。
+S7–S10 由 `dev/review.mjs` 的 `L1.citation` / `L1.sections` / `L1.takelabel` / `L1.horizon` / `L1.heading` 机械检查，FAIL 不得进入发布流程。
 
 ---
 

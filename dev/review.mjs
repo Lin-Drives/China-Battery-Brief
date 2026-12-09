@@ -579,6 +579,37 @@ function checkParity(enFile, zhFile) {
   return issues;
 }
 
+/** S9: the closing kicker is labelled THE TAKE in English and 小结 in Chinese
+ *  (voice.md S9). Copy-pasting a draft from the other language leaves it wrong and
+ *  nothing else catches it, because both labels count as "not a PART". */
+const TAKE_LABELS = /^(the take|小结|结论|本刊观点|前瞻)$/i;
+
+function checkTakeLabel(file) {
+  const { body } = load(file);
+  const isZh = /-zh\.md$/i.test(file) || /[\u4e00-\u9fa5]/.test(file);
+  const want = isZh ? "小结" : "THE TAKE";
+  const issues = [];
+  let kicker = "";
+  for (const line of body.split("\n")) {
+    const k = line.match(/^<!--\s*k:[^|]*\|\s*(.+?)\s*-->\s*$/);
+    if (k) {
+      kicker = k[1];
+      continue;
+    }
+    if (!line.match(/^##\s+/)) continue;
+    if (!TAKE_LABELS.test(kicker)) continue;
+    if (kicker.trim() !== want) {
+      issues.push({
+        rule: "L1.takelabel",
+        level: "fail",
+        text: kicker.trim() + " → 应为 " + want,
+        detail: "结语 kicker 按语言固定：英文 THE TAKE、中文 小结（voice.md S9）",
+      });
+    }
+  }
+  return issues;
+}
+
 // ---- runner -------------------------------------------------------------
 
 function reviewFile(file) {
@@ -590,6 +621,7 @@ function reviewFile(file) {
     ...checkCitationOrder(file),
     ...checkSourceLedger(file),
     ...checkSections(file),
+    ...checkTakeLabel(file),
     ...checkHeadings(file),
     ...checkVagueRefs(file),
     ...checkHorizon(file),
