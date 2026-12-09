@@ -1,63 +1,56 @@
-<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 066 — three phases of capacity against one domestic market and one undelivered export book">
+<svg width="960" height="540" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 066 — three phases of capacity against one domestic market and one undelivered export book">
   <defs>
-    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
-      <path d="M30 0 H0 V30" fill="none" stroke="#1B2A33" stroke-width="1"/>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0 H0 V26" fill="none" stroke="#1B2A33" stroke-width="1"/>
     </pattern>
-    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="9" stroke="#C9F24B" stroke-width="2"/>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#C9F24B" stroke-width="2"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="675" fill="#0C1017"/>
-  <rect width="1200" height="675" fill="url(#grid)" opacity="0.55"/>
+  <rect width="960" height="540" fill="#0C1017"/>
+  <rect width="960" height="540" fill="url(#grid)" opacity="0.55"/>
 
-  <text x="48" y="60" font-family="Courier,monospace" font-size="18" letter-spacing="3" fill="#8E97A8">FIGURE 01 · THREE PHASES, TWO SETS OF BUYERS</text>
-  <text x="48" y="116" font-family="Georgia,serif" font-size="36" fill="#F4F0E6">600,000 units of capacity. 100,000 signed exports.</text>
-  <line x1="48" y1="144" x2="1152" y2="144" stroke="#1B2A33"/>
+  <text x="48" y="38" font-family="Courier,monospace" font-size="18" letter-spacing="2" fill="#8E97A8">FIGURE 01 · THREE PHASES, TWO SETS OF BUYERS</text>
+  <text x="48" y="86" font-family="Georgia,serif" font-size="32" fill="#F4F0E6">600,000 units of capacity. 100,000 signed exports.</text>
+  <line x1="48" y1="102" x2="912" y2="102" stroke="#1B2A33"/>
 
-  <text x="48" y="186" font-family="Georgia,serif" font-size="18" fill="#F0A832">Camaçari capacity · units a year</text>
-  <text x="1152" y="216" text-anchor="end" font-family="Georgia,serif" font-size="18" fill="#5C6675">Phase 1 is 86,000 a year short of Brazil's run-rate</text>
+  <text x="48" y="140" font-family="Georgia,serif" font-size="18" fill="#F0A832">Capacity · units a year</text>
+  <text x="912" y="140" text-anchor="end" font-family="Courier,monospace" font-size="18" fill="#5C6675">Phase 1 is 86,000 short of Brazil's run-rate</text>
 
-  <line x1="48" y1="560" x2="1152" y2="560" stroke="#1B2A33" stroke-width="1.5"/>
-
-  <g>
-    <rect x="60" y="477" width="110" height="83" fill="#8E97A8"/>
-    <text x="115" y="458" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#F4F0E6">150,000</text>
-    <text x="115" y="594" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#8E97A8">Phase 1</text>
-    <text x="115" y="620" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#5C6675">2025 · built</text>
-  </g>
-  <g>
-    <rect x="200" y="395" width="110" height="165" fill="#F0A832"/>
-    <text x="255" y="376" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#F4F0E6">300,000</text>
-    <text x="255" y="594" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#8E97A8">Phase 2</text>
-    <text x="255" y="620" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#5C6675">doubling</text>
-  </g>
-  <g>
-    <rect x="340" y="230" width="110" height="330" fill="#0C1017" stroke="#C9F24B" stroke-width="2" stroke-dasharray="7 5"/>
-    <rect x="340" y="230" width="110" height="330" fill="url(#hatch)" opacity="0.22"/>
-    <text x="395" y="211" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#C9F24B">600,000</text>
-    <text x="395" y="594" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#8E97A8">Phase 3</text>
-    <text x="395" y="620" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#5C6675">planned</text>
-  </g>
-
-  <line x1="48" y1="430" x2="700" y2="430" stroke="#5ADFC3" stroke-width="2" stroke-dasharray="9 6"/>
-  <text x="470" y="410" font-family="Georgia,serif" font-size="20" fill="#5ADFC3">Brazil run-rate 236,000</text>
-
-  <line x1="720" y1="168" x2="720" y2="640" stroke="#1B2A33"/>
+  <line x1="44" y1="430" x2="912" y2="430" stroke="#1B2A33" stroke-width="1.5"/>
 
   <g>
-    <rect x="760" y="430" width="110" height="130" fill="#5ADFC3"/>
-    <text x="815" y="411" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#F4F0E6">236,000</text>
-    <text x="815" y="594" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#8E97A8">Brazil</text>
-    <text x="815" y="620" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#5C6675">run-rate</text>
+    <rect x="52" y="355" width="88" height="75" fill="#8E97A8"/>
+    <text x="96" y="343" text-anchor="middle" font-family="Courier,monospace" font-size="24" fill="#F4F0E6">150,000</text>
+    <text x="96" y="458" text-anchor="middle" font-family="Courier,monospace" font-size="18" fill="#8E97A8">Phase 1</text>
   </g>
   <g>
-    <rect x="900" y="505" width="110" height="55" fill="#0C1017" stroke="#F0A832" stroke-width="2"/>
-    <text x="955" y="486" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#F0A832">100,000</text>
-    <text x="955" y="594" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#8E97A8">Argentina + Mexico</text>
-    <text x="955" y="620" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#5C6675">signed, not shipped</text>
+    <rect x="156" y="280" width="88" height="150" fill="#F0A832"/>
+    <text x="200" y="268" text-anchor="middle" font-family="Courier,monospace" font-size="24" fill="#F4F0E6">300,000</text>
+    <text x="200" y="458" text-anchor="middle" font-family="Courier,monospace" font-size="18" fill="#8E97A8">Phase 2</text>
+  </g>
+  <g>
+    <rect x="260" y="130" width="88" height="300" fill="#0C1017" stroke="#C9F24B" stroke-width="2" stroke-dasharray="7 5"/>
+    <rect x="260" y="130" width="88" height="300" fill="url(#hatch)" opacity="0.22"/>
+    <text x="304" y="212" text-anchor="middle" font-family="Courier,monospace" font-size="24" fill="#C9F24B">600,000</text>
+    <text x="304" y="458" text-anchor="middle" font-family="Courier,monospace" font-size="18" fill="#8E97A8">Phase 3</text>
   </g>
 
-  <text x="48" y="652" font-family="Georgia,serif" font-size="18" fill="#8E97A8">Phase 3 needs about 300,000 exports · signed 100,000 · delivery from Q1 2027</text>
-  <text x="48" y="666" font-family="Georgia,serif" font-size="16" fill="#5C6675">Sources: BYD Brasil 2026-12-02 · CnEVPost · Reuters · AutoData 2026-10-30</text>
+  <line x1="44" y1="312" x2="520" y2="312" stroke="#5ADFC3" stroke-width="2" stroke-dasharray="9 6"/>
+  <text x="372" y="296" font-family="Courier,monospace" font-size="18" fill="#5ADFC3">Brazil run-rate</text>
+
+  <g>
+    <rect x="620" y="312" width="88" height="118" fill="#5ADFC3"/>
+    <text x="664" y="300" text-anchor="middle" font-family="Courier,monospace" font-size="24" fill="#F4F0E6">236,000</text>
+    <text x="664" y="458" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#8E97A8">Brazil</text>
+  </g>
+  <g>
+    <rect x="740" y="380" width="88" height="50" fill="#0C1017" stroke="#F0A832" stroke-width="2"/>
+    <text x="784" y="368" text-anchor="middle" font-family="Courier,monospace" font-size="24" fill="#F0A832">100,000</text>
+    <text x="784" y="458" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#8E97A8">Argentina + Mexico</text>
+  </g>
+
+  <text x="48" y="492" font-family="Courier,monospace" font-size="18" fill="#8E97A8">Phase 3 needs about 300,000 exports · signed 100,000 · delivery from Q1 2027</text>
+  <text x="48" y="516" font-family="Georgia,serif" font-size="15" fill="#5C6675">Sources: BYD Brasil 2026-12-02 · CnEVPost · Reuters · AutoData 2026-10-30</text>
 </svg>
