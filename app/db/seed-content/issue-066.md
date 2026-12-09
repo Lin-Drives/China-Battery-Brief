@@ -9,7 +9,7 @@ That step is what the tariff schedule was written to force. Since 1 July 2026 a 
 ![Capacity built ahead of the buyers: 150,000 units a year in phase one, 300,000 in phase two, 600,000 in phase three, against 236,000 sales inside Brazil and 100,000 export orders](/figures/066-capacity-gap.svg "Figure 01 · Three phases of capacity, two sets of buyers")
 
 <!-- k:#5A6B9E|PART 01 · THE LINE -->
-## Three shifts, four models, and a supplier park not yet built
+## The line only assembles; the supplier park is unbuilt
 
 Camaçari assembles four models: the Seagull, sold locally as the Dolphin Mini, plus the Chaser 05, Song Pro and Yuan Up[^2]. The rest of BYD's Brazilian range still arrives as imports, which is why the plant's cumulative 160,000 units sit below the 216,732 registrations of 2026 alone[^1][^3].
 
@@ -18,7 +18,7 @@ The mix is being adapted to the fuel Brazilians buy rather than the fuel Chinese
 Seventeen partner plants are planned for the complex and none is built. BYD says more than 400 suppliers are homologated and 250 are still in negotiation; local content is 35% today against a target of 50% by January 2027, and the company says 35% already qualifies for Mercosur exports[^6]. Until those plants run, the output is assembly work: welding and painting in Camaçari, with most components imported.
 
 <!-- k:#2F6E77|PART 02 · THE BUYER -->
-## Brazil buys 236,000 a year; phase one makes 150,000
+## Brazil buys faster than phase one builds
 
 On the eleven-month rate, BYD is selling about 236,000 vehicles a year in Brazil[^3]. Phase one of the plant is rated at 150,000. The difference, roughly 86,000 vehicles a year, arrives built up or in kits, and both routes now carry a duty or a quota[^5].
 
@@ -29,7 +29,7 @@ The Dolphin Mini, the locally built Seagull, registered 7,963 units in November 
 The risk sits in the 250 suppliers still in negotiation. A 50% local-content target by January 2027 is two quarters away, and 41% of November's electrified volume involved a Brazilian production step, most of it assembly rather than Brazilian-made parts[^4][^6].
 
 <!-- k:#F0A832|PART 03 · THE QUEUE -->
-## The 100,000 export orders have no sailing booked
+## The orders are real; the sailings are not
 
 A ship date is not the signature on the order: it is a booked sailing, meaning a vessel, a loading window and a port slot. BYD holds export orders for 100,000 vehicles built in Camaçari, split evenly between Argentina and Mexico at 50,000 each[^7]. As of 30 October none had been shipped, and Baldy said the plan is to supply the Brazilian market first and start exporting in the first quarter of 2027[^6].
 
@@ -40,7 +40,7 @@ Mexico is the more interesting destination because the tariff moved in the oppos
 BYD's battery money is going to a different buyer. The company has assembled LFP batteries at its Manaus plant since 2020, for electric buses and stationary storage, and in June earmarked up to R$500m to expand battery production in Brazil, with the site undecided[^9]. The trigger was a government rule: the mines and energy ministry's normative order 136/2026 set the terms for Brazil's first capacity-reserve auction for battery storage[^9]. That auction creates Brazilian domestic demand for cells that does not depend on Argentina or Mexico buying cars.
 
 <!-- k:#6B6558|THE TAKE -->
-## Phase three equals 1.1 times Brazil's electrified market
+## The overcapacity risk only shows up in 2027
 
 Phase three, at 600,000 units, is 1.1 times Brazil's entire electrified market in 2026: 492,889 registrations in eleven months, about 538,000 if annualised[^4]. Even taking half of that market, BYD fills about 270,000 and leaves roughly 330,000 to be sold abroad, where no order has shipped yet[^7].
 
