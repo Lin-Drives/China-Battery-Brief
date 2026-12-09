@@ -1,0 +1,74 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 066 — three phases of capacity against one domestic market and one undelivered export book">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0 H0 V30" fill="none" stroke="#1B2A33" stroke-width="1"/>
+    </pattern>
+    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#C9F24B" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="#0C1017"/>
+  <rect width="1200" height="675" fill="url(#grid)" opacity="0.55"/>
+
+  <text x="48" y="56" font-family="Courier,monospace" font-size="13" letter-spacing="3" fill="#8E97A8">FIGURE 01 · THREE PHASES, TWO SETS OF BUYERS</text>
+  <text x="48" y="110" font-family="Georgia,serif" font-size="34" fill="#F4F0E6">600,000 units of capacity. 100,000 signed exports.</text>
+  <line x1="48" y1="136" x2="1152" y2="136" stroke="#1B2A33"/>
+
+  <!-- left: capacity -->
+  <text x="48" y="186" font-family="Courier,monospace" font-size="13" letter-spacing="2" fill="#F0A832">CAMAÇARI CAPACITY · UNITS A YEAR</text>
+  <text x="48" y="214" font-family="Courier,monospace" font-size="12" fill="#5C6675">PHASE ONE BUILT, PHASE TWO IN PROGRESS, PHASE THREE PLANNED</text>
+
+  <!-- baseline -->
+  <line x1="48" y1="520" x2="1152" y2="520" stroke="#1B2A33" stroke-width="1.5"/>
+
+  <!-- scale: 600,000 = 300px -->
+  <g>
+    <rect x="80" y="445" width="96" height="75" fill="#8E97A8"/>
+    <text x="128" y="432" text-anchor="middle" font-family="Courier,monospace" font-size="15" fill="#F4F0E6">150,000</text>
+    <text x="128" y="548" text-anchor="middle" font-family="Courier,monospace" font-size="12" fill="#8E97A8">PHASE 1</text>
+    <text x="128" y="566" text-anchor="middle" font-family="Courier,monospace" font-size="11" fill="#5C6675">2025 · BUILT</text>
+  </g>
+  <g>
+    <rect x="212" y="370" width="96" height="150" fill="#F0A832"/>
+    <text x="260" y="357" text-anchor="middle" font-family="Courier,monospace" font-size="15" fill="#F4F0E6">300,000</text>
+    <text x="260" y="548" text-anchor="middle" font-family="Courier,monospace" font-size="12" fill="#8E97A8">PHASE 2</text>
+    <text x="260" y="566" text-anchor="middle" font-family="Courier,monospace" font-size="11" fill="#5C6675">DOUBLING</text>
+  </g>
+  <g>
+    <rect x="344" y="220" width="96" height="300" fill="#0C1017" stroke="#C9F24B" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <rect x="344" y="220" width="96" height="300" fill="url(#hatch)" opacity="0.22"/>
+    <text x="392" y="207" text-anchor="middle" font-family="Courier,monospace" font-size="15" fill="#C9F24B">600,000</text>
+    <text x="392" y="548" text-anchor="middle" font-family="Courier,monospace" font-size="12" fill="#8E97A8">PHASE 3</text>
+    <text x="392" y="566" text-anchor="middle" font-family="Courier,monospace" font-size="11" fill="#5C6675">PLANNED</text>
+  </g>
+
+  <!-- domestic run-rate line: 236,000 => 118px -->
+  <line x1="60" y1="402" x2="900" y2="402" stroke="#5ADFC3" stroke-width="1.5" stroke-dasharray="8 5" opacity="0.8"/>
+  <text x="908" y="397" font-family="Courier,monospace" font-size="12" fill="#5ADFC3">BRAZIL RUN-RATE 236,000</text>
+  <text x="908" y="414" font-family="Courier,monospace" font-size="11" fill="#5C6675">11-MONTH REGISTRATIONS, 2026</text>
+
+  <!-- gap callout between phase 1 and run-rate -->
+  <line x1="176" y1="445" x2="176" y2="402" stroke="#F4F0E6" stroke-width="1"/>
+  <text x="186" y="480" font-family="Courier,monospace" font-size="11" fill="#8E97A8">86,000 CARS A YEAR</text>
+  <text x="186" y="496" font-family="Courier,monospace" font-size="11" fill="#8E97A8">ARRIVE AS IMPORTS</text>
+
+  <!-- right: buyers -->
+  <line x1="1120" y1="170" x2="1120" y2="560" stroke="#1B2A33" opacity="0.6"/>
+
+  <g>
+    <rect x="640" y="402" width="96" height="118" fill="#5ADFC3"/>
+    <text x="688" y="389" text-anchor="middle" font-family="Courier,monospace" font-size="15" fill="#F4F0E6">236,000</text>
+    <text x="688" y="548" text-anchor="middle" font-family="Courier,monospace" font-size="12" fill="#8E97A8">BRAZIL</text>
+    <text x="688" y="566" text-anchor="middle" font-family="Courier,monospace" font-size="11" fill="#5C6675">2026 RUN-RATE</text>
+  </g>
+  <g>
+    <rect x="772" y="470" width="96" height="50" fill="#0C1017" stroke="#F0A832" stroke-width="1.5"/>
+    <text x="820" y="457" text-anchor="middle" font-family="Courier,monospace" font-size="15" fill="#F0A832">100,000</text>
+    <text x="820" y="548" text-anchor="middle" font-family="Courier,monospace" font-size="12" fill="#8E97A8">ARGENTINA + MEXICO</text>
+    <text x="820" y="566" text-anchor="middle" font-family="Courier,monospace" font-size="11" fill="#5C6675">SIGNED, NONE SHIPPED</text>
+  </g>
+
+  <text x="48" y="616" font-family="Courier,monospace" font-size="12" fill="#8E97A8">PHASE 3 NEEDS ABOUT 300,000 EXPORTED CARS. THE SIGNED BOOK IS 100,000, DELIVERED FROM Q1 2027 AT THE EARLIEST.</text>
+  <text x="48" y="640" font-family="Courier,monospace" font-size="11" fill="#5C6675">SOURCES: BYD BRASIL 2026-12-02 · CNEVPOST 2026-12-04 · NOTÍCIAS AUTOMOTIVAS 2026-12-06 · REUTERS 2026-03-13 · AUTODATA 2026-10-30</text>
+</svg>

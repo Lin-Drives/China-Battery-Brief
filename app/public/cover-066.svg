@@ -1,0 +1,41 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cover 066 — BYD's Brazil footprint comes into focus as Chinese brands become a force">
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="1.1" fill="#1B2A33"/>
+    </pattern>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5ADFC3" stop-opacity="0.10"/>
+      <stop offset="0.6" stop-color="#5ADFC3" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#0C1017"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+
+  <text x="796" y="196" text-anchor="end" font-family="Georgia,serif" font-size="168" fill="#5ADFC3" opacity="0.07">066</text>
+
+  <g stroke="#C9F24B" stroke-width="2" opacity="0.85">
+    <path d="M18 44 V26 a8 8 0 0 1 8 -8 H44" fill="none"/>
+    <path d="M782 44 V26 a8 8 0 0 0 -8 -8 H756" fill="none"/>
+    <path d="M18 556 V574 a8 8 0 0 0 8 8 H44" fill="none"/>
+    <path d="M782 556 V574 a8 8 0 0 1 -8 8 H756" fill="none"/>
+  </g>
+
+  <text x="48" y="52" font-family="Courier,monospace" font-size="13" letter-spacing="4" fill="#8E97A8">CHINA BATTERY BRIEF</text>
+  <text x="752" y="52" text-anchor="end" font-family="Courier,monospace" font-size="13" letter-spacing="2" fill="#C9F24B">No. 066 · THU 06:00 UTC</text>
+  <line x1="48" y1="72" x2="752" y2="72" stroke="#1B2A33" stroke-width="1"/>
+
+  <text x="48" y="140" font-family="Courier,monospace" font-size="13" letter-spacing="3" fill="#F0A832">SOUTH AMERICA · CAPACITY</text>
+
+  <text x="48" y="252" font-family="Georgia,serif" font-size="46" fill="#F4F0E6">BYD&#39;s Brazil Footprint</text>
+  <text x="48" y="314" font-family="Georgia,serif" font-size="46" fill="#F4F0E6">Comes Into Focus as</text>
+  <text x="48" y="376" font-family="Georgia,serif" font-size="46" fill="#C9F24B">Chinese Brands Become a Force</text>
+
+  <text x="48" y="414" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8E97A8">160,000 cars built in 17 months, 600,000 units of capacity, 100,000 export orders</text>
+
+  <line x1="48" y1="444" x2="752" y2="444" stroke="#1B2A33" stroke-width="1"/>
+  <text x="48" y="472" font-family="Courier,monospace" font-size="12" letter-spacing="1.5" fill="#5C6675">CAMAÇARI · 2 DEC 2026</text>
+  <text x="48" y="502" font-family="Courier,monospace" font-size="13" letter-spacing="1" fill="#5ADFC3">35% DUTY ON A FINISHED IMPORT</text>
+  <text x="48" y="526" font-family="Courier,monospace" font-size="13" letter-spacing="1" fill="#C9F24B">8.9% OF BRAZIL'S NOVEMBER MARKET</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="封面 066 — 比亚迪在巴西布局逐渐明朗，中国企业成为不可忽视的力量">
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="1.1" fill="#1B2A33"/>
+    </pattern>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5ADFC3" stop-opacity="0.10"/>
+      <stop offset="0.6" stop-color="#5ADFC3" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#0C1017"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+
+  <text x="796" y="196" text-anchor="end" font-family="Georgia,serif" font-size="168" fill="#5ADFC3" opacity="0.07">066</text>
+
+  <g stroke="#C9F24B" stroke-width="2" opacity="0.85">
+    <path d="M18 44 V26 a8 8 0 0 1 8 -8 H44" fill="none"/>
+    <path d="M782 44 V26 a8 8 0 0 0 -8 -8 H756" fill="none"/>
+    <path d="M18 556 V574 a8 8 0 0 0 8 8 H44" fill="none"/>
+    <path d="M782 556 V574 a8 8 0 0 1 -8 8 H756" fill="none"/>
+  </g>
+
+  <text x="48" y="52" font-family="Courier,monospace" font-size="13" letter-spacing="4" fill="#8E97A8">CHINA BATTERY BRIEF</text>
+  <text x="752" y="52" text-anchor="end" font-family="Courier,monospace" font-size="13" letter-spacing="2" fill="#C9F24B">No. 066 · 周四 06:00 UTC</text>
+  <line x1="48" y1="72" x2="752" y2="72" stroke="#1B2A33" stroke-width="1"/>
+
+  <text x="48" y="140" font-family="Courier,monospace" font-size="13" letter-spacing="3" fill="#F0A832">南美 · 产能</text>
+
+  <text x="48" y="252" font-family="Georgia,serif" font-size="42" fill="#F4F0E6">比亚迪在巴西布局逐渐明朗，</text>
+  <text x="48" y="314" font-family="Georgia,serif" font-size="42" fill="#F4F0E6">中国企业成为</text>
+  <text x="48" y="376" font-family="Georgia,serif" font-size="42" fill="#C9F24B">不可忽视的力量</text>
+
+  <text x="48" y="414" font-family="Georgia,serif" font-style="italic" font-size="18" fill="#8E97A8">17 个月造出 16 万辆，三阶段年产 60 万辆，出口订单 10 万辆</text>
+
+  <line x1="48" y1="444" x2="752" y2="444" stroke="#1B2A33" stroke-width="1"/>
+  <text x="48" y="472" font-family="Courier,monospace" font-size="12" letter-spacing="1.5" fill="#5C6675">CAMAÇARI · 2026-12-02</text>
+  <text x="48" y="502" font-family="Courier,monospace" font-size="13" letter-spacing="1" fill="#5ADFC3">整车进口关税 35%</text>
+  <text x="48" y="526" font-family="Courier,monospace" font-size="13" letter-spacing="1" fill="#C9F24B">11 月巴西车市份额 8.9%</text>
+</svg>

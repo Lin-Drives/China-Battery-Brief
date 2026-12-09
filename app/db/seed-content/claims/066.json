@@ -1,0 +1,5 @@
+{
+  "issue": 66,
+  "note": "No.066 covers vehicle production, market share, local content and tariffs in Brazil. The drafts carry no energy-unit numbers (GWh/MWh/GW/MW), so the checker's unit-matching scope is empty; the load-bearing figures are vehicle counts, percentages and duties, which it does not unit-match.",
+  "claims": []
+}
