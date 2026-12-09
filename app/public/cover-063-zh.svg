@@ -26,18 +26,18 @@
   <text x="752" y="52" text-anchor="end" font-family="Courier,monospace" font-size="13" letter-spacing="2" fill="#C9F24B">No. 063 · 周四 06:00 UTC</text>
   <line x1="48" y1="72" x2="752" y2="72" stroke="#1B2A33" stroke-width="1"/>
 
-  <text x="48" y="140" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" letter-spacing="4" fill="#F0A832">政策 · 市场</text>
+  <text x="48" y="140" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="15" letter-spacing="4" fill="#F0A832">政策 · 市场</text>
 
-  <text x="48" y="268" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="80" font-weight="600" fill="#F4F0E6">出口填不满</text>
-  <text x="48" y="358" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="80" font-weight="600" fill="#C9F24B">规划产能</text>
+  <text x="48" y="268" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="80" fill="#F4F0E6">出口填不满</text>
+  <text x="48" y="358" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="80" fill="#C9F24B">规划产能</text>
 
-  <text x="48" y="406" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="22" fill="#8E97A8">规划产能近 2TWh，年化需求不到一半；分水岭是规格与成本</text>
+  <text x="48" y="406" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="22" fill="#8E97A8">规划产能近 2TWh，年化需求不到一半；分水岭是规格与成本</text>
 
   <line x1="48" y1="440" x2="752" y2="440" stroke="#1B2A33" stroke-width="1"/>
-  <text x="48" y="468" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" letter-spacing="1.5" fill="#5C6675">2026 年 1—9 月，能量口径</text>
+  <text x="48" y="468" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="13" letter-spacing="1.5" fill="#5C6675">2026 年 1—9 月，能量口径</text>
   <text x="48" y="500" font-family="Courier,monospace" font-size="13" letter-spacing="1" fill="#5ADFC3">销量 595.4GWh</text>
   <text x="300" y="500" font-family="Courier,monospace" font-size="13" letter-spacing="1" fill="#C9F24B">国内装机 84GWh</text>
-  <text x="48" y="524" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#8E97A8">留在国内的比例 14%</text>
+  <text x="48" y="524" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="13" fill="#8E97A8">留在国内的比例 14%</text>
 
-  <text x="48" y="560" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5C6675">填不满的产线，结局是闲置或降价。</text>
+  <text x="48" y="560" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="12" fill="#5C6675">填不满的产线，结局是闲置或降价。</text>
 </svg>

@@ -26,17 +26,17 @@
   <text x="752" y="52" text-anchor="end" font-family="Courier,monospace" font-size="13" letter-spacing="2" fill="#C9F24B">No. 062 · 周四 06:00 UTC</text>
   <line x1="48" y1="72" x2="752" y2="72" stroke="#1B2A33" stroke-width="1"/>
 
-  <text x="48" y="140" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" letter-spacing="4" fill="#F0A832">地缘政治 · 市场</text>
+  <text x="48" y="140" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="15" letter-spacing="4" fill="#F0A832">地缘政治 · 市场</text>
 
-  <text x="48" y="272" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="82" font-weight="600" fill="#F4F0E6">五条规则</text>
-  <text x="48" y="360" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="82" font-weight="600" fill="#C9F24B">并未改变</text>
+  <text x="48" y="272" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="82" fill="#F4F0E6">五条规则</text>
+  <text x="48" y="360" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="82" fill="#C9F24B">并未改变</text>
 
-  <text x="48" y="408" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="23" fill="#8E97A8">美国中期选举换了国会，管电池的规则一条没动</text>
+  <text x="48" y="408" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="23" fill="#8E97A8">美国中期选举换了国会，管电池的规则一条没动</text>
 
   <line x1="48" y1="466" x2="330" y2="466" stroke="#C9F24B" stroke-width="2"/>
   <line x1="470" y1="466" x2="752" y2="466" stroke="#C9F24B" stroke-width="2"/>
-  <text x="400" y="459" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" letter-spacing="2" fill="#8E97A8">推翻否决需三分之二</text>
+  <text x="400" y="459" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="12" letter-spacing="2" fill="#8E97A8">推翻否决需三分之二</text>
   <text x="400" y="488" text-anchor="middle" font-family="Courier,monospace" font-size="10" letter-spacing="1.5" fill="#5C6675">224 / 290 · 53 / 67</text>
 
-  <text x="48" y="560" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5C6675">选举买到的是时间，不是豁免；五件工具原地不动。</text>
+  <text x="48" y="560" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="12" fill="#5C6675">选举买到的是时间，不是豁免；五件工具原地不动。</text>
 </svg>

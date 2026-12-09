@@ -28,10 +28,10 @@
 
   <text x="48" y="140" font-family="Courier,monospace" font-size="13" letter-spacing="3" fill="#F0A832">关税 · 逆变器准入</text>
 
-  <text x="48" y="262" font-family="Georgia,serif" font-size="58" fill="#F4F0E6">电芯加 20% 关税</text>
-  <text x="48" y="340" font-family="Georgia,serif" font-size="52" fill="#C9F24B">逆变器七家有条件获批</text>
+  <text x="48" y="262" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="58" fill="#F4F0E6">电芯加 20% 关税</text>
+  <text x="48" y="340" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="52" fill="#C9F24B">逆变器七家有条件获批</text>
 
-  <text x="48" y="404" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8E97A8">14 份公告、2,121 项税目、7 家供应商</text>
+  <text x="48" y="404" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-style="italic" font-size="19" fill="#8E97A8">14 份公告、2,121 项税目、7 家供应商</text>
 
   <line x1="48" y1="440" x2="752" y2="440" stroke="#1B2A33" stroke-width="1"/>
   <text x="48" y="468" font-family="Courier,monospace" font-size="12" letter-spacing="1.5" fill="#5C6675">HS 8507.60.00 · HS 8504.40.95</text>

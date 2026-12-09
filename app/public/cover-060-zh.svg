@@ -26,17 +26,17 @@
   <text x="752" y="52" text-anchor="end" font-family="Courier,monospace" font-size="13" letter-spacing="2" fill="#C9F24B">No. 060 · 周四 06:00 UTC</text>
   <line x1="48" y1="72" x2="752" y2="72" stroke="#1B2A33" stroke-width="1"/>
 
-  <text x="48" y="140" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" letter-spacing="4" fill="#F0A832">地缘政治 · 市场</text>
+  <text x="48" y="140" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="15" letter-spacing="4" fill="#F0A832">地缘政治 · 市场</text>
 
-  <text x="48" y="268" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="82" font-weight="600" fill="#F4F0E6">缺的</text>
-  <text x="48" y="356" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="82" font-weight="600" fill="#C9F24B">那一层</text>
+  <text x="48" y="268" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="82" fill="#F4F0E6">缺的</text>
+  <text x="48" y="356" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="82" fill="#C9F24B">那一层</text>
 
-  <text x="48" y="404" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="24" fill="#8E97A8">美国管电池，不管资本</text>
+  <text x="48" y="404" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="24" fill="#8E97A8">美国管电池，不管资本</text>
 
   <line x1="48" y1="462" x2="330" y2="462" stroke="#C9F24B" stroke-width="2"/>
   <line x1="470" y1="462" x2="752" y2="462" stroke="#C9F24B" stroke-width="2"/>
   <text x="400" y="455" text-anchor="middle" font-family="Courier,monospace" font-size="11" letter-spacing="2" fill="#8E97A8">COINS</text>
-  <text x="400" y="484" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11" letter-spacing="2" fill="#5C6675">不含电池</text>
+  <text x="400" y="484" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="11" letter-spacing="2" fill="#5C6675">不含电池</text>
 
-  <text x="48" y="560" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#5C6675">五件工具，四件管得到电池，唯独资本出境不管电池。</text>
+  <text x="48" y="560" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="12" fill="#5C6675">五件工具，四件管得到电池，唯独资本出境不管电池。</text>
 </svg>

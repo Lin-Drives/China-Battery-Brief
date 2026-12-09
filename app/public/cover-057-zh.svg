@@ -30,31 +30,31 @@
   <line x1="48" y1="72" x2="752" y2="72" stroke="#1B2A33" stroke-width="1"/>
 
   <!-- title -->
-  <text x="48" y="176" font-family="Georgia,serif" font-size="72" fill="#F4F0E6">不上谈判桌</text>
-  <text x="48" y="238" font-family="Georgia,serif" font-style="italic" font-size="21" fill="#C9F24B">八点成果共识，没有一条提到电池</text>
+  <text x="48" y="176" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="72" fill="#F4F0E6">不上谈判桌</text>
+  <text x="48" y="238" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-style="italic" font-size="21" fill="#C9F24B">八点成果共识，没有一条提到电池</text>
 
   <!-- deal sheet -->
   <text x="48" y="300" font-family="Courier,monospace" font-size="12" letter-spacing="2.2" fill="#8E97A8">会晤成果清单 · 2026 年 9 月 23—25 日</text>
 
   <g font-family="Courier,monospace" font-size="15" letter-spacing="1.2">
-    <text x="48" y="336" fill="#F4F0E6">“300亿对300亿”降税</text>
-    <text x="752" y="336" text-anchor="end" fill="#F4F0E6">两份清单都没有电池</text>
+    <text x="48" y="336" fill="#F4F0E6" font-family="'Noto Serif SC','Songti SC',Georgia,serif">“300亿对300亿”降税</text>
+    <text x="752" y="336" text-anchor="end" fill="#F4F0E6" font-family="'Noto Serif SC','Songti SC',Georgia,serif">两份清单都没有电池</text>
     <line x1="48" y1="351" x2="752" y2="351" stroke="#1B2A33" stroke-width="1"/>
 
-    <text x="48" y="378" fill="#F4F0E6">稀土与关键矿产</text>
-    <text x="752" y="378" text-anchor="end" fill="#F0A832">暂停，未解决</text>
+    <text x="48" y="378" fill="#F4F0E6" font-family="'Noto Serif SC','Songti SC',Georgia,serif">稀土与关键矿产</text>
+    <text x="752" y="378" text-anchor="end" fill="#F0A832" font-family="'Noto Serif SC','Songti SC',Georgia,serif">暂停，未解决</text>
     <line x1="48" y1="393" x2="752" y2="393" stroke="#1B2A33" stroke-width="1"/>
 
-    <text x="48" y="420" fill="#F4F0E6">中美投资理事会</text>
-    <text x="752" y="420" text-anchor="end" fill="#F0A832">只有机制，没有批准</text>
+    <text x="48" y="420" fill="#F4F0E6" font-family="'Noto Serif SC','Songti SC',Georgia,serif">中美投资理事会</text>
+    <text x="752" y="420" text-anchor="end" fill="#F0A832" font-family="'Noto Serif SC','Songti SC',Georgia,serif">只有机制，没有批准</text>
     <line x1="48" y1="435" x2="752" y2="435" stroke="#1B2A33" stroke-width="1"/>
 
-    <text x="48" y="462" fill="#F4F0E6">气候与能源转型</text>
-    <text x="752" y="462" text-anchor="end" fill="#B0432F">全程未提及</text>
+    <text x="48" y="462" fill="#F4F0E6" font-family="'Noto Serif SC','Songti SC',Georgia,serif">气候与能源转型</text>
+    <text x="752" y="462" text-anchor="end" fill="#B0432F" font-family="'Noto Serif SC','Songti SC',Georgia,serif">全程未提及</text>
     <line x1="48" y1="477" x2="752" y2="477" stroke="#1B2A33" stroke-width="1"/>
 
-    <text x="48" y="504" fill="#B0432F">电池 · 电动车 · 储能</text>
-    <text x="752" y="504" text-anchor="end" fill="#B0432F">—— 缺席</text>
+    <text x="48" y="504" fill="#B0432F" font-family="'Noto Serif SC','Songti SC',Georgia,serif">电池 · 电动车 · 储能</text>
+    <text x="752" y="504" text-anchor="end" fill="#B0432F" font-family="'Noto Serif SC','Songti SC',Georgia,serif">—— 缺席</text>
   </g>
 
   <!-- accent block -->

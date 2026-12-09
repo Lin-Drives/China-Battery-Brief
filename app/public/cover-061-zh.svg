@@ -38,10 +38,10 @@
   <polyline points="470,414 520,418 570,424 620,430 670,436 720,440 752,446" fill="none" stroke="#F0A832" stroke-width="3" opacity="0.9"/>
   <circle cx="752" cy="446" r="5" fill="#F0A832"/>
 
-  <text x="48" y="262" font-family="Songti SC,STSong,serif" font-size="92" fill="#F4F0E6">增收</text>
-  <text x="48" y="356" font-family="Songti SC,STSong,serif" font-size="92" fill="#C9F24B">不增利</text>
+  <text x="48" y="262" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="92" fill="#F4F0E6">增收</text>
+  <text x="48" y="356" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="92" fill="#C9F24B">不增利</text>
 
-  <text x="48" y="410" font-family="Georgia,serif" font-style="italic" font-size="22" fill="#8E97A8">电池行业从份额战进入利润战</text>
+  <text x="48" y="410" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-style="italic" font-size="22" fill="#8E97A8">电池行业从份额战进入利润战</text>
 
   <text x="48" y="546" font-family="Courier,monospace" font-size="11" letter-spacing="2" fill="#8E97A8">宁德时代：营收 +58.6%，净利 +14.5%</text>
   <text x="48" y="566" font-family="Courier,monospace" font-size="11" letter-spacing="2" fill="#5C6675">储能需求 +45% · 利润率下行</text>

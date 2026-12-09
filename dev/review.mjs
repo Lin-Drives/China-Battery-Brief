@@ -587,7 +587,10 @@ const TAKE_LABELS = /^(the take|小结|结论|本刊观点|前瞻)$/i;
 function checkTakeLabel(file) {
   const { body } = load(file);
   const isZh = /-zh\.md$/i.test(file) || /[\u4e00-\u9fa5]/.test(file);
-  const want = isZh ? "小结" : "THE TAKE";
+  // Historical Chinese drafts used 本刊观点 / 前瞻; all of them are Chinese labels and
+  // are accepted. What must never survive in a Chinese draft is the English "THE TAKE".
+  const zhAllowed = ["小结", "本刊观点", "前瞻", "结论"];
+  const want = isZh ? zhAllowed.join(" / ") : "THE TAKE";
   const issues = [];
   let kicker = "";
   for (const line of body.split("\n")) {
@@ -598,13 +601,82 @@ function checkTakeLabel(file) {
     }
     if (!line.match(/^##\s+/)) continue;
     if (!TAKE_LABELS.test(kicker)) continue;
-    if (kicker.trim() !== want) {
+    const label = kicker.trim();
+    const ok = isZh ? zhAllowed.includes(label) : label === want;
+    if (!ok) {
       issues.push({
         rule: "L1.takelabel",
         level: "fail",
-        text: kicker.trim() + " → 应为 " + want,
-        detail: "结语 kicker 按语言固定：英文 THE TAKE、中文 小结（voice.md S9）",
+        text: label + " → 应为 " + want,
+        detail: isZh
+          ? "中文稿的结语标签必须是中文（小结；历史期用过 本刊观点 / 前瞻），不能保留英文 THE TAKE（voice.md S9）"
+          : "英文稿的结语 kicker 固定 THE TAKE（voice.md S9）",
       });
+    }
+  }
+  return issues;
+}
+
+/** Cover SVG typography (AGENTS.md §封面图): one serif stack per language, one mono
+ *  stack, no font-weight overrides. Chinese text set in Georgia falls back to the
+ *  system serif, which is how the covers drifted apart between issues. */
+const COVER_FONTS = {
+  mono: "Courier,monospace",
+  en: "Georgia,serif",
+  zh: "'Noto Serif SC','Songti SC',Georgia,serif",
+};
+const CJK_CHAR = /[\u3400-\u9fff]/;
+
+function checkCoverFonts() {
+  const dir = path.join(ROOT, "app", "public");
+  const issues = [];
+  const files = fs.existsSync(dir)
+    ? fs.readdirSync(dir).filter(f => /^cover-.*\.svg$/.test(f)).sort()
+    : [];
+  const famOf = (attrs) => (attrs.match(/font-family="([^"]*)"/) || [])[1];
+  for (const name of files) {
+    const isZh = /-zh\.svg$/.test(name);
+    const svg = fs.readFileSync(path.join(dir, name), "utf8");
+    if (/font-weight=/.test(svg)) {
+      issues.push({ rule: "L1.coverfont", level: "fail", text: name, detail: "封面不用 font-weight，粗细靠字号与颜色区分" });
+    }
+    // linear scan so <text> can inherit font-family from an enclosing <g>
+    const tagRe = /<(\/)?(g|text)\b([^>]*)>/g;
+    const stack = [];
+    let inherited = null;
+    let m;
+    while ((m = tagRe.exec(svg))) {
+      const closing = !!m[1];
+      const tag = m[2];
+      if (tag === "g") {
+        if (closing) inherited = stack.pop() ?? null;
+        else {
+          stack.push(inherited);
+          const fam = famOf(m[3]);
+          if (fam) inherited = fam;
+        }
+        continue;
+      }
+      if (closing) continue;
+      const endIdx = svg.indexOf("</text>", tagRe.lastIndex);
+      const body = svg.slice(tagRe.lastIndex, endIdx === -1 ? undefined : endIdx).replace(/<[^>]+>/g, "").trim();
+      if (endIdx !== -1) tagRe.lastIndex = endIdx + "</text>".length;
+      const fam = famOf(m[3]) ?? inherited;
+      const label = name + (body ? " · " + body.slice(0, 24) : "");
+      if (!fam) {
+        issues.push({ rule: "L1.coverfont", level: "fail", text: label, detail: "文本缺少 font-family（自身与父级 <g> 都没有）" });
+        continue;
+      }
+      if (!Object.values(COVER_FONTS).includes(fam)) {
+        issues.push({ rule: "L1.coverfont", level: "fail", text: label, detail: "字体不在白名单：" + fam });
+        continue;
+      }
+      if (CJK_CHAR.test(body) && fam === COVER_FONTS.en) {
+        issues.push({ rule: "L1.coverfont", level: "fail", text: label, detail: "中文用 Georgia 会回退到系统衬线；中文封面必须写 'Noto Serif SC','Songti SC',Georgia,serif" });
+      }
+      if (!isZh && fam === COVER_FONTS.zh) {
+        issues.push({ rule: "L1.coverfont", level: "fail", text: label, detail: "英文封面不写中文字体栈" });
+      }
     }
   }
   return issues;
@@ -693,8 +765,18 @@ if (args[0] === "--fixtures") {
 }
 const asJson = args.includes("--json");
 const files = args.filter(a => !a.startsWith("--"));
+if (args.includes("--covers")) {
+  const found = checkCoverFonts();
+  if (!found.length) {
+    console.log("covers ok — 字体与字重统一");
+    process.exit(0);
+  }
+  for (const i of found) console.log("  FAIL " + i.rule + " " + i.text + " — " + i.detail);
+  console.log("\n" + found.length + " 处封面字体问题");
+  process.exit(1);
+}
 if (!files.length) {
-  console.error("usage: node dev/review.mjs [--json] <file...> | --fixtures");
+  console.error("usage: node dev/review.mjs [--json] <file...> | --covers | --fixtures");
   process.exit(2);
 }
 process.exit(run(files, asJson) ? 0 : 1);
