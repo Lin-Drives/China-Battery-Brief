@@ -16,7 +16,7 @@
   <line x1="48" y1="144" x2="1152" y2="144" stroke="#1B2A33"/>
 
   <text x="48" y="186" font-family="Georgia,serif" font-size="18" fill="#F0A832">Camaçari capacity · units a year</text>
-  <text x="1152" y="216" text-anchor="end" font-family="Georgia,serif" font-size="18" fill="#5C6675">Phase 1 is 86,000 a year short of the run-rate</text>
+  <text x="1152" y="216" text-anchor="end" font-family="Georgia,serif" font-size="18" fill="#5C6675">Phase 1 is 86,000 a year short of Brazil's run-rate</text>
 
   <line x1="48" y1="560" x2="1152" y2="560" stroke="#1B2A33" stroke-width="1.5"/>
 
@@ -41,7 +41,7 @@
   </g>
 
   <line x1="48" y1="430" x2="700" y2="430" stroke="#5ADFC3" stroke-width="2" stroke-dasharray="9 6"/>
-  <text x="470" y="410" font-family="Georgia,serif" font-size="20" fill="#5ADFC3">Domestic run-rate 236,000</text>
+  <text x="470" y="410" font-family="Georgia,serif" font-size="20" fill="#5ADFC3">Brazil run-rate 236,000</text>
 
   <line x1="720" y1="168" x2="720" y2="640" stroke="#1B2A33"/>
 
