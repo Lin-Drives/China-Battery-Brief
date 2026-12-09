@@ -240,12 +240,51 @@ function checkSections(file) {
 const RIDDLE_HEADING =
   /[一两二三四五几]\s*个\s*(动词|日期|数字|信号|变化|故事|问题|答案|理由|动作|词|事)/;
 
+const normWords = (s) =>
+  s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
+
+/** A heading that only restates the section's first sentence is not a judgement. */
+function headingEchoesFirstSentence(heading, firstSentence) {
+  const a = normWords(heading);
+  const b = normWords(firstSentence);
+  if (!a || !b) return false;
+  if (b.includes(a)) return true;
+  const bigrams = (s) => {
+    const out = new Set();
+    for (let i = 0; i < s.length - 1; i++) out.add(s.slice(i, i + 2));
+    return out;
+  };
+  const A = bigrams(a);
+  const B = bigrams(b);
+  if (!A.size || !B.size) return false;
+  let hit = 0;
+  for (const g of A) if (B.has(g)) hit += 1;
+  return hit / A.size >= 0.7;
+}
+
 function checkHeadings(file) {
   const { body } = load(file);
   const issues = [];
-  for (const line of body.split("\n")) {
+  const lines = body.split("\n");
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
     const h = line.match(/^##\s+(.+?)\s*$/);
     if (!h) continue;
+    let first = "";
+    for (let j = i + 1; j < lines.length; j++) {
+      const para = lines[j].trim();
+      if (!para || para.startsWith("<!--") || para.startsWith("!")) continue;
+      first = para.split(/(?<=[。！？.!?])\s*/)[0];
+      break;
+    }
+    if (first && headingEchoesFirstSentence(h[1], first)) {
+      issues.push({
+        rule: "L1.headingeho",
+        level: "warn",
+        text: h[1],
+        detail: "标题与该节首句重复，改成提炼后的判断（不照抄正文）",
+      });
+    }
     const hit = h[1].match(RIDDLE_HEADING);
     if (hit) {
       issues.push({
