@@ -11,58 +11,52 @@
   <rect width="1200" height="675" fill="#0C1017"/>
   <rect width="1200" height="675" fill="url(#grid)" opacity="0.55"/>
 
-  <text x="48" y="56" font-family="Courier,monospace" font-size="13" letter-spacing="3" fill="#8E97A8">图 01 · 三档产能，两组买家</text>
-  <text x="48" y="110" font-family="Georgia,serif" font-size="34" fill="#F4F0E6">产能 60 万辆，签下的出口订单 10 万辆。</text>
-  <line x1="48" y1="136" x2="1152" y2="136" stroke="#1B2A33"/>
+  <text x="48" y="60" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="2" fill="#8E97A8">图 01 · 三档产能，两组买家</text>
+  <text x="48" y="116" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="36" fill="#F4F0E6">产能 60 万辆，签下的出口订单 10 万辆</text>
+  <line x1="48" y1="144" x2="1152" y2="144" stroke="#1B2A33"/>
 
-  <text x="48" y="186" font-family="Courier,monospace" font-size="13" letter-spacing="2" fill="#F0A832">卡马萨里产能 · 辆／年</text>
-  <text x="48" y="214" font-family="Courier,monospace" font-size="12" fill="#5C6675">一期已建成，二期在建，三期规划中</text>
+  <text x="48" y="196" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="20" fill="#F0A832">卡马萨里产能 · 辆／年</text>
+  <text x="1152" y="216" text-anchor="end" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#5C6675">一期比国内折年销量少约 8.6 万辆</text>
 
-  <line x1="48" y1="520" x2="1152" y2="520" stroke="#1B2A33" stroke-width="1.5"/>
-
-  <g>
-    <rect x="80" y="445" width="96" height="75" fill="#8E97A8"/>
-    <text x="128" y="432" text-anchor="middle" font-family="Courier,monospace" font-size="15" fill="#F4F0E6">15 万</text>
-    <text x="128" y="548" text-anchor="middle" font-family="Courier,monospace" font-size="12" fill="#8E97A8">一期</text>
-    <text x="128" y="566" text-anchor="middle" font-family="Courier,monospace" font-size="11" fill="#5C6675">2025 · 已建成</text>
-  </g>
-  <g>
-    <rect x="212" y="370" width="96" height="150" fill="#F0A832"/>
-    <text x="260" y="357" text-anchor="middle" font-family="Courier,monospace" font-size="15" fill="#F4F0E6">30 万</text>
-    <text x="260" y="548" text-anchor="middle" font-family="Courier,monospace" font-size="12" fill="#8E97A8">二期</text>
-    <text x="260" y="566" text-anchor="middle" font-family="Courier,monospace" font-size="11" fill="#5C6675">产能翻倍</text>
-  </g>
-  <g>
-    <rect x="344" y="220" width="96" height="300" fill="#0C1017" stroke="#C9F24B" stroke-width="1.5" stroke-dasharray="6 4"/>
-    <rect x="344" y="220" width="96" height="300" fill="url(#hatch)" opacity="0.22"/>
-    <text x="392" y="207" text-anchor="middle" font-family="Courier,monospace" font-size="15" fill="#C9F24B">60 万</text>
-    <text x="392" y="548" text-anchor="middle" font-family="Courier,monospace" font-size="12" fill="#8E97A8">三期</text>
-    <text x="392" y="566" text-anchor="middle" font-family="Courier,monospace" font-size="11" fill="#5C6675">规划中</text>
-  </g>
-
-  <line x1="60" y1="402" x2="900" y2="402" stroke="#5ADFC3" stroke-width="1.5" stroke-dasharray="8 5" opacity="0.8"/>
-  <text x="908" y="397" font-family="Courier,monospace" font-size="12" fill="#5ADFC3">国内年销 23.6 万辆</text>
-  <text x="908" y="414" font-family="Courier,monospace" font-size="11" fill="#5C6675">2026 年前 11 个月上牌量折年</text>
-
-  <line x1="176" y1="445" x2="176" y2="402" stroke="#F4F0E6" stroke-width="1"/>
-  <text x="186" y="480" font-family="Courier,monospace" font-size="11" fill="#8E97A8">每年约 8.6 万辆</text>
-  <text x="186" y="496" font-family="Courier,monospace" font-size="11" fill="#8E97A8">以进口或散件进来</text>
-
-  <line x1="1120" y1="170" x2="1120" y2="560" stroke="#1B2A33" opacity="0.6"/>
+  <line x1="48" y1="560" x2="1152" y2="560" stroke="#1B2A33" stroke-width="1.5"/>
 
   <g>
-    <rect x="640" y="402" width="96" height="118" fill="#5ADFC3"/>
-    <text x="688" y="389" text-anchor="middle" font-family="Courier,monospace" font-size="15" fill="#F4F0E6">23.6 万</text>
-    <text x="688" y="548" text-anchor="middle" font-family="Courier,monospace" font-size="12" fill="#8E97A8">巴西</text>
-    <text x="688" y="566" text-anchor="middle" font-family="Courier,monospace" font-size="11" fill="#5C6675">2026 年折年销量</text>
+    <rect x="60" y="477" width="110" height="83" fill="#8E97A8"/>
+    <text x="115" y="458" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="26" fill="#F4F0E6">15 万</text>
+    <text x="115" y="594" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="20" fill="#8E97A8">一期</text>
+    <text x="115" y="620" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#5C6675">2025 · 已建成</text>
   </g>
   <g>
-    <rect x="772" y="470" width="96" height="50" fill="#0C1017" stroke="#F0A832" stroke-width="1.5"/>
-    <text x="820" y="457" text-anchor="middle" font-family="Courier,monospace" font-size="15" fill="#F0A832">10 万</text>
-    <text x="820" y="548" text-anchor="middle" font-family="Courier,monospace" font-size="12" fill="#8E97A8">阿根廷 + 墨西哥</text>
-    <text x="820" y="566" text-anchor="middle" font-family="Courier,monospace" font-size="11" fill="#5C6675">已签约，尚未发运</text>
+    <rect x="200" y="395" width="110" height="165" fill="#F0A832"/>
+    <text x="255" y="376" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="26" fill="#F4F0E6">30 万</text>
+    <text x="255" y="594" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="20" fill="#8E97A8">二期</text>
+    <text x="255" y="620" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#5C6675">产能翻倍</text>
+  </g>
+  <g>
+    <rect x="340" y="230" width="110" height="330" fill="#0C1017" stroke="#C9F24B" stroke-width="2" stroke-dasharray="7 5"/>
+    <rect x="340" y="230" width="110" height="330" fill="url(#hatch)" opacity="0.22"/>
+    <text x="395" y="211" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="26" fill="#C9F24B">60 万</text>
+    <text x="395" y="594" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="20" fill="#8E97A8">三期</text>
+    <text x="395" y="620" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#5C6675">规划中</text>
   </g>
 
-  <text x="48" y="616" font-family="Courier,monospace" font-size="12" fill="#8E97A8">三期需要约 30 万辆出口。已签约 10 万辆，最早 2027 年一季度开始交付。</text>
-  <text x="48" y="640" font-family="Courier,monospace" font-size="11" fill="#5C6675">来源：BYD 巴西 2026-12-02 · CnEVPost 2026-12-04 · Notícias Automotivas 2026-12-06 · Reuters 2026-03-13 · AutoData 2026-10-30</text>
+  <line x1="48" y1="430" x2="700" y2="430" stroke="#5ADFC3" stroke-width="2" stroke-dasharray="9 6"/>
+  <text x="470" y="412" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="20" fill="#5ADFC3">国内折年销量 23.6 万辆</text>
+
+  <line x1="720" y1="168" x2="720" y2="640" stroke="#1B2A33"/>
+
+  <g>
+    <rect x="760" y="430" width="110" height="130" fill="#5ADFC3"/>
+    <text x="815" y="411" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="26" fill="#F4F0E6">23.6 万</text>
+    <text x="815" y="594" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="20" fill="#8E97A8">巴西</text>
+    <text x="815" y="620" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#5C6675">2026 折年</text>
+  </g>
+  <g>
+    <rect x="900" y="505" width="110" height="55" fill="#0C1017" stroke="#F0A832" stroke-width="2"/>
+    <text x="955" y="486" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="26" fill="#F0A832">10 万</text>
+    <text x="955" y="594" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#8E97A8">阿根廷 + 墨西哥</text>
+    <text x="955" y="620" text-anchor="middle" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#5C6675">已签未发</text>
+  </g>
+
+  <text x="48" y="654" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#8E97A8">三期需要约 30 万辆出口 · 已签 10 万辆 · 2027 年一季度起交付 · 来源：BYD 巴西、CnEVPost、Reuters、AutoData</text>
 </svg>
