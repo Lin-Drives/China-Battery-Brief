@@ -1,14 +1,10 @@
-BYD's Camaçari plant built its 160,000th vehicle on 2 December, seventeen months after the first one left the line[^1][^2]. The workforce passed 10,000 the same day, from 3,500 in March and 8,000 in September, and the plant now runs three shifts around the clock[^1].
+BYD's Camaçari plant built its 160,000th vehicle on 2 December, seventeen months after the first one left the line[^1][^2]. The workforce passed 10,000 the same day and the plant now runs three shifts; phase one is rated at 150,000 vehicles a year on R$5.5bn of investment, phase two doubles that to 300,000, and a third would take it to 600,000[^1][^2].
 
-The line that built them is the first of three planned phases. Phase one was designed for 150,000 vehicles a year on R$5.5bn of investment. Phase two, whose welding and paint shops are complete, doubles that to 300,000. A third phase would take it to 600,000[^2].
+BYD registered 216,732 vehicles in Brazil in the first eleven months of 2026, up 139.4% year on year, including 23,483 in November for an 8.9% share of the market[^3]. Chinese brands took 22.1% of November registrations[^3].
 
-BYD registered 216,732 vehicles in Brazil in the first eleven months of 2026, up 139.4% year on year, including 23,483 in November for an 8.9% share of the market[^3]. Chinese brands together took 22.1% of November registrations, and BYD accounted for 40.4% of the Chinese total[^3].
+The electrified segment is growing faster than the car market: 492,889 registrations from January to November, up 160% from 190,007 a year earlier[^4]. November alone added 56,794, or 21.6% of all light vehicles, and 41% of that month's volume had at least one production step performed in Brazil[^4].
 
-The electrified segment it sells into is growing faster than the car market. Registrations of electrified light vehicles reached 492,889 from January to November, up 160% from 190,007 a year earlier, against 223,912 in all of 2025[^4]. November alone added 56,794, which was 21.6% of all light vehicles and 79% plug-in[^4]. Of those, 23,174 units, or 41%, had at least one production step performed in Brazil, up 715% year on year[^4].
-
-That local step is what the tariff schedule was written to force. Since 1 July 2026 a fully assembled electric or hybrid car imported into Brazil pays 35%, up from 25%, the last move in a schedule announced in 2023[^5]. Kits are not the same good. The government reopened a quota for knocked-down assemblies worth about US$463m in June, which is how a plant can report domestic production while importing most of the parts[^5].
-
-BYD puts local content at 35% today, which it says qualifies the plant for Mercosur exports, and at 50% by January 2027. Alexandre Baldy, senior vice president of BYD Brazil, said more than 400 suppliers are homologated, 250 are still in negotiation, and seventeen partner plants are planned inside the Camaçari complex[^6].
+That step is what the tariff schedule was written to force. Since 1 July 2026 a fully assembled electric or hybrid car imported into Brazil pays 35%, up from 25%, the last move in a schedule announced in 2023[^5]. Kits are not the same good: the government reopened a quota for knocked-down assemblies worth about US$463m in June[^5].
 
 ![Capacity built ahead of the buyers: 150,000 units a year in phase one, 300,000 in phase two, 600,000 in phase three, against 236,000 sales inside Brazil and 100,000 export orders](/figures/066-capacity-gap.svg "Figure 01 · Three phases of capacity, two sets of buyers")
 
@@ -19,7 +15,7 @@ Camaçari assembles four models: the Seagull, sold locally as the Dolphin Mini, 
 
 The mix is being adapted to the fuel Brazilians buy rather than the fuel Chinese buyers buy. BYD launched a flex-fuel plug-in hybrid, the Song Pro Super-Híbrido Flex Fuel, in August, and said every hybrid it builds in Brazil from 2027 will run on petrol, ethanol or electricity[^2]. Ethanol has been sold at Brazilian pumps for decades. Once the 35% duty applies, a car that can burn it is the one an imported EV cannot match on price.
 
-Seventeen partner plants are planned for the complex and none is built. The 250 suppliers still in negotiation have no deadline attached to them[^6]. Until those plants are running, the output is assembly work: welding and painting in Camaçari, with most components imported.
+Seventeen partner plants are planned for the complex and none is built. BYD says more than 400 suppliers are homologated and 250 are still in negotiation; local content is 35% today against a target of 50% by January 2027, and the company says 35% already qualifies for Mercosur exports[^6]. Until those plants run, the output is assembly work: welding and painting in Camaçari, with most components imported.
 
 <!-- k:#2F6E77|PART 02 · THE BUYER -->
 ## Brazil buys 236,000 a year; phase one makes 150,000
@@ -33,9 +29,9 @@ The Dolphin Mini, the locally built Seagull, registered 7,963 units in November 
 The risk sits in the 250 suppliers still in negotiation. A 50% local-content target by January 2027 is two quarters away, and 41% of November's electrified volume involved a Brazilian production step, most of it assembly rather than Brazilian-made parts[^4][^6].
 
 <!-- k:#F0A832|PART 03 · THE QUEUE -->
-## The 100,000 export orders have no ship date
+## The 100,000 export orders have no sailing booked
 
-BYD holds export orders for 100,000 vehicles built in Camaçari, split evenly between Argentina and Mexico at 50,000 each[^7]. As of 30 October it had delivered none of them, and Baldy said the plan is to supply the Brazilian market first and start exporting in the first quarter of 2027[^6].
+A ship date is not the signature on the order: it is a booked sailing, meaning a vessel, a loading window and a port slot. BYD holds export orders for 100,000 vehicles built in Camaçari, split evenly between Argentina and Mexico at 50,000 each[^7]. As of 30 October none had been shipped, and Baldy said the plan is to supply the Brazilian market first and start exporting in the first quarter of 2027[^6].
 
 The Mercosur route is open at 35% local content, which the plant already reports, and Argentina is where BYD ranks seventh among brands[^6]. Argentina's own vehicle production fell 16% in the first eleven months of 2026, which makes it a weak absorber for a 50,000-unit order that would arrive faster than the market is growing[^6].
 
