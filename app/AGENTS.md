@@ -14,7 +14,7 @@
 | `npm run check` | 类型检查 `tsc -b`（三个 project：app / node / server）——**提交前必过** |
 | `npm run lint` | ESLint（flat config：js + typescript-eslint + react-hooks + react-refresh） |
 | `npm run format` | Prettier 全量格式化 |
-| `npm test` | `vitest run`（只收集 `api/**/*.test.ts`） |
+| `npm test` | `vitest run`（收集 `api/**/*.test.ts` 与 `src/**/*.test.ts`） |
 | `npm run db:start` / `db:stop` | 启停项目内绿色版 MySQL（`../.local-mysql`） |
 | `npm run db:seed` | 灌入种子数据 |
 | `npm run db:backup` | 备份数据库 + assets（写 `../backups/db/`，保留 N 份） |

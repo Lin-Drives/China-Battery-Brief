@@ -70,8 +70,8 @@ Kimi_Agent_一键中英切换.zip  ← 旧目录结构的历史打包存档，�
 
 ## 六、测试
 
-- 框架：Vitest（`vitest.config.ts`），`environment: "node"`，只收集 `api/**/*.test.ts` / `api/**/*.spec.ts`。
-- **现状：仓库中尚无任何测试文件。** 新增测试应放在 `api/` 内、与被测模块同目录，命名 `*.test.ts`。
+- 框架：Vitest（`vitest.config.ts`），`environment: "node"`，收集 `api/**/*.test.ts` / `api/**/*.spec.ts` 与 `src/**/*.test.ts`。
+- 测试与被测模块同目录，命名 `*.test.ts`（如 `api/lib/csv.test.ts`、`src/lib/assets.test.ts`）。
 - 实际质量门禁是 `npm run check`（tsc）+ `npm run build` + `npm run lint`；改动后端逻辑后建议至少手测 tRPC 接口冒烟（`content.*` 的付费墙截断行为尤其要回归验证）。
 
 ## 七、内容工作流与安全注意
@@ -93,6 +93,7 @@ Kimi_Agent_一键中英切换.zip  ← 旧目录结构的历史打包存档，�
 - **封面图**：当前模型不具备位图生成能力；新刊封面一律程序化绘制 `public/cover-<期号>.svg`（4:3、站点色板：ink-900 底 `#0C1017` / 正文纸色 `#F4F0E6` / volt `#C9F24B` / 辅助 `#F0A832`、`#5ADFC3`、`#8E97A8`），`issues.json` 的 `coverAsset` 指向该 SVG；不依赖外部图片。**字体只有三条**：英文衬线 `Georgia,serif`、中文衬线 `'Noto Serif SC','Songti SC',Georgia,serif`、标签等宽 `Courier,monospace`；**不写 `font-weight`**（粗细靠字号与颜色区分）。中文封面不得用 `Georgia,serif` 排中文（会回退到系统衬线，各期封面就是这样走样的）。由 `node dev/review.mjs --covers` 机械检查，发布前必须 ok。
 - **正文插图（每期一张，只挑一个最重点概念）**：每期正文只挑**一个最核心的概念**配一张程序化 SVG（同站点色板，宽幅约 16:9），放 `public/figures/<期号>-<短名>.svg`，用 Markdown 图片语法插入：`![图注](/figures/xxx.svg "图注")`（`ReaderMarkdown` 已把图片渲染为带边框的 `<figure>`，并把 `title` 作居中 mono 图注）。**宁缺毋滥**：一篇文章只加一张，不要堆图。**画布用 960×540、字号看渲染尺寸**：正文纸面 760px，插图实际只渲染约 712px 宽，所以 1200 画布上的 18px 到屏幕上只有 10.7px。新图统一 960×540 画布，正文 18–20px、数值 22–24px、标题 32–34px、来源行 15px（换算下来正文 ≥13px、来源行 ≥11px）；字体沿用封面三栈（英文 `Georgia,serif`、中文 `'Noto Serif SC','Songti SC',Georgia,serif`、等宽标签 `Courier,monospace`），中文不得用 Courier/Georgia 排（会回退），不写 `font-weight`；**数字一律等宽**（Georgia 用的是老式数字，3/4/5/7/9 会下沉、1 只有 x 高），标题里的数字暂留衬线，见 `docs/format-backlog.md`。由 `node dev/review.mjs --figures` 检查；No.066 之前的遗留图登记在 `dev/figures-legacy.json`，只豁免字号、字体仍受检，改版时按 960×540 重排并移出清单。排版待办（遗留图重排、标题数字、中文数字、通栏方案等）统一记在 `docs/format-backlog.md`。
 - **中英配图/封面一致（红线）**：中英文稿必须各自引用**同语言**的配图与封面——英文用 `<name>.svg`、中文用 `<name>-zh.svg`；中英两版要同时产出，不得只做一版。封面按语言选择已由 `src/lib/cover.ts` 的 `localizedCover` 自动完成（`cover-NNN.* → cover-NNN-zh.*`，缺失时经 `coverFallback` 回退英文，不会破图）；**正文配图**需在中文稿里显式写 `-zh` 路径（渲染层不自动映射）。
+- **改图即时生效（2026-12-14 起）**：封面与正文插图渲染时由 `app/src/lib/assets.ts` 的 `versionedAsset` 自动追加 `?v=<构建版本>`；同名覆盖图片后按正常流程构建部署，读者刷新即取新图，无需 Cloudflare purge。图片文件名不必加版本号。
 - 密钥：`.env` 与 `Kimi_Agent_一键中英切换.zip` 不要读取外传；`api_keys` 表只存哈希。
 - 不要做 git mutation（commit/push/reset 等），除非用户明确要求。
 - **Git 提交规范（用户指定）**：每完成一段完整、可独立说明的改动，就立即提交一次，不把无关变更攒在同一提交中。提交信息一律用**中文**，采用简洁的「动作 + 对象」标准格式（如 `修复首页语言切换按钮可读性`、`更新 info.md 竞品定价核实结果`）；允许同一主题下的多文件合并为一个提交；push 需用户明确授权。

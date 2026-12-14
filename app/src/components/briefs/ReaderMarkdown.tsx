@@ -4,6 +4,7 @@ import ReactMarkdown from 'react-markdown'
 import type { Components } from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import { useLang } from '@/i18n/lang'
+import { versionedAsset } from '@/lib/assets'
 
 /** Flatten React children to plain text (footnote refs render as `<sup>N</sup>`). */
 function collectText(nodes: ReactNode): string {
@@ -346,7 +347,7 @@ export default function ReaderMarkdown({
         return (
           <figure className="my-10">
             <img
-              src={src ?? ''}
+              src={versionedAsset(src) ?? ''}
               alt={alt ?? ''}
               loading="lazy"
               className="w-full rounded-[3px] border"

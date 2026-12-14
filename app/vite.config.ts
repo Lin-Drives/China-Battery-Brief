@@ -7,6 +7,11 @@ import { inspectAttr } from 'plugin-inspect-react-code'
 
 // https://vite.dev/config/
 export default defineConfig({
+  // Every build gets a fresh id. Cover/figure URLs append it as `?v=`, so a
+  // replaced image (same filename) is fetched fresh after deploy.
+  define: {
+    __BUILD_ID__: JSON.stringify(Date.now().toString(36)),
+  },
   plugins: [
     devServer({ entry: "api/boot.ts", exclude: [/^\/(?!api\/).*$/] }),
     inspectAttr(), react()],

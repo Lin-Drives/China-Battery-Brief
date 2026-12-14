@@ -1,4 +1,5 @@
 import type { SyntheticEvent } from 'react'
+import { versionedAsset } from './assets'
 
 /**
  * Localise a cover asset for Chinese readers: `/cover-056.svg` → `/cover-056-zh.svg`.
@@ -11,18 +12,19 @@ export function localizedCover(
   lang: string,
 ): string | undefined {
   if (!asset) return undefined
-  if (lang !== 'zh') return asset
+  if (lang !== 'zh') return versionedAsset(asset)
   const m = asset.match(/^(.*\/cover-\d+)(\.\w+)$/)
-  return m ? `${m[1]}-zh${m[2]}` : asset
+  return versionedAsset(m ? `${m[1]}-zh${m[2]}` : asset)
 }
 
 /** onError handler that swaps a missing localised cover back to the original. */
 export function coverFallback(original: string | null | undefined) {
+  const fallbackUrl = versionedAsset(original)
   return (e: SyntheticEvent<HTMLImageElement>) => {
     const el = e.currentTarget
-    if (original && !el.dataset.fallback) {
+    if (fallbackUrl && !el.dataset.fallback) {
       el.dataset.fallback = '1'
-      el.src = original
+      el.src = fallbackUrl
     }
   }
 }

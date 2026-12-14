@@ -206,7 +206,7 @@ export default function Hero() {
                     {cardCoverLocal ? (
                       <img
                         src={cardCoverLocal}
-                        onError={coverFallback(cardCoverLocal)}
+                        onError={coverFallback(cardCover)}
                         alt={`Issue No. ${latest?.number ?? ''} — ${latest?.title ?? ''}`}
                         className="aspect-[4/3] w-full object-cover"
                       />
