@@ -11,13 +11,14 @@
 - [ ] **回归语料**：用 19 期既有稿 + 注入错误（改数字、错换算、段首空转、引用倒序）测召回与误报
 - [ ] **指标**：每期记录 blocking 数、人工改动行数、模型与脚本分歧数，用来决定哪条规则值得留
 - [ ] **CI/pre-commit**：L1 在提交前与 CI 跑，失败阻断
-- [ ] **Cloudflare 边缘缓存仍 DYNAMIC**：缓存头已生效但 js/css/svg 全部 `cf-cache-status: DYNAMIC`，疑似 zone 有全局 Bypass 规则；到 Caching → Cache Rules 删掉 Bypass 或给 `/assets/` 建 Eligible for cache
+- [ ] **同名 SVG 边缘缓存一个月**：Page Rules 第 2 条（`*` + 静态扩展名）给 `/cover-*.svg`、`/figures/*.svg` 设了 Edge Cache TTL 一个月，发版脚本不 purge，改图后最多一个月发旧图；把 Edge TTL 改成跟随源站，或把规则收窄到 `/assets/*`（顺带可迁到 Cache Rules，Page Rules 已属旧机制）
 - [ ] **站内搜索只覆盖标题**：`issues.list` 的 `q` 只 LIKE `title` / `titleZh`，不搜 dek 与正文；需要全文检索再接索引或拆出搜索接口
 - [ ] **往期分页上限 100**：`Briefs` 现在一次取全量归档（`ARCHIVE_LIMIT = 100`）再在前端排序分页；期数过百后要改回服务端 `offset` 分页
 - [ ] **VPS 磁盘 83%**：`backups/` 每日增长，过 90% 有 MariaDB 风险；缩短保留周期或 pull 回本地
 
 ## 最近完成
 
+- [x] 2026-12-14 **打通 Cloudflare 边缘缓存**：根因是 Page Rules 第 1 条 `chinabatterybrief.com/*` 的 `Cache Level: Bypass` 压住了第 2 条静态资源规则（Page Rules 只执行优先级最高的一条匹配）；停用第 1 条后 `/assets/*.js|css`、`cover-066.svg`、`favicon.svg` 均为 `MISS → HIT`。回归：HTML 仍 `DYNAMIC`（`no-cache`）、`/api/trpc/ping` 仍 `DYNAMIC` + `no-store`；`/assets/*` 浏览器侧仍 `max-age=31536000, immutable`。**影响（用户视角）**：新访客首屏更快更稳，静态文件由就近机房发而不是绕回小服务器；老读者基本无感，浏览器本地缓存本来就覆盖；VPS 少扛重复的静态请求（454MB 内存、同跑 MariaDB、磁盘吃紧时更稳）；页面与功能不变，HTML 不缓存所以新一期照常立即出现；免费版自带，无额外费用
 - [x] 2026-11-25 **No.064 定稿**（数据中心配储主线；英文标题改为 Data Centres Won't Wait Two Years for the Grid；中文结语改「小结」；标题与小节按 S10 统一 16 处，同步 5 张封面）
 - [x] 2026-11-25 **修复 /briefs 翻页**：此前按 `page * PAGE_SIZE` 取回后整段渲染，第 2/3 页会重复显示前一页；改为一次取全量、前端排序分页，并修好搜索词未传给服务端的问题
 - [x] 2026-11-18 **No.063 上线**（标题改为「出口填不满规划产能」；PART 压缩到 3 个；去掉 horizon 小方块；补两类储能对照表、目标结构比例、配储收入口径；引用重排到 22 条并与来源逐条对齐）
