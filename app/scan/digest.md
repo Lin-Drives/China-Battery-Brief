@@ -24,6 +24,15 @@
 - `raw-html/*.html`：官方站/无 RSS 源的原始 HTML 存档（需从中抽取真实条目，不作为独立条目）
 - **占位记录不是新闻**：标题形如 `[HTML] … — 列表页已存档，解析未命中` 的条目（抓取层已不再写入 `_all*.json`，只留在单源文件里供排查）。若在单源文件中看到，去对应 `raw-html/<source>.html` 里抽真实条目；抽不到就在 ⑤ 记一行「需补解析规则」，**不得当作 story 计入聚类**。
 
+## 零、先做素材复核（scan-editor）
+
+动笔前先派 `scan-editor` 子代理（提示词见 `dev/agents/scan-editor.md`）复核当周素材。它只读不改，返回 `material_health` / `stories` / `hotspots` / `lead_recommendation` / `verdict`。主模型按它返回的 JSON 裁决主线、增量与待核实项，再写下面的 digest：
+
+- `scan-editor` 标 `covered` 的选题不进正文，进 ⑤；
+- 它标 `unverified` / `not_found` 的条目，摘要里保留「待核实」；
+- 它报出的抓取缺口（失败源、冷却源、某支柱 0 新增）写进 digest 头部与 ⑤，不得省略。
+- 没有条件派子代理时，可按同一提示词自行执行，输出口径不变。
+
 ## 任务
 
 读取当日 raw 素材，产出《当周扫描简报》（markdown），要求：

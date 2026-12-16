@@ -1,10 +1,11 @@
 # dev/agents
 
-复核提示词的版本化目录。放在仓库里，换机器、换环境都能复现；此前只有一份在 `~/.config/opencode/agent/content-reviewer.md`，没有版本记录。
+复核与选题提示词的版本化目录。放在仓库里，换机器、换环境都能复现；此前只有一份在 `~/.config/opencode/agent/content-reviewer.md`，没有版本记录。
 
 | 文件 | 用途 | 输出 |
 |---|---|---|
 | `content-reviewer.md` | L3 复核：抽取 / 中英对齐 / 语感，三遍独立执行 | 一个 JSON 对象，含 `passA` / `passB` / `passC` 与 `verdict` |
+| `scan-editor.md` | 素材责任编辑：复核当周 raw 素材，整合成事件、判断增量、找出新热点并给选题判断 | 一个 JSON 对象，含 `material_health` / `stories` / `hotspots` / `lead_recommendation` / `verdict` |
 
 ## 怎么跑
 
@@ -14,6 +15,14 @@
 读 dev/agents/content-reviewer.md，按其指示复核
 app/db/seed-content/issue-063.md 与 app/db/seed-content-zh/issue-063-zh.md，只返回 JSON。
 ```
+
+素材复核（整理层动笔前）：
+
+```
+读 dev/agents/scan-editor.md，按它复核 app/scan/2026-12-12/，只返回 JSON。
+```
+
+它在流程里的位置：抓取层 `scan:sources` → **素材复核（scan-editor）** → 主模型裁决主线 → 整理层写 `scan/<日期>/digest.md` → 写稿。`scan-editor` 只读不改，热点判断与待核实项由主模型裁决后落进 digest。
 
 在 opencode 里，保留 `~/.config/opencode/agent/content-reviewer.md` 作为薄包装，引用本文件，避免两份清单各自演化。
 
@@ -25,6 +34,14 @@ app/db/seed-content/issue-063.md 与 app/db/seed-content-zh/issue-063-zh.md，�
 2. 中英之间的数字、专名或限定词不一致。
 
 其余都是 advisory，由编辑裁决。
+
+`scan-editor` 的 blocking 另列在它自己的文件里：把已覆盖主题当新热点、把转载当多源热度、编造/补齐来源、把旧闻或 PR 当趋势、主线无法溯源。
+
+## 素材复核与整理层的分工
+
+- `scan-editor.md`：判断「这批料值不值得做、哪条该做主线」，只读不改，输出 JSON。
+- `app/scan/digest.md`：把裁决后的选题落成当周索引（聚类、分类、字段、溯源格式）。
+- 两者不一致时，以主模型（编辑）的裁决为准；digest 不能把 `scan-editor` 标为 `covered` 的选题重新写成新选题。
 
 ## 和脚本的分工
 
