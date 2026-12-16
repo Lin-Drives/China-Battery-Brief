@@ -6,7 +6,7 @@
 
 ---
 
-## No.067 — CATL's First Sodium-Ion Storage Lot Costs Twice LFP（2026-12-17）
+## No.067 — CATL's Renqiu Sodium Lot Costs Twice Envision's LFP Lot（2026-12-17）
 
 - **主题**：钠电储能首批系统交付：任丘 100MW/400MWh 项目的 10MW/40MWh 钠电标段，1.035 元/Wh，对同项目 90MW/360MWh 磷酸铁锂标段 0.518 元/Wh；CATL 6 月定 2026 年 1GWh 出货目标，点名项目只有 40MWh；BYD 更早交付并过 UL 9540A（TECH + MARKETS）
 - **关键词**：任丘智弘、100MW/400MWh、90MW/360MWh、10MW/40MWh、1.035 元/Wh、0.518 元/Wh、钠电约锂电 2 倍、CATL 6 月称 9 月交付／2026 年底预计 1GWh、首批未披露量、项目未并网、BYD 2025-01 兆瓦级／2026H1 百兆瓦时级、UL 9540A-2026、青岛港 AGV、15,000 次循环（25℃）、-20℃ 较初始容量保持 92%、45℃ 超 10,000 次、20 年、同尺寸、BNEF 2026 产能 273GWh／需求四倍、69 vs 53 美元/kWh、2035 年 8%、CATL 福鼎 40GWh／济宁 160GWh、11 月新增招标 24.32GW/80.39GWh、纯 LFP 21.23GW/71.75GWh 占 89.3%、混合 27 个 7.45GWh、LFP＋钠 4 个 1.96GWh、11 月 4h LFP 最低 0.4868／加权 0.528 元/Wh、四季度看 CATL 全年出货

@@ -1,4 +1,4 @@
-<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="封面 067 — 任丘钠电标段：系统价是磷酸铁锂两倍">
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="封面 067 — 宁德时代任丘钠电标段，价格是远景能源磷酸铁锂标段两倍">
   <defs>
     <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
       <circle cx="13" cy="13" r="1.1" fill="#1B2A33"/>
@@ -28,9 +28,9 @@
 
   <text x="48" y="140" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="14" letter-spacing="2" fill="#F0A832">中国 · 钠离子电池</text>
 
-  <text x="48" y="252" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="42" fill="#F4F0E6">任丘钠电标段</text>
-  <text x="48" y="314" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="42" fill="#F4F0E6">系统价是磷酸铁锂</text>
-  <text x="48" y="376" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="42" fill="#C9F24B">两倍</text>
+  <text x="48" y="252" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="42" fill="#F4F0E6">宁德时代任丘钠电标段</text>
+  <text x="48" y="314" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="42" fill="#F4F0E6">价格是远景能源</text>
+  <text x="48" y="376" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="42" fill="#C9F24B">磷酸铁锂标段两倍</text>
 
   <text x="48" y="414" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-style="italic" font-size="18" fill="#8E97A8">1.035 元/Wh 对 0.518 元/Wh · 400MWh 电站里的 40MWh</text>
 
