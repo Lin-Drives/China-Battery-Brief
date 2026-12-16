@@ -1864,5 +1864,108 @@
         "date": "2026-06-16"
       }
     ]
+  },
+  {
+    "number": 67,
+    "slug": "sodium-storage-price-premium",
+    "title": "CATL's First Sodium-Ion Storage Lot Costs Twice LFP",
+    "dek": "CATL's first batch of sodium-ion storage systems went to a 10MW/40MWh section of a 100MW/400MWh project in Hebei. That section was awarded at 1.035 yuan/Wh, against 0.518 for the LFP section; BYD shipped earlier. The premium now has to be earned on cold-weather performance, safety and cycle life.",
+    "publishedAt": "2026-12-17T06:00:00Z",
+    "isFree": false,
+    "pillars": [
+      "tech-routes",
+      "markets"
+    ],
+    "readingMinutes": 7,
+    "coverAsset": "/cover-067.svg",
+    "contentFile": "issue-067.md",
+    "highlights": [
+      {
+        "tag": "tech",
+        "text": "CATL's first sodium-ion storage batch went to a 10MW/40MWh sodium section of the Renqiu project; the LFP section is 90MW/360MWh."
+      },
+      {
+        "tag": "markets",
+        "text": "The sodium section was awarded at 1.035 yuan/Wh against 0.518 for the LFP section. BNEF expects 2026 sodium cells at $69/kWh vs $53 for Chinese LFP, a premium of about 30%."
+      },
+      {
+        "tag": "risk",
+        "text": "CATL said in June it expected to ship 1GWh of sodium storage in 2026; the only project it has identified has a 40MWh sodium section and is not yet grid-connected."
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "中国储能网",
+        "title": "今日招中标动态｜钠电单价约为锂电2倍！河北任丘100MW/400MWh锂钠混合独立储能系统候选出炉",
+        "url": "https://www.escn.com.cn/news/show-2269762.html",
+        "date": "2026-09-10"
+      },
+      {
+        "outlet": "中国能源网",
+        "title": "从电芯量产到整站交付，宁德时代加速钠电储能规模化落地",
+        "url": "https://www.cnenergynews.cn/article/4UNkOmTXGvZ",
+        "date": "2026-12-11"
+      },
+      {
+        "outlet": "河北省公共资源交易平台",
+        "title": "G1309822600242001任丘智弘100MW400MWh新型技术路线磷酸铁锂电池+钠电池独立储能试点项目储能系统设备采购（一标段：磷酸铁锂电池储能系统）中标结果公示",
+        "url": "https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001002/003001002004/20260915/f9176493-3534-4e30-b3bf-8f74662fbc51.html",
+        "date": "2026-09-15"
+      },
+      {
+        "outlet": "全国公共资源交易平台",
+        "title": "任丘智弘100MW400MWh新型技术路线磷酸铁锂电池+钠电池独立储能试点项目储能系统设备采购（二标段：钠电池储能系统）中标结果公示",
+        "url": "https://www.ggzy.gov.cn/information/deal/html/b/130000/0104/20260915/0013e1d1a98151ef4f7fabe7ac2d3dace814.html",
+        "date": "2026-09-15"
+      },
+      {
+        "outlet": "宁德时代",
+        "title": "宁德时代发布全球首款实证型钠电储能场站解决方案",
+        "url": "https://www.catl.com/news/10052.html",
+        "date": "2026-06-23"
+      },
+      {
+        "outlet": "中国储能网（彭博新能源财经）",
+        "title": "2026年钠离子电池展望：发展势头增强",
+        "url": "https://www.escn.com.cn/news/show-2331035.html",
+        "date": "2026-10-08"
+      },
+      {
+        "outlet": "CATL",
+        "title": "CATL Debuts World's First Field-Validated Sodium-Ion BESS, Bringing Sodium Storage to Commercial Reality",
+        "url": "https://www.catl.com/en/news/6861.html",
+        "date": "2026-06-22"
+      },
+      {
+        "outlet": "中国储能网",
+        "title": "60.2GWh！11月储能采招落地 4h系统最低中标价0.487元/Wh",
+        "url": "https://www.escn.com.cn/news/show-2344459.html",
+        "date": "2026-12-10"
+      },
+      {
+        "outlet": "中国储能网",
+        "title": "80.4GWh！11月储能新增招标容量同比增长45.31%",
+        "url": "https://www.escn.com.cn/news/show-2344012.html",
+        "date": "2026-12-08"
+      },
+      {
+        "outlet": "OFweek 储能网（太瓦储能）",
+        "title": "比亚迪的这把“火”，烧了22个小时！",
+        "url": "https://chuneng.ofweek.com/news/2026-12/ART-180220-12003-30715264.html",
+        "date": "2026-12-07"
+      },
+      {
+        "outlet": "pv magazine",
+        "title": "BYD sodium-ion battery storage system passes UL 9540A large-scale fire test",
+        "url": "https://www.pv-magazine.com/2026/12/08/byd-sodium-ion-battery-storage-system-passes-ul-9540a-large-scale-fire-test/",
+        "date": "2026-12-08"
+      },
+      {
+        "outlet": "CnEVPost",
+        "title": "BYD deploys sodium-ion batteries on Qingdao Port AGV in commercialization push",
+        "url": "https://cnevpost.com/2026/12/11/byd-deploys-sodium-ion-batteries-qingdao-port-agv/",
+        "date": "2026-12-11"
+      }
+    ]
   }
 ]

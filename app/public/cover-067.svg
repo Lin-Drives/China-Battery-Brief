@@ -1,0 +1,41 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cover 067 — CATL's first sodium-ion storage lot costs twice LFP">
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="1.1" fill="#1B2A33"/>
+    </pattern>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5ADFC3" stop-opacity="0.10"/>
+      <stop offset="0.6" stop-color="#5ADFC3" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#0C1017"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+
+  <text x="796" y="196" text-anchor="end" font-family="Georgia,serif" font-size="168" fill="#5ADFC3" opacity="0.07">067</text>
+
+  <g stroke="#C9F24B" stroke-width="2" opacity="0.85">
+    <path d="M18 44 V26 a8 8 0 0 1 8 -8 H44" fill="none"/>
+    <path d="M782 44 V26 a8 8 0 0 0 -8 -8 H756" fill="none"/>
+    <path d="M18 556 V574 a8 8 0 0 0 8 8 H44" fill="none"/>
+    <path d="M782 556 V574 a8 8 0 0 1 -8 8 H756" fill="none"/>
+  </g>
+
+  <text x="48" y="52" font-family="Courier,monospace" font-size="13" letter-spacing="4" fill="#8E97A8">CHINA BATTERY BRIEF</text>
+  <text x="752" y="52" text-anchor="end" font-family="Courier,monospace" font-size="13" letter-spacing="2" fill="#C9F24B">No. 067 · THU 06:00 UTC</text>
+  <line x1="48" y1="72" x2="752" y2="72" stroke="#1B2A33" stroke-width="1"/>
+
+  <text x="48" y="140" font-family="Courier,monospace" font-size="13" letter-spacing="3" fill="#F0A832">CHINA · SODIUM-ION</text>
+
+  <text x="48" y="252" font-family="Georgia,serif" font-size="46" fill="#F4F0E6">CATL&#39;s First Sodium-Ion</text>
+  <text x="48" y="314" font-family="Georgia,serif" font-size="46" fill="#F4F0E6">Storage Lot Costs</text>
+  <text x="48" y="376" font-family="Georgia,serif" font-size="46" fill="#C9F24B">Twice LFP</text>
+
+  <text x="48" y="414" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8E97A8">1.035 yuan/Wh against 0.518 · a 40MWh slice of a 400MWh station</text>
+
+  <line x1="48" y1="444" x2="752" y2="444" stroke="#1B2A33" stroke-width="1"/>
+  <text x="48" y="472" font-family="Courier,monospace" font-size="12" letter-spacing="1.5" fill="#5C6675">RENQIU · 10 DEC 2026</text>
+  <text x="48" y="502" font-family="Courier,monospace" font-size="13" letter-spacing="1" fill="#5ADFC3">SODIUM SECTION 1.035 YUAN/Wh</text>
+  <text x="48" y="526" font-family="Courier,monospace" font-size="13" letter-spacing="1" fill="#C9F24B">40MWh IDENTIFIED OF A 1GWh TARGET</text>
+</svg>

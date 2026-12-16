@@ -1,0 +1,171 @@
+{
+  "issue": 67,
+  "note": "L2 claim ledger. Every unit-bearing number in issue-067 drafts must appear here with a source (url + verbatim quote). The yuan/Wh system prices, dollar/kWh cell estimates, cycle counts and percentages are outside claims.mjs unit parsing; they are source-checked in dev/review.mjs and the content-reviewer pass.",
+  "claims": [
+    {
+      "id": "c-renqiu-100mw",
+      "value": 0.1,
+      "unit": "GW",
+      "basis": "项目规模",
+      "asOf": "2026-09-15",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2269762.html",
+      "quote": "河北任丘智弘100MW/400MWh新型技术路线独立储能试点项目储能系统设备采购中标候选人公示，90MW/360MWh磷酸铁锂标段远景能源以0.518元/Wh居首，10MW/40MWh钠离子标段宁德时代以约1.035元/Wh居首",
+      "note": "两个标段合计 100MW/400MWh"
+    },
+    {
+      "id": "c-renqiu-400mwh",
+      "value": 0.4,
+      "unit": "GWh",
+      "basis": "项目规模",
+      "asOf": "2026-09-15",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2269762.html",
+      "quote": "河北任丘智弘100MW/400MWh新型技术路线独立储能试点项目储能系统设备采购中标候选人公示，90MW/360MWh磷酸铁锂标段远景能源以0.518元/Wh居首，10MW/40MWh钠离子标段宁德时代以约1.035元/Wh居首",
+      "note": "两个标段合计 100MW/400MWh"
+    },
+    {
+      "id": "c-lfp-90mw",
+      "value": 0.09,
+      "unit": "GW",
+      "basis": "标段规模",
+      "asOf": "2026-09-15",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2269762.html",
+      "quote": "河北任丘智弘100MW/400MWh新型技术路线独立储能试点项目储能系统设备采购中标候选人公示，90MW/360MWh磷酸铁锂标段远景能源以0.518元/Wh居首，10MW/40MWh钠离子标段宁德时代以约1.035元/Wh居首",
+      "note": "磷酸铁锂标段 90MW/360MWh（30MW/120MWh 大容量＋60MW/240MWh 长寿命）"
+    },
+    {
+      "id": "c-lfp-360mwh",
+      "value": 0.36,
+      "unit": "GWh",
+      "basis": "标段规模",
+      "asOf": "2026-09-15",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2269762.html",
+      "quote": "河北任丘智弘100MW/400MWh新型技术路线独立储能试点项目储能系统设备采购中标候选人公示，90MW/360MWh磷酸铁锂标段远景能源以0.518元/Wh居首，10MW/40MWh钠离子标段宁德时代以约1.035元/Wh居首",
+      "note": "磷酸铁锂标段 90MW/360MWh"
+    },
+    {
+      "id": "c-sodium-10mw",
+      "value": 0.01,
+      "unit": "GW",
+      "basis": "标段规模",
+      "asOf": "2026-09-15",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2269762.html",
+      "quote": "河北任丘智弘100MW/400MWh新型技术路线独立储能试点项目储能系统设备采购中标候选人公示，90MW/360MWh磷酸铁锂标段远景能源以0.518元/Wh居首，10MW/40MWh钠离子标段宁德时代以约1.035元/Wh居首",
+      "note": "钠离子标段 10MW/40MWh"
+    },
+    {
+      "id": "c-sodium-40mwh",
+      "value": 0.04,
+      "unit": "GWh",
+      "basis": "标段规模",
+      "asOf": "2026-09-15",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2269762.html",
+      "quote": "河北任丘智弘100MW/400MWh新型技术路线独立储能试点项目储能系统设备采购中标候选人公示，90MW/360MWh磷酸铁锂标段远景能源以0.518元/Wh居首，10MW/40MWh钠离子标段宁德时代以约1.035元/Wh居首",
+      "note": "钠离子标段 10MW/40MWh"
+    },
+    {
+      "id": "c-nov-new-24.32gw",
+      "value": 24.32,
+      "unit": "GW",
+      "basis": "月度新增招标",
+      "asOf": "2026-11",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2344012.html",
+      "quote": "11月国内新型储能新增招标规模24.32GW/80.39GWh",
+      "note": "含集采框采，同比增长 45.31%"
+    },
+    {
+      "id": "c-nov-new-80.39gwh",
+      "value": 80.39,
+      "unit": "GWh",
+      "basis": "月度新增招标",
+      "asOf": "2026-11",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2344012.html",
+      "quote": "11月国内新型储能新增招标规模24.32GW/80.39GWh",
+      "note": "含集采框采，同比增长 45.31%"
+    },
+    {
+      "id": "c-nov-lfp-21.23gw",
+      "value": 21.23,
+      "unit": "GW",
+      "basis": "月度新增招标",
+      "asOf": "2026-11",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2344012.html",
+      "quote": "纯磷酸铁锂电池储能新增招标310个、21.23GW/71.75GWh，容量占比89.3%",
+      "note": "纯磷酸铁锂储能新增招标"
+    },
+    {
+      "id": "c-nov-lfp-71.75gwh",
+      "value": 71.75,
+      "unit": "GWh",
+      "basis": "月度新增招标",
+      "asOf": "2026-11",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2344012.html",
+      "quote": "纯磷酸铁锂电池储能新增招标310个、21.23GW/71.75GWh，容量占比89.3%",
+      "note": "纯磷酸铁锂储能新增招标"
+    },
+    {
+      "id": "c-nov-sodium-hybrid-1.96gwh",
+      "value": 1.96,
+      "unit": "GWh",
+      "basis": "月度新增招标",
+      "asOf": "2026-11",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2344012.html",
+      "quote": "磷酸铁锂+钠离子电池4个，容量1.96GWh",
+      "note": "4 个磷酸铁锂＋钠离子混合项目的合计容量，不是钠电单独容量"
+    },
+    {
+      "id": "c-catl-1gwh",
+      "value": 1,
+      "unit": "GWh",
+      "basis": "目标",
+      "asOf": "2026-12",
+      "kind": "source",
+      "url": "https://www.catl.com/en/news/6861.html",
+      "quote": "Cumulative shipments are expected to reach 1 GWh by the end of 2026",
+      "note": "CATL 2026-06-22 全球发布时给出的中国市场 2026 年底累计出货目标"
+    },
+    {
+      "id": "c-catl-fuding-40gwh",
+      "value": 40,
+      "unit": "GWh",
+      "basis": "年产能",
+      "asOf": "2026-06-22",
+      "kind": "source",
+      "url": "https://www.catl.com/en/news/6861.html",
+      "quote": "adding 40 GWh of annual capacity",
+      "note": "福鼎基地新增钠电年产能"
+    },
+    {
+      "id": "c-catl-jining-160gwh",
+      "value": 160,
+      "unit": "GWh",
+      "basis": "规划产能",
+      "asOf": "2026-06-22",
+      "kind": "source",
+      "url": "https://www.catl.com/en/news/6861.html",
+      "quote": "The Jining base in Shandong has planned 160 GWh of sodium-ion production capacity.",
+      "note": "济宁基地规划钠电产能"
+    },
+    {
+      "id": "c-bnef-273gwh",
+      "value": 273,
+      "unit": "GWh",
+      "basis": "2026 年制造产能",
+      "asOf": "2026-10-08",
+      "kind": "source",
+      "url": "https://www.escn.com.cn/news/show-2331035.html",
+      "quote": "273GWh",
+      "note": "BNEF 预计 2026 年全球钠离子电池制造产能；超过 2030 年需求的四倍"
+    }
+  ]
+}

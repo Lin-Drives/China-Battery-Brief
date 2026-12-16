@@ -1,0 +1,46 @@
+<svg width="960" height="540" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 067 — the sodium lot is 10% of the Renqiu site and twice the price of the LFP lot">
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0 H0 V26" fill="none" stroke="#1B2A33" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="540" fill="#0C1017"/>
+  <rect width="960" height="540" fill="url(#grid)" opacity="0.55"/>
+
+  <text x="48" y="38" font-family="Courier,monospace" font-size="18" letter-spacing="2" fill="#8E97A8">FIGURE 01 · ONE SITE, TWO PRICES</text>
+  <text x="48" y="86" font-family="Georgia,serif" font-size="32" fill="#F4F0E6">Sodium is 10% of the site and twice the price</text>
+  <line x1="48" y1="102" x2="912" y2="102" stroke="#1B2A33"/>
+
+  <text x="48" y="142" font-family="Courier,monospace" font-size="18" letter-spacing="1.5" fill="#F0A832">THE SITE · 100MW/400MWh</text>
+  <text x="912" y="142" text-anchor="end" font-family="Courier,monospace" font-size="18" fill="#5C6675">90% LFP · 10% sodium</text>
+
+  <rect x="48" y="160" width="778" height="54" fill="#5ADFC3"/>
+  <rect x="826" y="160" width="86" height="54" fill="#C9F24B"/>
+  <text x="66" y="194" font-family="Georgia,serif" font-size="20" fill="#0C1017">LFP · 90MW/360MWh</text>
+  <line x1="826" y1="186" x2="826" y2="244" stroke="#C9F24B" stroke-width="1.5"/>
+  <text x="912" y="254" text-anchor="end" font-family="Georgia,serif" font-size="18" fill="#C9F24B">Na-ion · 10MW/40MWh</text>
+
+  <text x="48" y="286" font-family="Courier,monospace" font-size="18" letter-spacing="1.5" fill="#F0A832">THE PRICE · YUAN/Wh</text>
+  <text x="912" y="286" text-anchor="end" font-family="Courier,monospace" font-size="18" fill="#5C6675">system equipment, not EPC</text>
+
+  <line x1="44" y1="470" x2="912" y2="470" stroke="#1B2A33" stroke-width="1.5"/>
+
+  <rect x="80" y="392" width="160" height="78" fill="#5ADFC3"/>
+  <text x="160" y="382" text-anchor="middle" font-family="Courier,monospace" font-size="24" fill="#F4F0E6">0.518</text>
+  <text x="160" y="498" text-anchor="middle" font-family="Courier,monospace" font-size="18" fill="#8E97A8">LFP · Sep</text>
+
+  <rect x="280" y="315" width="160" height="155" fill="#C9F24B"/>
+  <text x="360" y="305" text-anchor="middle" font-family="Courier,monospace" font-size="24" fill="#C9F24B">1.035</text>
+  <text x="360" y="498" text-anchor="middle" font-family="Courier,monospace" font-size="18" fill="#C9F24B">Na-ion · Sep</text>
+
+  <rect x="480" y="397" width="160" height="73" fill="#5ADFC3"/>
+  <text x="560" y="387" text-anchor="middle" font-family="Courier,monospace" font-size="22" fill="#F4F0E6">0.4868</text>
+  <text x="560" y="498" text-anchor="middle" font-family="Courier,monospace" font-size="18" fill="#8E97A8">LFP · Nov low</text>
+
+  <rect x="680" y="391" width="160" height="79" fill="#5ADFC3"/>
+  <text x="760" y="381" text-anchor="middle" font-family="Courier,monospace" font-size="24" fill="#F4F0E6">0.528</text>
+  <text x="760" y="498" text-anchor="middle" font-family="Courier,monospace" font-size="18" fill="#8E97A8">LFP · Nov avg</text>
+
+  <text x="48" y="522" font-family="Georgia,serif" font-size="15" fill="#5C6675">Sources: China Energy Storage Network 2026-09-10 / 2026-12-10; Hebei and national public-resource trading results 2026-09-15</text>
+</svg>
