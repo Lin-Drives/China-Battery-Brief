@@ -4,6 +4,7 @@
 
 ## 待办
 
+- [ ] **修复 Firecrawl v1 下线导致 5 个源失败**（2026-12-12 起）：byd / gta / xinhua / reuters / esnews 全部 HTTP 410；`app/scan/run.ts` 仍调用 `api.firecrawl.dev/v1`，需迁到 v2 的 /scrape 与 /search，补测后重扫
 - [ ] **回补 No.044–062 的引用与来源台账**（2026-11-25 确认范围比原记录更宽）：S7 引用位置在 044–062 普遍不合规（`[^1]` 写在句号后），不止 055–062；`sources` 与脚注条数/顺序不一致；047、049、061、062 是 4–5 个 PART 小节；059–062 的 `Three dates` 仍是数量代称。做法：逐期跑 `npm run review`，按 `L1.citation` / `L1.citationorder` / `L1.sourceledger` / `L1.sections` / `L1.heading` 修到全绿，再决定随下期发布还是 `DEPLOY_FORCE=1` 同号重发。**本期已明确暂缓**
 - [ ] **国内独立储能收入结构**：容量电价、现货价差、辅助服务各自的占比，现有脚注支撑不了；先找山东、广东、安徽 2–3 个省的结算披露或典型项目数据，再动笔
 - [ ] **L3 三 pass 审稿**：抽取（claim→证据）、对齐（EN/ZH 数字/专名/限定词）、语感（R1–R8）各用独立上下文 + JSON schema，合并后按 blocking/advisory 分级
@@ -18,6 +19,7 @@
 
 ## 最近完成
 
+- [x] 2026-12-16 **No.067 上线**（任丘项目 10MW/40MWh 钠电标段 1.035 元/Wh，对 90MW/360MWh 磷酸铁锂 0.518 元/Wh；英文标题 CATL's First Sodium-Ion Storage Lot Costs Twice LFP；双语封面与插图；content-reviewer 两轮 blocking 0，剩余 advisory 为 1GWh 用「目标」还是「预期」的编辑口径；review.mjs L1、claims 覆盖通过；deploy-release 成功，生产首页与 API 均为 No.067。群发按 publishedAt 由 VPS cron 在 2026-12-17 06:00 UTC 执行）
 - [x] 2026-12-14 **改图即时生效**：封面与正文插图 URL 由前端自动追加 `?v=<构建版本>`（`src/lib/assets.ts` + `vite.config.ts` 的 `define`），同名覆盖图片后重新构建部署即换 URL；已上线，生产 bundle 版本 `mxne2c1q`。影响（用户视角）：改图后读者刷新即见新图，不用等 4 小时缓存或手动 purge；图片仍照常被浏览器和 Cloudflare 缓存，页面与功能不变；每次构建会刷新所有封面/插图的 URL（图片小，代价可忽略）
 - [x] 2026-12-14 **打通 Cloudflare 边缘缓存**：根因是 Page Rules 第 1 条 `chinabatterybrief.com/*` 的 `Cache Level: Bypass` 压住了第 2 条静态资源规则（Page Rules 只执行优先级最高的一条匹配）；停用第 1 条后 `/assets/*.js|css`、`cover-066.svg`、`favicon.svg` 均为 `MISS → HIT`。回归：HTML 仍 `DYNAMIC`（`no-cache`）、`/api/trpc/ping` 仍 `DYNAMIC` + `no-store`；`/assets/*` 浏览器侧仍 `max-age=31536000, immutable`。**影响（用户视角）**：新访客首屏更快更稳，静态文件由就近机房发而不是绕回小服务器；老读者基本无感，浏览器本地缓存本来就覆盖；VPS 少扛重复的静态请求（454MB 内存、同跑 MariaDB、磁盘吃紧时更稳）；页面与功能不变，HTML 不缓存所以新一期照常立即出现；免费版自带，无额外费用。第 2 条（静态资源 Cache Everything）随后也停用，其 Browser TTL「a month」实测未生效；图片改为 zone 默认 4 小时，静态资源不靠 Page Rule 也能被默认缓存
 - [x] 2026-11-25 **No.064 定稿**（数据中心配储主线；英文标题改为 Data Centres Won't Wait Two Years for the Grid；中文结语改「小结」；标题与小节按 S10 统一 16 处，同步 5 张封面）
