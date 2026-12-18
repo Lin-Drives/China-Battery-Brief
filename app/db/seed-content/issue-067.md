@@ -26,9 +26,11 @@ The first batch does not settle whether the 2x is a pilot price or a structural 
 
 In June, CATL said Chinese deliveries would begin in September and that the cumulative 2026 total is likely 1GWh[^7]. On 10 December it announced the first batch without a volume, and identified one project: the 40MWh sodium section at Renqiu[^1][^2].
 
-The identified 40MWh is 4% of the 1GWh target. CATL has not identified the other volumes. The station is not yet grid-connected; CATL said the first systems had entered "full-station delivery" and would be connected soon[^2].
+The first-batch 40MWh is 4% of the 1GWh target. The station is not yet grid-connected; CATL said the first systems had entered "full-station delivery" and would be connected soon[^2].
 
 BYD's 2025 annual report said it delivered a megawatt-scale polyanion sodium-ion system in January 2025. Its 2026 interim report said it had moved hundred-megawatt-hour-scale sodium-ion storage projects into commercialisation[^10]. BYD announced two more sodium milestones in December. On 4 December it said its MC Cube sodium cabinet passed UL 9540A-2026, a large-scale fire test for thermal runaway and fire propagation in battery storage[^11]. On 11 December it put sodium cells into a port automated guided vehicle (AGV) at Qingdao[^12]. BYD has not disclosed a price for its sodium storage systems; the Renqiu awards are the only system-level price comparison available in the sources reviewed for this issue.
+
+CATL had already disclosed another sodium lot of the same size. The Qiuxian Ruite project in Hebei is also 100MW/400MWh, with 90MW/360MWh of LFP and 10MW/40MWh of sodium; CATL's contract for the sodium section was signed on 14 August 2026[^13]. The two public lots total 80MWh, 8% of the 1GWh target. The rest has not been itemized.
 
 CATL's "first batch" is the first batch of its TENER Sodium product; BYD reports earlier sodium storage shipments[^2][^10]. BNEF says global sodium-ion manufacturing capacity may be 273GWh in 2026 if planned projects come online, more than four times its 2030 demand. It says 98% of capacity planned through 2030 is in China[^6]. CATL alone has added 40GWh of annual sodium capacity at Fuding and has planned 160GWh at Jining[^7].
 
@@ -50,11 +52,11 @@ The premium makes sense at sites where cold winters, high temperatures, tight fi
 <!-- k:#6B6558|THE TAKE -->
 ## The 1GWh shipment target decides the sodium premium
 
-Sodium's first identified commercial shipment is for a 40MWh slice of a 400MWh hybrid station, priced at 1.035 yuan/Wh against 0.518 for the LFP section[^1][^4]. The 1GWh target CATL set in June is 25 times that slice, and the only identified project is not yet connected[^2][^7].
+Sodium's first identified commercial shipment is for a 40MWh slice of a 400MWh hybrid station, priced at 1.035 yuan/Wh against 0.518 for the LFP section[^1][^4]. The 1GWh target CATL set in June is 25 times that slice; the two public 40MWh lots are 8% of it, and the first-batch project is not yet connected[^2][^7][^13].
 
 The 2x is not yet a market verdict. At the cell level, BNEF expects a premium of about 30% versus LFP[^6]. At the system level the sodium lot is twice the LFP lot[^1]; the gap also includes a sodium-specific battery management system, voltage control and a 40MWh order[^1][^5]. The market's benchmark is the four-hour LFP system award at 0.4868 yuan/Wh, set in November[^8].
 
-Sodium can be a niche product for cold and high-temperature sites, or a hedge against lithium prices. BNEF expects an 8% share of stationary storage by 2035, as a complement to LFP[^6]. The number to watch is CATL's 2026 sodium shipment total. A full 1GWh would make the premium a volume problem; a fourth quarter that only confirms the 40MWh Renqiu section would make it structural.
+Sodium can be a niche product for cold and high-temperature sites, or a hedge against lithium prices. BNEF expects an 8% share of stationary storage by 2035, as a complement to LFP[^6]. The number to watch is CATL's 2026 sodium shipment total. A full 1GWh would make the premium a volume problem; a fourth quarter that confirms only the two 40MWh lots would make it structural.
 
 ---
 
@@ -81,3 +83,5 @@ Sodium can be a niche product for cold and high-temperature sites, or a hedge ag
 [^11]: pv magazine — BYD sodium-ion battery storage system passes UL 9540A large-scale fire test, 2026-12-08, [原文](https://www.pv-magazine.com/2026/12/08/byd-sodium-ion-battery-storage-system-passes-ul-9540a-large-scale-fire-test/)。比亚迪 12 月 4 日宣布钠离子电池储能系统通过 UL 9540A-2026 大规模火烧测试；系统采用聚阴离子型钠离子电芯、模块化柜体架构、主动排气与柜间防火隔离。
 
 [^12]: CnEVPost — BYD deploys sodium-ion batteries on Qingdao Port AGV in commercialization push, 2026-12-11, [原文](https://cnevpost.com/2026/12/11/byd-deploys-sodium-ion-batteries-qingdao-port-agv/)。比亚迪称其为全球首台搭载钠离子电池的港口 AGV；报道未披露电池容量或车辆数量。
+
+[^13]: 储能产业网（搜狐财经转载）— 单价约1.035元/Wh！宁德时代再拿两大钠电储能项目！, 2026-09-17, [原文](https://www.sohu.com/a/1077403492_122014422)。报道称宁德时代已中标邱县睿特 100MW/400MWh 项目（90MW/360MWh 磷酸铁锂＋10MW/40MWh 钠离子电池）的钠电标段，并于 2026-08-14 完成合同签署；报道未单独给出邱县标段的每瓦时单价。

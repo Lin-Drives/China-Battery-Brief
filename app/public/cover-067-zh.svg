@@ -37,5 +37,5 @@
   <line x1="48" y1="444" x2="752" y2="444" stroke="#1B2A33" stroke-width="1"/>
   <text x="48" y="472" font-family="Courier,monospace" font-size="12" letter-spacing="1.5" fill="#5C6675">RENQIU · 2026-12-10</text>
   <text x="48" y="502" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="14" fill="#5ADFC3">钠电 1.035 · 磷酸铁锂 0.518 元/Wh</text>
-  <text x="48" y="526" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="14" fill="#C9F24B">1GWh 目标里的 40MWh</text>
+  <text x="48" y="526" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="14" fill="#C9F24B">1GWh 目标里的 80MWh</text>
 </svg>

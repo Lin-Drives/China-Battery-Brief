@@ -166,6 +166,38 @@
       "url": "https://www.escn.com.cn/news/show-2331035.html",
       "quote": "273GWh",
       "note": "BNEF 预计 2026 年全球钠离子电池制造产能；超过 2030 年需求的四倍"
+    },
+    {
+      "id": "c-qiuxian-10mw",
+      "value": 0.01,
+      "unit": "GW",
+      "basis": "标段规模",
+      "asOf": "2026-08-14",
+      "kind": "source",
+      "url": "https://www.sohu.com/a/1077403492_122014422",
+      "quote": "采用 90MW/360MWh 磷酸铁锂搭配 10MW/40MWh 钠离子电池的锂钠混搭架构",
+      "note": "邱县睿特 100MW/400MWh 项目，钠电标段 10MW/40MWh，合同 2026-08-14"
+    },
+    {
+      "id": "c-qiuxian-40mwh",
+      "value": 0.04,
+      "unit": "GWh",
+      "basis": "标段规模",
+      "asOf": "2026-08-14",
+      "kind": "source",
+      "url": "https://www.sohu.com/a/1077403492_122014422",
+      "quote": "采用 90MW/360MWh 磷酸铁锂搭配 10MW/40MWh 钠离子电池的锂钠混搭架构",
+      "note": "邱县睿特 100MW/400MWh 项目，钠电标段 10MW/40MWh，合同 2026-08-14"
+    },
+    {
+      "id": "c-two-public-lots-80mwh",
+      "value": 0.08,
+      "unit": "GWh",
+      "basis": "推算",
+      "asOf": "2026-12-18",
+      "kind": "derived",
+      "from": ["c-sodium-40mwh", "c-qiuxian-40mwh"],
+      "note": "任丘与邱县两处公开的 40MWh 钠电标段合计"
     }
   ]
 }

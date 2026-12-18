@@ -1890,7 +1890,7 @@
       },
       {
         "tag": "risk",
-        "text": "CATL said in June it expected to ship 1GWh of sodium storage in 2026; the only project it has identified has a 40MWh sodium section and is not yet grid-connected."
+        "text": "CATL said in June it expected to ship 1GWh of sodium storage in 2026; its first batch named a 40MWh sodium section and the station is not yet grid-connected."
       }
     ],
     "sources": [
@@ -1965,6 +1965,12 @@
         "title": "BYD deploys sodium-ion batteries on Qingdao Port AGV in commercialization push",
         "url": "https://cnevpost.com/2026/12/11/byd-deploys-sodium-ion-batteries-qingdao-port-agv/",
         "date": "2026-12-11"
+      },
+      {
+        "outlet": "储能产业网（搜狐财经转载）",
+        "title": "单价约1.035元/Wh！宁德时代再拿两大钠电储能项目！",
+        "url": "https://www.sohu.com/a/1077403492_122014422",
+        "date": "2026-09-17"
       }
     ]
   }
