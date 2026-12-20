@@ -72,7 +72,7 @@ Kimi_Agent_一键中英切换.zip  ← 旧目录结构的历史打包存档，�
 
 - 框架：Vitest（`vitest.config.ts`），`environment: "node"`，收集 `api/**/*.test.ts` / `api/**/*.spec.ts` 与 `src/**/*.test.ts`。
 - 测试与被测模块同目录，命名 `*.test.ts`（如 `api/lib/csv.test.ts`、`src/lib/assets.test.ts`）。
-- 实际质量门禁是 `npm run check`（tsc）+ `npm run build` + `npm run lint`；改动后端逻辑后建议至少手测 tRPC 接口冒烟（`content.*` 的付费墙截断行为尤其要回归验证）。
+- 实际质量门禁是 `npm run check`（tsc + license 登记检查）+ `npm run build` + `npm run lint`；改动后端逻辑后建议至少手测 tRPC 接口冒烟（`content.*` 的付费墙截断行为尤其要回归验证）。
 
 ## 七、内容工作流与安全注意
 

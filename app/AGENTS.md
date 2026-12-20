@@ -11,7 +11,8 @@
 | `npm run dev` | 开发模式：Vite dev server（端口 3000），通过 `@hono/vite-dev-server` 把 `api/boot.ts` 挂进同一进程，HMR 同时覆盖前后端 |
 | `npm run build` | 生产构建：`vite build` 输出前端到 `dist/public/`，再 esbuild 打包 `api/boot.ts` 为 `dist/boot.js`（ESM + createRequire banner） |
 | `npm start` | 生产运行：`NODE_ENV=production node dist/boot.js`，由 Hono 静态托管 `dist/public` 并服务 API |
-| `npm run check` | 类型检查 `tsc -b`（三个 project：app / node / server）——**提交前必过** |
+| `npm run check` | 类型检查 `tsc -b`（三个 project：app / node / server）+ license 登记检查（`npm run license:check`）——**提交前必过** |
+| `npm run license:check` | 依赖与素材许可证登记检查：新直接依赖须写进 `../THIRD_PARTY_NOTICES.md`，新图片等素材须登记或加入 `../dev/license-assets.json` |
 | `npm run lint` | ESLint（flat config：js + typescript-eslint + react-hooks + react-refresh） |
 | `npm run format` | Prettier 全量格式化 |
 | `npm test` | `vitest run`（收集 `api/**/*.test.ts` 与 `src/**/*.test.ts`） |

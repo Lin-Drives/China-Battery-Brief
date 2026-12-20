@@ -1,0 +1,23 @@
+{
+  "_comment": "Project-owned artwork allowed by dev/license-check.mjs. Patterns use * and ** on repository-relative POSIX paths. Routine issue covers and figures are matched by pattern; add an entry here only after confirming a new asset is project-owned. Third-party assets belong in THIRD_PARTY_NOTICES.md instead.",
+  "projectAssets": [
+    "app/public/cover-*.svg",
+    "app/public/cover-*.png",
+    "app/public/figures/*.svg",
+    "app/public/favicon*",
+    "app/public/apple-touch-icon.png",
+    "app/public/icon-512.png",
+    "app/public/logo.svg",
+    "app/public/seal-cbb.svg",
+    "app/public/grid-corner.svg",
+    "app/public/about-newsroom.png",
+    "app/public/geopolitics-header.png",
+    "app/public/hero-bg-map.png",
+    "app/public/tech-lfp.png",
+    "app/public/tech-ssb.png",
+    "app/public/tracker-header.png",
+    "docs/assets/architecture.svg",
+    "docs/assets/backup.svg",
+    "docs/assets/hero-banner.svg"
+  ]
+}
