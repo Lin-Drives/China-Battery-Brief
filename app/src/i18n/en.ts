@@ -16,7 +16,7 @@ export const en: Record<string, string> = {
   'nav.subscribe': 'Get the brief',
   'nav.est': 'EST. 2025 · WEEKLY',
   'nav.account': 'Account',
-  'nav.drawerContact': 'DESK@CHINABATTERYBRIEF.COM ◆ SHANGHAI — BERLIN — HONG KONG ◆ EVERY THURSDAY 06:00 UTC',
+  'nav.drawerContact': 'HELLO@CHINABATTERYBRIEF.COM ◆ SHANGHAI — BERLIN — HONG KONG ◆ EVERY THURSDAY 06:00 UTC',
 
   'route.home': 'HOME',
   'route.briefs': 'BRIEFS',
@@ -365,7 +365,7 @@ Object.assign(en, {
   'detail.feedbackToast': 'FEEDBACK LOGGED — THANK YOU',
   'detail.copyLink': 'COPY LINK',
   'detail.linkCopied': 'LINK COPIED',
-  'detail.corrections': 'SPOT AN ERROR? CORRECTIONS@CBBRIEF.COM',
+  'detail.corrections': 'SPOT AN ERROR? HELLO@CHINABATTERYBRIEF.COM',
   'detail.colophon': 'FILED FROM SHANGHAI · {no} ENDS HERE ◆',
   'detail.olderFile': '← OLDER FILE',
   'detail.newerFile': 'NEWER FILE →',
@@ -1131,7 +1131,7 @@ Object.assign(en, {
   'about.reportError': 'REPORT AN ERROR',
   'about.reportLogged': 'EMAIL READY',
   'about.reportLoggedBody':
-    'Send it from your mail client. If nothing opened, write to corrections@cbbrief.com.',
+    'Send it from your mail client. If nothing opened, write to hello@chinabatterybrief.com.',
   'about.reportTitle': 'Report an error',
   'about.reportDesc': 'GOES STRAIGHT TO THE AUTHOR — NOT A TICKET QUEUE.',
   'about.reportPhIssue': 'ISSUE NO. — E.G. 056',
@@ -1142,7 +1142,7 @@ Object.assign(en, {
   'about.reportAriaSource': 'Source',
   'about.reportAriaEmail': 'Email',
   'about.reportSubmit': 'CREATE CORRECTION EMAIL →',
-  'about.fullLog': 'CORRECTIONS@CBBRIEF.COM →',
+  'about.fullLog': 'HELLO@CHINABATTERYBRIEF.COM →',
 
   'about.contact1': 'CONTACT & CORRECTIONS',
   'about.contactHA': 'Every Thursday, ',

@@ -16,7 +16,7 @@ export const zh: Record<string, string> = {
   'nav.subscribe': '订阅简报',
   'nav.est': '创刊于 2025 · 周刊',
   'nav.account': '账户',
-  'nav.drawerContact': 'DESK@CHINABATTERYBRIEF.COM ◆ 上海 — 柏林 — 香港 ◆ 每周四 14:00（北京时间）',
+  'nav.drawerContact': 'HELLO@CHINABATTERYBRIEF.COM ◆ 上海 — 柏林 — 香港 ◆ 每周四 14:00（北京时间）',
 
   'route.home': '首页',
   'route.briefs': '简报',
@@ -360,7 +360,7 @@ Object.assign(zh, {
   'detail.feedbackToast': '反馈已记录——谢谢',
   'detail.copyLink': '复制链接',
   'detail.linkCopied': '链接已复制',
-  'detail.corrections': '发现错误？CORRECTIONS@CBBRIEF.COM',
+  'detail.corrections': '发现错误？HELLO@CHINABATTERYBRIEF.COM',
   'detail.colophon': '发自上海 · {no} 期完 ◆',
   'detail.olderFile': '← 上一份档案',
   'detail.newerFile': '下一份档案 →',
@@ -1105,7 +1105,7 @@ Object.assign(zh, {
   'about.reportError': '报告错误',
   'about.reportLogged': '邮件已生成',
   'about.reportLoggedBody':
-    '请在邮件客户端中发送。如果没有自动打开，可以直接写信至 corrections@cbbrief.com。',
+    '请在邮件客户端中发送。如果没有自动打开，可以直接写信至 hello@chinabatterybrief.com。',
   'about.reportTitle': '报告错误',
   'about.reportDesc': '直接发给作者，不进入工单队列',
   'about.reportPhIssue': '期号 · 例如 056',
@@ -1116,7 +1116,7 @@ Object.assign(zh, {
   'about.reportAriaSource': '来源',
   'about.reportAriaEmail': '邮箱',
   'about.reportSubmit': '生成更正邮件 →',
-  'about.fullLog': 'CORRECTIONS@CBBRIEF.COM →',
+  'about.fullLog': 'HELLO@CHINABATTERYBRIEF.COM →',
 
   'about.contact1': '交流与纠错',
   'about.contactHA': '每周四，',

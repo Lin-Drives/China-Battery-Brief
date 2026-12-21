@@ -172,7 +172,7 @@ export default function CorrectionsEthics() {
           >
             <ReportErrorDialog />
             <a
-              href="mailto:corrections@cbbrief.com"
+              href="mailto:hello@chinabatterybrief.com"
               className="font-mono text-[11px] uppercase tracking-[0.14em] text-faint transition-colors hover:text-volt"
             >
               {t('about.fullLog')}
