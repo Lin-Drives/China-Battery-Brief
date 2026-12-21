@@ -5,7 +5,7 @@
 ## 一、唯一发布入口
 
 ```bash
-cd /Users/hpp/Work/03_Projects/China-Battery-Brief/app
+cd /path/to/China-Battery-Brief/app
 bash scripts/deploy-release.sh
 ```
 

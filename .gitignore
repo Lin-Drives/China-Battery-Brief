@@ -23,3 +23,9 @@ dev/hero-live-*.png
 # claim-check page cache
 dev/.cache/
 dev/.pw/
+
+# Personal Apps Script / Gmail agent (account-specific; not for the public repo)
+dev/apps-script/*.gs
+dev/apps-script/*.mjs
+dev/apps-script/appsscript.json
+docs/gmail-agent.md

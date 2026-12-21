@@ -7,7 +7,7 @@ agent: build
 
 ## 完整指令
 
-先读取 `/Users/hpp/Work/03_Projects/China-Battery-Brief/app/scan/digest.md`，其中定义了整理层的完整任务规范（多源聚类、四大分类、强制溯源、输出格式），严格按它执行。
+先读取 `/path/to/China-Battery-Brief/app/scan/digest.md`，其中定义了整理层的完整任务规范（多源聚类、四大分类、强制溯源、输出格式），严格按它执行。
 
 **工作目录**：`app/scan/`
 
