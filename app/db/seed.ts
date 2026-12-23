@@ -76,7 +76,7 @@ async function seed() {
     .values([
       { company: "CATL", siteName: "Debrecen P1", country: "Hungary", countryCode: "HU", city: "Debrecen", lat: 47.53, lng: 21.63, status: "construction", capacityGwh: 100, chemistry: ["LFP", "NMC"], sopDate: "2026", partners: ["BMW (reported)", "Mercedes-Benz (reported)"], sourceUrls: ["https://www.china-ceec.org"], notes: "Phase-1 40 GWh fully booked; cell production early 2026; €7.34bn total investment." },
       { company: "CATL", siteName: "Zaragoza JV (Contemporary Star Energy)", country: "Spain", countryCode: "ES", city: "Figueruelas", lat: 41.65, lng: -0.88, status: "construction", capacityGwh: 50, chemistry: ["LFP"], sopDate: "2026-2028", partners: ["Stellantis (50/50)"], sourceUrls: ["https://electrive.com"], notes: "€4.1bn; groundbreaking 2025-11-26; >€300m EU funding." },
-      { company: "CATL", siteName: "Karawang (Dragon project)", country: "Indonesia", countryCode: "ID", city: "Karawang", lat: -6.35, lng: 107.3, status: "construction", capacityGwh: 6.9, chemistry: ["NMC"], sopDate: "2026-2028", partners: ["Antam", "IBC"], sourceUrls: ["https://batterytechonline.com"], notes: "~$6bn nickel-to-battery integration; phase-1 6.9 GWh/yr." },
+      { company: "CATL", siteName: "Karawang (Dragon project)", country: "Indonesia", countryCode: "ID", city: "Karawang", lat: -6.35, lng: 107.3, status: "operating", capacityGwh: 6.9, chemistry: ["LFP", "NMC"], sopDate: "2026-12-09", partners: ["CBL", "ANTAM", "IBC"], sourceUrls: ["https://www.catl.com/en/news/7101.html", "https://www.cnbcindonesia.com/news/20261211165518-4-793411/sudah-resmi-beroperasi-mayoritas-baterai-ev-karawang-berjenis-lithium"], notes: "Inaugurated 2026-12-09 (groundbreaking 2025-06-29, 17 months); phase-1 6.9 GWh/yr cells & modules for EV and BESS; LFP + NMC (LFP majority); $670m phase-1 within ~$6bn integrated nickel-to-battery project (CBL/ANTAM/IBC); 15 GWh/yr expansion planned." },
       { company: "CATL (lic.)", siteName: "BlueOval Battery Park Michigan", country: "USA", countryCode: "US", city: "Marshall, MI", lat: 42.27, lng: -84.96, status: "construction", capacityGwh: 20, chemistry: ["LFP"], sopDate: "2026", partners: ["Ford (LRS licensee)"], sourceUrls: ["https://fordauthority.com"], notes: "Wholly Ford-owned; CATL LFP licensing (LRS). Cut from 35→20 GWh; PFE rules threaten 45X." },
       { company: "CATL", siteName: "Erfurt (CATT)", country: "Germany", countryCode: "DE", city: "Arnstadt", lat: 50.83, lng: 10.95, status: "operating", capacityGwh: 14, chemistry: ["NMC"], sopDate: "2022", partners: [], sourceUrls: [], notes: "CATL's first European plant, ~€1.8bn." },
       { company: "BYD", siteName: "Camaçari", country: "Brazil", countryCode: "BR", city: "Camaçari, Bahia", lat: -12.7, lng: -38.32, status: "operating", capacityGwh: 15, chemistry: ["LFP"], sopDate: "2025", partners: [], sourceUrls: ["https://globalchinaev.com"], notes: "100,000th vehicle 2026-07-16; on Brazil 'dirty list' Apr 2026 over contractor labor abuses." },
@@ -94,7 +94,17 @@ async function seed() {
       { company: "Sunwoda", siteName: "Nyíregyháza", country: "Hungary", countryCode: "HU", city: "Nyíregyháza", lat: 47.95, lng: 21.72, status: "construction", capacityGwh: 20, chemistry: ["NMC"], sopDate: "2026-2027", partners: [], sourceUrls: ["https://euractiv.com"], notes: "~€1.43bn greenfield; EU approved €264m state aid Aug 2025." },
       { company: "Envision AESC", siteName: "Bowling Green", country: "USA", countryCode: "US", city: "Bowling Green, KY", lat: 36.98, lng: -86.44, status: "construction", capacityGwh: 30, chemistry: ["NMC"], sopDate: "2026-2027", partners: ["Nissan"], sourceUrls: [], notes: "Under construction as of Apr 2026." },
     ])
-    .onDuplicateKeyUpdate({ set: { status: sql`values(status)`, capacityGwh: sql`values(capacityGwh)`, notes: sql`values(notes)` } });
+    .onDuplicateKeyUpdate({
+      set: {
+        status: sql`values(status)`,
+        capacityGwh: sql`values(capacityGwh)`,
+        chemistry: sql`values(chemistry)`,
+        sopDate: sql`values(sopDate)`,
+        partners: sql`values(partners)`,
+        sourceUrls: sql`values(sourceUrls)`,
+        notes: sql`values(notes)`,
+      },
+    });
   console.log("factories ✓");
 
   /* ---------- Policy events (Policy Desk — China's rulebook) ---------- */

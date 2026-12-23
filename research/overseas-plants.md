@@ -1,13 +1,13 @@
 # 海外建厂与出海
 
-> 最后整理：2026-08。项目状态易变；任何投产、暂停、融资或产能数字在发刊前均须复核近期信源。完整历史与来源见归档 §1。
+> 最后整理：2026-08；2026-12-23 复核 CATL 印尼 Karawang。项目状态易变；任何投产、暂停、融资或产能数字在发刊前均须复核近期信源。完整历史与来源见归档 §1。
 
 ## CATL
 
 - 德国 Erfurt 是 CATL 欧洲首座工厂，约 14 GWh，已运营
 - 匈牙利 Debrecen 规划最高 100 GWh；一期 40 GWh 的投产节奏、许可和用工情况须按近期报道复核
 - 西班牙 Zaragoza 是与 Stellantis 的 50:50 合资项目，规划最高 50 GWh；建设与投产节点存在不同报道口径
-- 印尼“Dragon”项目覆盖镍资源、材料、电芯与回收，Karawang 一期规划 6.9 GWh/年
+- 印尼“Dragon”项目覆盖镍资源、材料、电芯与回收；Karawang 一期 6.9 GWh/年：2025-06-29 奠基、2026-12-09 正式揭幕（约 17 个月）；初期投资 6.7 亿美元，LFP 为主、NMC 按 OEM 需求生产，本地化率 55%；计划扩至 15 GWh/年。同一体化项目总投资约 60 亿美元（CBL、ANTAM、IBC）。https://www.catl.com/en/news/7101.html ｜ https://www.cnbcindonesia.com/news/20261211165518-4-793411/sudah-resmi-beroperasi-mayoritas-baterai-ev-karawang-berjenis-lithium
 - 福特 BlueOval Battery Park 是技术授权模式的重要样本；其产能、投产节点和美国补贴资格高度受政策影响
 
 ## BYD 与其他企业
