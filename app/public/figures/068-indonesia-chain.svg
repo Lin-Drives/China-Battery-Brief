@@ -1,0 +1,49 @@
+<svg width="960" height="540" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 068 — the Karawang cell plant is operating at 6.9 GWh, while the HPAL smelter and battery-material plant that feed it are still to be completed">
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0 H0 V26" fill="none" stroke="#1B2A33" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="540" fill="#0C1017"/>
+  <rect width="960" height="540" fill="url(#grid)" opacity="0.55"/>
+
+  <text x="48" y="38" font-family="Courier,monospace" font-size="18" letter-spacing="2" fill="#8E97A8">FIGURE 01 · ONE CHAIN, TWO CALENDARS</text>
+  <text x="48" y="86" font-family="Georgia,serif" font-size="32" fill="#F4F0E6">Cells are live; the nickel link is due in 2028</text>
+  <line x1="48" y1="102" x2="912" y2="102" stroke="#1B2A33"/>
+
+  <text x="48" y="136" font-family="Courier,monospace" font-size="18" letter-spacing="1.5" fill="#F0A832">THE INDONESIA BATTERY CHAIN · STATUS AT 9 DEC 2026</text>
+
+  <rect x="48" y="152" width="198" height="244" fill="#0C1017" stroke="#5C6675" stroke-width="1.5"/>
+  <text x="62" y="184" font-family="Courier,monospace" font-size="18" letter-spacing="1" fill="#8E97A8">01 · NICKEL</text>
+  <text x="62" y="246" font-family="Georgia,serif" font-size="28" fill="#F4F0E6">Halmahera</text>
+  <text x="62" y="288" font-family="Georgia,serif" font-size="18" fill="#8E97A8">Antam ore</text>
+  <text x="62" y="314" font-family="Georgia,serif" font-size="18" fill="#8E97A8">concession</text>
+  <text x="62" y="378" font-family="Courier,monospace" font-size="18" letter-spacing="1" fill="#5C6675">ORE SOURCE</text>
+
+  <rect x="270" y="152" width="198" height="244" fill="#0C1017" stroke="#F0A832" stroke-width="1.5"/>
+  <text x="284" y="184" font-family="Courier,monospace" font-size="18" letter-spacing="1" fill="#F0A832">02 · HPAL</text>
+  <text x="284" y="246" font-family="Georgia,serif" font-size="28" fill="#F4F0E6">55,000 t/yr</text>
+  <text x="284" y="288" font-family="Georgia,serif" font-size="18" fill="#8E97A8">nickel, as MHP</text>
+  <text x="284" y="314" font-family="Georgia,serif" font-size="18" fill="#8E97A8">target completion</text>
+  <text x="284" y="378" font-family="Courier,monospace" font-size="18" letter-spacing="1" fill="#F0A832">DEC 2028</text>
+
+  <rect x="492" y="152" width="198" height="244" fill="#0C1017" stroke="#F0A832" stroke-width="1.5"/>
+  <text x="506" y="184" font-family="Courier,monospace" font-size="18" letter-spacing="1" fill="#F0A832">03 · MATERIALS</text>
+  <text x="506" y="246" font-family="Georgia,serif" font-size="28" fill="#F4F0E6">31,600 t/yr</text>
+  <text x="506" y="288" font-family="Georgia,serif" font-size="18" fill="#8E97A8">cathode material</text>
+  <text x="506" y="314" font-family="Georgia,serif" font-size="18" fill="#8E97A8">broke ground</text>
+  <text x="506" y="378" font-family="Courier,monospace" font-size="18" letter-spacing="1" fill="#F0A832">9 DEC 2026</text>
+
+  <rect x="714" y="152" width="198" height="244" fill="#C9F24B"/>
+  <text x="728" y="184" font-family="Courier,monospace" font-size="18" letter-spacing="1" fill="#0C1017">04 · CELLS</text>
+  <text x="728" y="246" font-family="Georgia,serif" font-size="28" fill="#0C1017">6.9 GWh/yr</text>
+  <text x="728" y="288" font-family="Georgia,serif" font-size="18" fill="#0C1017">cells + modules</text>
+  <text x="728" y="314" font-family="Georgia,serif" font-size="18" fill="#0C1017">EV + BESS</text>
+  <text x="728" y="378" font-family="Courier,monospace" font-size="18" letter-spacing="1" fill="#0C1017">OPERATING NOW</text>
+
+  <line x1="48" y1="432" x2="912" y2="432" stroke="#1B2A33" stroke-width="1.5"/>
+  <text x="48" y="464" font-family="Courier,monospace" font-size="20" letter-spacing="1.5" fill="#F0A832">LOCAL CONTENT · 55%</text>
+  <text x="48" y="492" font-family="Georgia,serif" font-size="18" fill="#F4F0E6">Above 60% when HPAL and materials start · 15 GWh expansion from 2027</text>
+  <text x="48" y="516" font-family="Georgia,serif" font-size="15" fill="#5C6675">Sources: CATL 2026-12-09; ANTARA 2026-12-11; CNBC Indonesia 2026-12-11; East Asia Brief 2026-12-09</text>
+</svg>

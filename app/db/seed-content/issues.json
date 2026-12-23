@@ -1973,5 +1973,66 @@
         "date": "2026-09-17"
       }
     ]
+  },
+  {
+    "number": 68,
+    "slug": "indonesia-nickel-to-cell",
+    "title": "From Nickel to Cells: CATL's Indonesia Project Starts at 6.9 GWh",
+    "dek": "CATL opened a 6.9 GWh cell plant in Karawang on 9 December, 17 months after breaking ground. The HPAL smelter and battery-material plant meant to supply it broke ground the same day; certified local content is 55% and most first-phase output is LFP.",
+    "publishedAt": "2026-12-24T06:00:00Z",
+    "isFree": false,
+    "pillars": [
+      "overseas-capacity",
+      "markets"
+    ],
+    "readingMinutes": 7,
+    "coverAsset": "/cover-068.svg",
+    "contentFile": "issue-068.md",
+    "highlights": [
+      {
+        "tag": "capacity",
+        "text": "CATL and its Indonesian partners inaugurated the 6.9 GWh Karawang cell plant on 9 December, 17 months after groundbreaking; phase one makes LFP cells and modules, with NMC for some OEM orders."
+      },
+      {
+        "tag": "markets",
+        "text": "IBC says most first-phase output is exported, mainly for global BESS demand, and expects domestic sales to rise in 2027. The plant targets 15 GWh, with construction starting in 2027."
+      },
+      {
+        "tag": "risk",
+        "text": "Certified local content is 55%. The HPAL smelter and battery-material plant meant to push it above 60% only broke ground on the same day; HPAL's completion target is December 2028."
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "CATL",
+        "title": "CATL and Partners Celebrate Inauguration of Indonesia Battery Plant",
+        "url": "https://www.catl.com/en/news/7101.html",
+        "date": "2026-12-09"
+      },
+      {
+        "outlet": "ANTARA",
+        "title": "Karawang dan jarak antara dua upacara",
+        "url": "https://www.antaranews.com/berita/5913783/karawang-dan-jarak-antara-dua-upacara",
+        "date": "2026-12-11"
+      },
+      {
+        "outlet": "East Asia Brief",
+        "title": "CATL starts $670 million battery cell output at Karawang plant",
+        "url": "https://eastasiabrief.com/batteries-ev/catl-starts-670-million-battery-cell-output-karawang-plant-2169",
+        "date": "2026-12-09"
+      },
+      {
+        "outlet": "CNBC Indonesia",
+        "title": "Sudah Resmi Beroperasi, Mayoritas Baterai EV Karawang Berjenis Lithium",
+        "url": "https://www.cnbcindonesia.com/news/20261211165518-4-793411/sudah-resmi-beroperasi-mayoritas-baterai-ev-karawang-berjenis-lithium",
+        "date": "2026-12-11"
+      },
+      {
+        "outlet": "CNBC Indonesia",
+        "title": "Produksi Baterai EV di Pabrik Karawang Mayoritas Masih Buat Ekspor!",
+        "url": "https://www.cnbcindonesia.com/news/20261211133857-4-793302/produksi-baterai-ev-di-pabrik-karawang-mayoritas-masih-buat-ekspor",
+        "date": "2026-12-11"
+      }
+    ]
   }
 ]

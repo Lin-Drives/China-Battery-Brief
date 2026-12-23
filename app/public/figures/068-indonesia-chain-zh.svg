@@ -1,0 +1,49 @@
+<svg width="960" height="540" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="图 068 — 卡拉旺一期电芯厂已在产，为其供镍的 HPAL 冶炼厂与电池材料厂仍在建设">
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0 H0 V26" fill="none" stroke="#1B2A33" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="540" fill="#0C1017"/>
+  <rect width="960" height="540" fill="url(#grid)" opacity="0.55"/>
+
+  <text x="48" y="38" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="2" fill="#8E97A8">图 01 · 一条链，两个日期</text>
+  <text x="48" y="86" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="32" fill="#F4F0E6">电芯已投产；镍这一环要到 2028 年</text>
+  <line x1="48" y1="102" x2="912" y2="102" stroke="#1B2A33"/>
+
+  <text x="48" y="136" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="1.5" fill="#F0A832">印尼电池链 · 截至 2026-12-09 的状态</text>
+
+  <rect x="48" y="152" width="198" height="244" fill="#0C1017" stroke="#5C6675" stroke-width="1.5"/>
+  <text x="62" y="184" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="1" fill="#8E97A8">01 · 镍矿</text>
+  <text x="62" y="246" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="28" fill="#F4F0E6">哈马黑拉</text>
+  <text x="62" y="288" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#8E97A8">Antam 矿石</text>
+  <text x="62" y="314" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#8E97A8">特许权</text>
+  <text x="62" y="378" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="1" fill="#5C6675">原料</text>
+
+  <rect x="270" y="152" width="198" height="244" fill="#0C1017" stroke="#F0A832" stroke-width="1.5"/>
+  <text x="284" y="184" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="1" fill="#F0A832">02 · HPAL</text>
+  <text x="284" y="246" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="28" fill="#F4F0E6">5.5 万吨/年</text>
+  <text x="284" y="288" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#8E97A8">镍，以 MHP 计</text>
+  <text x="284" y="314" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#8E97A8">目标完工</text>
+  <text x="284" y="378" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="1" fill="#F0A832">2028 年 12 月</text>
+
+  <rect x="492" y="152" width="198" height="244" fill="#0C1017" stroke="#F0A832" stroke-width="1.5"/>
+  <text x="506" y="184" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="1" fill="#F0A832">03 · 材料</text>
+  <text x="506" y="246" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="28" fill="#F4F0E6">31,600 吨/年</text>
+  <text x="506" y="288" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#8E97A8">正极材料</text>
+  <text x="506" y="314" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#8E97A8">奠基</text>
+  <text x="506" y="378" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="1" fill="#F0A832">2026-12-09</text>
+
+  <rect x="714" y="152" width="198" height="244" fill="#C9F24B"/>
+  <text x="728" y="184" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="1" fill="#0C1017">04 · 电芯</text>
+  <text x="728" y="246" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="28" fill="#0C1017">6.9 GWh/年</text>
+  <text x="728" y="288" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#0C1017">电芯与模组</text>
+  <text x="728" y="314" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#0C1017">EV + BESS</text>
+  <text x="728" y="378" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="1" fill="#0C1017">已投产</text>
+
+  <line x1="48" y1="432" x2="912" y2="432" stroke="#1B2A33" stroke-width="1.5"/>
+  <text x="48" y="464" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="20" letter-spacing="1.5" fill="#F0A832">本地含量 · 55%</text>
+  <text x="48" y="492" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#F4F0E6">HPAL 与材料厂投运后预计超 60%；2027 年起目标 15 GWh</text>
+  <text x="48" y="516" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="15" fill="#5C6675">来源：CATL 2026-12-09；ANTARA 2026-12-11；CNBC Indonesia 2026-12-11；East Asia Brief 2026-12-09</text>
+</svg>

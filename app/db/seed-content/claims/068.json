@@ -1,0 +1,39 @@
+{
+  "issue": 68,
+  "note": "L2 claim ledger for No.068. Unit-bearing draft numbers are registered here; percentages, dates, dollar figures and tonne capacities are source-checked in the drafts and review.",
+  "claims": [
+    {
+      "id": "c-karawang-6-9gwh",
+      "value": 6.9,
+      "unit": "GWh",
+      "basis": "Karawang 一期年产能",
+      "asOf": "2026-12-09",
+      "kind": "source",
+      "url": "https://www.catl.com/en/news/7101.html",
+      "quote": "With an annual production capacity of 6.9 GWh for the first phase",
+      "note": "一期电芯与模组年产能"
+    },
+    {
+      "id": "c-karawang-expansion-15gwh",
+      "value": 15,
+      "unit": "GWh",
+      "basis": "Karawang 扩产目标年产能",
+      "asOf": "2026-12-11",
+      "kind": "source",
+      "url": "https://www.cnbcindonesia.com/news/20261211165518-4-793411/sudah-resmi-beroperasi-mayoritas-baterai-ev-karawang-berjenis-lithium",
+      "quote": "selanjutnya akan dikembangkan hingga mencapai 15 GWh per tahun",
+      "note": "扩产部分将从 2027 年开始建设"
+    },
+    {
+      "id": "c-hli-green-power-20gwh",
+      "value": 20,
+      "unit": "GWh",
+      "basis": "HLI Green Power Karawang 工厂扩产后年产能",
+      "asOf": "2026-12-09",
+      "kind": "source",
+      "url": "https://eastasiabrief.com/batteries-ev/catl-starts-670-million-battery-cell-output-karawang-plant-2169",
+      "quote": "expand total site output to 20 GWh",
+      "note": "竞争对照；非 CATIB 产能"
+    }
+  ]
+}
