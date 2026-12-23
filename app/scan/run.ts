@@ -63,19 +63,32 @@ function todayDir(): string {
   return new Date().toISOString().slice(0, 10)
 }
 
+/** 网络层瞬时错误（不含 HTTP 4xx/5xx）：值得隔一会儿再试一次。 */
+function isTransientFetchError(e: unknown): boolean {
+  if (!(e instanceof Error)) return false
+  if (e.name === "AbortError" || e.name === "TimeoutError" || e.name === "TypeError") return true
+  return /ECONNRESET|ECONNREFUSED|ETIMEDOUT|EAI_AGAIN|socket hang up|fetch failed/i.test(e.message)
+}
+
 async function fetchText(url: string, timeoutMs = FETCH_TIMEOUT_MS): Promise<string> {
-  const ctrl = new AbortController()
-  const timer = setTimeout(() => ctrl.abort(), timeoutMs)
-  try {
-    const res = await fetch(url, {
-      headers: { "User-Agent": UA, Accept: "*/*" },
-      signal: ctrl.signal,
-      redirect: "follow",
-    })
-    if (!res.ok) throw new Error(`HTTP ${res.status}`)
-    return await res.text()
-  } finally {
-    clearTimeout(timer)
+  for (let attempt = 0; ; attempt++) {
+    const ctrl = new AbortController()
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs)
+    try {
+      const res = await fetch(url, {
+        headers: { "User-Agent": UA, Accept: "*/*" },
+        signal: ctrl.signal,
+        redirect: "follow",
+      })
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      return await res.text()
+    } catch (e) {
+      // 2026-12-19 扫描里 calb / sne / em-holdings / cls-depth 都是瞬时网络失败；重试一次。
+      if (attempt >= 1 || !isTransientFetchError(e)) throw e
+      await new Promise((r) => setTimeout(r, 2000))
+    } finally {
+      clearTimeout(timer)
+    }
   }
 }
 
@@ -293,23 +306,25 @@ async function fetchHtmlRaw(src: SourceConfig): Promise<ScannedItem[]> {
  * 依赖环境变量 FIRECRAWL_API_KEY（firecrawl.dev 注册后生成）。
  */
 
-interface FcLink {
-  url?: string
-  text?: string
-}
-
 async function fcRequest<T>(path: string, body: Record<string, unknown>): Promise<T> {
   const key = process.env.FIRECRAWL_API_KEY
   if (!key) throw new Error("FIRECRAWL_API_KEY not set")
-  const res = await fetch(`https://api.firecrawl.dev/v1${path}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
-    body: JSON.stringify(body),
-    signal: AbortSignal.timeout(60000),
-  })
-  if (!res.ok) throw new Error(`Firecrawl ${path} HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`)
-  const json = (await res.json()) as T
-  return json
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const res = await fetch(`https://api.firecrawl.dev/v2${path}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(60000),
+      })
+      if (!res.ok) throw new Error(`Firecrawl ${path} HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`)
+      return (await res.json()) as T
+    } catch (e) {
+      // 只重试“连不上 Firecrawl”的 TypeError；超时可能已计费，不自动重发。
+      if (attempt >= 1 || !(e instanceof TypeError)) throw e
+      await new Promise((r) => setTimeout(r, 2000))
+    }
+  }
 }
 
 /** 过滤掉导航/页脚/图片类链接，只保留像文章的条目。 */
@@ -382,7 +397,7 @@ function withinMaxAge(src: SourceConfig, url: string): boolean {
 async function fcScrape(src: SourceConfig): Promise<ScannedItem[]> {
   const json = await fcRequest<{
     success: boolean
-    data?: { markdown?: string; links?: FcLink[]; error?: string }
+    data?: { markdown?: string; error?: string }
   }>("/scrape", {
     url: src.url,
     formats: ["markdown", "links"],
@@ -431,11 +446,20 @@ async function fcSearch(src: SourceConfig): Promise<ScannedItem[]> {
   if (!src.fcQuery) throw new Error(`${src.key}: fcQuery missing`)
   const json = await fcRequest<{
     success: boolean
-    data?: Array<{ title?: string; url?: string; description?: string }>
-  }>("/search", { query: src.fcQuery, limit: 10 })
-  if (!json.success || !json.data) throw new Error(`Firecrawl search failed for ${src.key}`)
+    data?: { web?: Array<{ title?: string; url?: string; description?: string }> }
+  }>("/search", {
+    query: src.fcQuery,
+    limit: 10,
+    // v2 支持服务端日期与域名过滤：不传日期时搜索会返回多年前的旧闻（90 天时效全部筛空）。
+    ...(src.fcMaxAgeDays
+      ? { date: { from: new Date(Date.now() - src.fcMaxAgeDays * 86400000).toISOString().slice(0, 10) } }
+      : {}),
+    ...(src.fcAllowDomains?.length ? { includeDomains: src.fcAllowDomains } : {}),
+  })
+  const results = json.data?.web
+  if (!json.success || !results) throw new Error(`Firecrawl search failed for ${src.key}`)
   const discovered = stamp()
-  return json.data
+  return results
     .filter(
       (d) =>
         d.url &&
