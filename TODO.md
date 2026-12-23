@@ -18,6 +18,7 @@
 
 ## 最近完成
 
+- [x] 2026-12-23 **No.068 上线**《从镍矿到电芯：宁德时代印尼项目一期 6.9 GWh 投产》（EN: From Nickel to Cells: CATL's Indonesia Project Starts at 6.9 GWh）：中英双语稿、双语封面 `cover-068*.svg`、双语插图 `068-indonesia-chain*.svg`、5 条来源、claims 台账；content-reviewer 三遍复核（1 个 blocking：中英“扩产计划/在建”语气不一致，已改）后 review / draft-check / claims / covers / figures 全过；`deploy-release.sh --yes` 成功，生产 DB 最大期号 68，首页与 `/briefs/indonesia-nickel-to-cell` 中英均渲染 No.068（本地同构建核验，生产 API `content.issues.latest` 已核）。
 - [x] 2026-12-23 **产能地图更新 CATL 印尼 Karawang**：`construction`→`operating`，`sopDate` 2026-12-09，`chemistry` 加 LFP，`partners` 加 CBL，`sourceUrls` 加 CATL 官稿与 CNBC Indonesia，`notes` 补投产、6.7 亿美元一期与 15 GWh 规划；seed 的 `onDuplicateKeyUpdate` 补上 chemistry/sopDate/partners/sourceUrls。生产 `content.factories.list` 已核到 operating，stats 在产 5→6 家 / 50→56.9 GWh，在建 10→9 家 / 314.9→308 GWh；VPS seed.ts 同步修改并 `npm run db:seed`（旧文件备份 `/tmp/cbb-seed.ts.bak-20261223`）。另更新 `research/overseas-plants.md`
 - [x] 2026-12-23 **CnEVPost RSS 加 `?ref=rss` 导致去重失效**：`id` 改用规范 URL（去 `utm_*` / `ref` 等跟踪参数与锚点），`loadSeenIds` 同时登记历史条目的规范 ID；重扫 CnEVPost 后 50 条里真正新增 26 条（修前全算 new）。另补扫 CnEVPost 得 26 条（含蔚来–宁德时代大圆柱合作、CPCA 12 月 1–20 日数据）
 - [x] 2026-12-23 **排查 12-19 扫描的 9 个失败源**：Firecrawl v1→v2（`/scrape` 与 `/search`；search 结果改读 `data.web`，加 `date.from` 与 `includeDomains` 服务端过滤）；`fetchText` 与 `fcRequest` 各加一次瞬时网络重试。`--only` 复测 9/9 通过、89 new（reuters 10、esnews 65、calb 6、em-holdings 3、cls-depth 3、gta 2 等）；结果落 `app/scan/2026-12-23/raw/`（仅单源文件，无 `_all*`），未计入 12-19 digest 的 story 数
