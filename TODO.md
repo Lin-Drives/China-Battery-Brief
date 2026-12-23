@@ -18,6 +18,7 @@
 
 ## 最近完成
 
+- [x] 2026-12-23 **CnEVPost RSS 加 `?ref=rss` 导致去重失效**：`id` 改用规范 URL（去 `utm_*` / `ref` 等跟踪参数与锚点），`loadSeenIds` 同时登记历史条目的规范 ID；重扫 CnEVPost 后 50 条里真正新增 26 条（修前全算 new）。另补扫 CnEVPost 得 26 条（含蔚来–宁德时代大圆柱合作、CPCA 12 月 1–20 日数据）
 - [x] 2026-12-23 **排查 12-19 扫描的 9 个失败源**：Firecrawl v1→v2（`/scrape` 与 `/search`；search 结果改读 `data.web`，加 `date.from` 与 `includeDomains` 服务端过滤）；`fetchText` 与 `fcRequest` 各加一次瞬时网络重试。`--only` 复测 9/9 通过、89 new（reuters 10、esnews 65、calb 6、em-holdings 3、cls-depth 3、gta 2 等）；结果落 `app/scan/2026-12-23/raw/`（仅单源文件，无 `_all*`），未计入 12-19 digest 的 story 数
 - [x] 2026-12-16 **No.067 上线**（任丘项目 10MW/40MWh 钠电标段 1.035 元/Wh，对 90MW/360MWh 磷酸铁锂 0.518 元/Wh；英文标题 CATL's Renqiu Sodium Lot Costs Twice Envision's LFP Lot（2026-12-16 同号更新标题并补 BYD 未披露价格说明）；双语封面与插图；content-reviewer 两轮 blocking 0，剩余 advisory 为 1GWh 用「目标」还是「预期」的编辑口径；review.mjs L1、claims 覆盖通过；deploy-release 成功，生产首页与 API 均为 No.067。群发按 publishedAt 由 VPS cron 在 2026-12-17 06:00 UTC 执行；2026-12-18 同号更新：补邱县睿特 10MW/40MWh 项目，明确 4% 为首批公告点名项目、两处公开标段合计 8%）
 - [x] 2026-12-14 **改图即时生效**：封面与正文插图 URL 由前端自动追加 `?v=<构建版本>`（`src/lib/assets.ts` + `vite.config.ts` 的 `define`），同名覆盖图片后重新构建部署即换 URL；已上线，生产 bundle 版本 `mxne2c1q`。影响（用户视角）：改图后读者刷新即见新图，不用等 4 小时缓存或手动 purge；图片仍照常被浏览器和 Cloudflare 缓存，页面与功能不变；每次构建会刷新所有封面/插图的 URL（图片小，代价可忽略）

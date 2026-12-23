@@ -128,6 +128,21 @@ function hashUrl(url: string): string {
   return createHash("sha256").update(url).digest("hex").slice(0, 16)
 }
 
+/** 去重用的规范 URL：去掉 utm_*、ref 等跟踪参数与 # 锚点。
+ * CnEVPost 的 RSS 从 2026-12-23 起给全部链接加了 ?ref=rss，不去掉会让 50 条全部被当成新增。 */
+function canonicalUrl(raw: string): string {
+  try {
+    const u = new URL(raw)
+    for (const k of [...u.searchParams.keys()]) {
+      if (/^(?:utm_\w+|ref|fbclid|gclid|mc_cid|mc_eid)$/i.test(k)) u.searchParams.delete(k)
+    }
+    u.hash = ""
+    return u.toString()
+  } catch {
+    return raw
+  }
+}
+
 function toItems(src: SourceConfig, feedItems: RawFeedItem[]): ScannedItem[] {
   const discovered = stamp()
   return feedItems
@@ -136,7 +151,7 @@ function toItems(src: SourceConfig, feedItems: RawFeedItem[]): ScannedItem[] {
       if (!url || !it.title) return null
       const pub = it.isoDate ?? it.pubDate ?? null
       return {
-        id: hashUrl(url),
+        id: hashUrl(canonicalUrl(url)),
         title: it.title,
         url,
         source: src.key,
@@ -428,7 +443,7 @@ async function fcScrape(src: SourceConfig): Promise<ScannedItem[]> {
     if (announced.title.length < 4) continue
     const pub = announced.date ?? dateFromUrl(url)
     items.push({
-      id: hashUrl(url),
+      id: hashUrl(canonicalUrl(url)),
       title: announced.title,
       url,
       source: src.key,
@@ -471,7 +486,7 @@ async function fcSearch(src: SourceConfig): Promise<ScannedItem[]> {
     .map((d) => {
       const pub = dateFromUrl(d.url!)
       return {
-        id: hashUrl(d.url!),
+        id: hashUrl(canonicalUrl(d.url!)),
         title: d.title!.trim(),
         url: d.url!,
         source: src.key,
@@ -504,7 +519,7 @@ async function fetchEastmoneyAnn(src: SourceConfig): Promise<ScannedItem[]> {
       const link = `https://data.eastmoney.com/notices/detail/${src.code}/${d.art_code}.html`
       const pub = d.notice_date ? new Date(d.notice_date) : null
       return {
-        id: hashUrl(link),
+        id: hashUrl(canonicalUrl(link)),
         title: d.title!.replace(/\s+/g, " ").trim(),
         url: link,
         source: src.key,
@@ -549,7 +564,7 @@ async function fetchHkexAnn(src: SourceConfig): Promise<ScannedItem[]> {
       const dm = /(\d{2})\/(\d{2})\/(\d{4})/.exec(r.DATE_TIME ?? "") // DD/MM/YYYY
       const pub = dm ? new Date(`${dm[3]}-${dm[2]}-${dm[1]}`) : null
       return {
-        id: hashUrl(link),
+        id: hashUrl(canonicalUrl(link)),
         title: (r.TITLE ?? "").replace(/\s+/g, " ").trim(),
         url: link,
         source: src.key,
@@ -858,7 +873,10 @@ async function loadSeenIds(): Promise<Set<string>> {
     for (const f of readdirSync(rawDir)) {
       try {
         const items = JSON.parse(readFileSync(join(rawDir, f), "utf8")) as ScannedItem[]
-        items.forEach((i) => seen.add(i.id))
+        items.forEach((i) => {
+          seen.add(i.id)
+          if (i.url) seen.add(hashUrl(canonicalUrl(i.url)))
+        })
       } catch {
         /* 忽略坏文件 */
       }
