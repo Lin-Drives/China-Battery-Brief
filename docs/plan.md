@@ -80,7 +80,7 @@
 
 ### 队列 C — 内容生产流水线（链路已落地，补缺口）
 > **已落地（记录见 `app/scan/` 与 `sources-list.md`）**：
-> - 抓取层：17 源配置（S0–S4 分层，rss/rsshub/html 三型）· `npm run scan:sources`（并发 4、增量去重、多实例容错）· **launchd 定时任务**（`~/Library/LaunchAgents/com.cbb.scan.plist`，**已确认运行**：每周日 09:00，最近一次 17 源 0 失败）· `scan/parse-html.ts`
+> - 抓取层：26 源配置（S0–S4 分层，rss/rsshub/html 三型）· `npm run scan:sources`（并发 4、增量去重、多实例容错）· **launchd 定时任务**（`~/Library/LaunchAgents/com.cbb.scan.plist`，**已确认运行**：每周六 21:00，最近一次 26 源 0 失败，2026-12-26）· `scan/parse-html.ts`
 > - 整理层：规范 `scan/digest.md`（多源聚类/四大分类/强制溯源）· opencode 命令 `scan:digest` · 产出 `scan/<日期>/digest.md`
 > - 选题防重复：`scan/published-topics.md` 横向比对
 >
