@@ -1,9 +1,10 @@
 # dev/agents
 
-复核与选题提示词的版本化目录。放在仓库里，换机器、换环境都能复现；此前只有一份在 `~/.config/opencode/agent/content-reviewer.md`，没有版本记录。
+写稿、选题与复核提示词的版本化目录。放在仓库里，换机器、换环境都能复现；此前只有一份在 `~/.config/opencode/agent/content-reviewer.md`，没有版本记录。
 
 | 文件 | 用途 | 输出 |
 |---|---|---|
+| `writer.md` | 写稿人：把主编裁决的选题写成中英双语稿（英文事实母本 + 中文重写）与 claims 台账 | 落盘稿件 + 一个回执 JSON |
 | `content-reviewer.md` | L3 复核：抽取 / 中英对齐 / 语感，三遍独立执行 | 一个 JSON 对象，含 `passA` / `passB` / `passC` 与 `verdict` |
 | `scan-editor.md` | 素材责任编辑：复核当周 raw 素材，整合成事件、判断增量、找出新热点并给选题判断 | 一个 JSON 对象，含 `material_health` / `stories` / `hotspots` / `lead_recommendation` / `verdict` |
 
@@ -22,7 +23,13 @@ app/db/seed-content/issue-063.md 与 app/db/seed-content-zh/issue-063-zh.md，�
 读 dev/agents/scan-editor.md，按它复核 app/scan/2026-12-12/，只返回 JSON。
 ```
 
-它在流程里的位置：抓取层 `scan:sources` → **素材复核（scan-editor）** → 主模型裁决主线 → 整理层写 `scan/<日期>/digest.md` → 写稿。`scan-editor` 只读不改，热点判断与待核实项由主模型裁决后落进 digest。
+写稿（主编裁决选题后）：
+
+```
+读 dev/agents/writer.md，按它把已裁决的主线写成 issue-0NN 的中英双语稿，只返回回执 JSON。
+```
+
+它在流程里的位置：抓取层 `scan:sources` → **素材复核（scan-editor）** → 主模型裁决主线 → 整理层写 `scan/<日期>/digest.md` → **写稿（writer）** → 内容复核（content-reviewer）→ 主模型裁决修正 → 发布。`scan-editor` 只读不改，热点判断与待核实项由主模型裁决后落进 digest。
 
 在 opencode 里，保留 `~/.config/opencode/agent/content-reviewer.md` 作为薄包装，引用本文件，避免两份清单各自演化。
 
@@ -48,3 +55,4 @@ app/db/seed-content/issue-063.md 与 app/db/seed-content-zh/issue-063-zh.md，�
 - `dev/review.mjs`：机械项（段首空转、单句成段、元话语、配图、脚注、中英单位）。
 - `dev/claims.mjs`：数字台账与来源引句。
 - `content-reviewer.md`：只有模型能做的判断（抽取、对齐、语感），且必须绑定原文片段。
+- `writer.md`：写稿人身份、权限边界与完稿检查；写稿不改主线，不给自己定稿。
