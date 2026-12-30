@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No.069 审阅页 — China Battery Brief</title>
+<style>
+  :root { --ink:#0C1017; --paper:#F4F0E6; --volt:#C9F24B; --amber:#F0A832; --teal:#5ADFC3; --dim:#8E97A8; --line:#24303A; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--ink); color:var(--paper); font-family: Georgia, "Noto Serif SC", "Songti SC", serif; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 36px 28px 60px; }
+  .topline { display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); padding-bottom:16px; font-family: Courier, monospace; font-size:12px; letter-spacing:.16em; color:var(--dim); }
+  .chip { background:var(--amber); color:var(--ink); padding:5px 10px; letter-spacing:.08em; }
+  h1 { font-size: clamp(30px, 4.4vw, 54px); line-height:1.15; margin:36px 0 8px; letter-spacing:-.01em; }
+  h1 .volt { color:var(--volt); }
+  .zhh { font-family:"Noto Serif SC","Songti SC",Georgia,serif; font-size:30px; margin:0 0 26px; color:var(--dim); }
+  .dek { max-width: 820px; font-size:17px; line-height:1.65; color:#d6d2c7; margin:0 0 16px; }
+  .meta { font-family: Courier, monospace; font-size:12px; color:var(--dim); letter-spacing:.06em; line-height:1.9; }
+  .ctas { display:flex; flex-wrap:wrap; gap:12px; margin:30px 0 42px; }
+  button, .btn { cursor:pointer; border:1px solid var(--volt); background:transparent; color:var(--volt); padding:14px 20px; font:inherit; font-family:"Noto Serif SC","Songti SC",Georgia,serif; font-size:16px; text-decoration:none; }
+  button:hover { background:var(--volt); color:var(--ink); }
+  .btn.en { border-color:var(--teal); color:var(--teal); font-family:Georgia,serif; }
+  .btn.en:hover { background:var(--teal); color:var(--ink); }
+  .grid { display:grid; grid-template-columns: 1.15fr .85fr; gap:30px; align-items:start; }
+  .cover { width:100%; display:block; border:1px solid var(--line); }
+  .card { border:1px solid var(--line); padding:22px 24px; background:#0F141C; }
+  .card h2 { font-family: Courier, monospace; font-size:12px; letter-spacing:.18em; color:var(--amber); margin:0 0 14px; font-weight:normal; }
+  .card ul { margin:0; padding-left:1.1em; line-height:1.85; font-size:15px; color:#d6d2c7; }
+  .ok { color:var(--teal); } .warn { color:var(--amber); }
+  .small { font-size:13px; color:var(--dim); line-height:1.8; }
+  .thumbs { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:26px; }
+  .thumbs a { display:block; border:1px solid var(--line); padding:10px; text-decoration:none; color:var(--dim); font-family:Courier,monospace; font-size:11px; }
+  .thumbs img { width:100%; display:block; margin-bottom:8px; }
+  .section { margin-top:40px; }
+  a { color:var(--teal); }
+  code { font-family: Courier, monospace; font-size:.9em; }
+  @media (max-width: 880px) { .grid { grid-template-columns: 1fr; } .thumbs { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topline">
+    <span>CHINA BATTERY BRIEF · LOCAL REVIEW</span>
+    <span class="chip">审阅中 · 未发布 · 更新 23:42</span>
+  </div>
+
+  <h1>CATL's 250 MWh R&amp;D Line<br><span class="volt">Points to a Sulfide Solid-State Pilot</span></h1>
+  <p class="zhh">宁德时代 250 MWh 研发线环评获批，指向硫化物全固态中试</p>
+
+  <p class="dek">宁德市生态环境局 12 月 16 日批复一条 250 MWh“新型电池”研发线：2.61 亿元、10 个月、复用湖东 E1/E4 厂房，不新增产能。批复没有写明化学路线；电解质搅拌制浆、温等静压、硫化氢控制，加上约 2.65 亿元等静压/干法设备招标，把它指向硫化物全固态中试线。</p>
+  <div class="meta">NO.069 · PUBLISHED 2026-12-31T06:00:00Z · 7 MIN · TECH ROUTES / MARKETS · SLUG catl-solid-state-pilot-line</div>
+
+  <div class="ctas">
+    <button onclick="localStorage.setItem('cbb:lang','zh'); location.href='/briefs/catl-solid-state-pilot-line';">打开中文版 →</button>
+    <button class="btn en" onclick="localStorage.setItem('cbb:lang','en'); location.href='/briefs/catl-solid-state-pilot-line';">Open the English edition →</button>
+  </div>
+
+  <div class="grid">
+    <div>
+      <img class="cover" src="/cover-069-zh.svg" alt="No.069 中文封面">
+      <div class="thumbs">
+        <a href="/cover-069.svg" target="_blank"><img src="/cover-069.svg" alt="English cover">EN COVER · cover-069.svg</a>
+        <a href="/figures/069-solid-state-pilot.svg" target="_blank"><img src="/figures/069-solid-state-pilot.svg" alt="English figure">EN FIGURE · 069-solid-state-pilot.svg</a>
+      </div>
+    </div>
+    <div>
+      <div class="card">
+        <h2>CHECK STATUS</h2>
+        <ul>
+          <li><span class="ok">✓</span> L1 review（中/英/双语对齐；6 个引用 / 6 条来源）</li>
+          <li><span class="ok">✓</span> draft-check --news（数字密度 EN 69% / ZH 68%；S6 误报 EN 3 / ZH 4）</li>
+          <li><span class="ok">✓</span> claims 069（8 条，数字全覆盖；含 8 倍换算）</li>
+          <li><span class="ok">✓</span> covers / figures 字体与字号</li>
+          <li><span class="ok">✓</span> content-reviewer：首轮 3 blocking → 已改 → 对齐复审 PASS</li>
+          <li><span class="ok">✓</span> 100 篇尺子（第零遍 B）：3 条 advisory → 已改 → 复读 PASS</li>
+        </ul>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h2>审阅要点</h2>
+        <ul>
+          <li>文件只写“新型电池”；“硫化物全固态”是工序 + 设备招标的<strong>推断</strong>，CATL 未公开确认。</li>
+          <li>0.25 GWh = CATL 2025 年 661 GWh 销量的 0.04%；折 3,425 个 73 kWh PACK。</li>
+          <li>同行尺子：Gotion 筹备中的 2 GWh 线是这条 250 MWh 研发线的 8 倍；BYD 60 Ah 已下线时，CATL 20 Ah 仍在试产。</li>
+          <li>2027 是 CATL 10 月 27 日投资者互动平台的“有望”，不是排期。</li>
+          <li>[^6] 国泰海通研报：工序指向硫化物路线，2027 年或为固态电池量产元年。</li>
+        </ul>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h2>待确认</h2>
+        <ul class="small">
+          <li>福建环保网页面日期 2026-07-13，报告表 PDF 编制日期 2026-11（脚注已注明）。</li>
+          <li>2.65 亿元设备招标来自电池中国网转引“公开信息”，无一手中标公告。</li>
+          <li>“CATL 未确认”是公开检索判断，不是公司回应。</li>
+          <li>国泰海通研报仅见同花顺/财闻转述，未见研报原文。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section card">
+    <h2>SOURCE FILES</h2>
+    <ul class="small">
+      <li>中文稿：<code>app/db/seed-content-zh/issue-069-zh.md</code></li>
+      <li>英文稿：<code>app/db/seed-content/issue-069.md</code></li>
+      <li>claims：<code>app/db/seed-content/claims/069.json</code></li>
+      <li>本地 git commit：<code>7376231</code>（未推送 VPS）</li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>
