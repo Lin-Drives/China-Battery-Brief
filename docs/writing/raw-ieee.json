@@ -1,0 +1,263 @@
+{
+  "articles": [
+    {
+      "id": "IA01",
+      "title": "Who Really Invented the Rechargeable Lithium-Ion Battery?",
+      "author": "Charles J. Murray",
+      "outlet": "IEEE Spectrum",
+      "date": "2023-07-30",
+      "url": "https://spectrum.ieee.org/lithium-ion-battery-2662487214",
+      "length": "medium",
+      "opening_move": "前 3 句先给 50 年后锂电的分量：数十亿台设备、年销 450 亿美元；下一段立刻用“And yet”翻出它困在实验室近 20 年、无数公司看走眼的悖论。引句：“Fifty years after the birth of the rechargeable lithium-ion battery, it’s easy to see its value.”（16 词）先用成熟产业的规模让读者点头，再问“它怎么差点没人要”，钩子是对成功的重新解释。",
+      "structure": "先以行业规模与“19 年才走出实验室”的反差立论；随后按接力顺序分五节：Exxon 的 Whittingham（1972）→ 牛津 Goodenough（1980）→ 旭化成 Yoshino（1982 起）→ 波士顿 Battery Engineering 做预产电芯（1986）→ 索尼 1987 接棒、1991 量产。每节收在接手方的一次错过（Exxon 弃项、牛津不付专利费、旭化成董事会犹豫）；末尾清点谁赚到钱、谁拿到诺奖，再用“科学界与商界两个世界”和巴斯德“prepared mind”收束。",
+      "devices": [
+        "接力棒叙事：每个小节换一家机构，章题直接点名（Did Exxon invent…? / Oxford takes the handoff / Sony takes it across the finish line）。",
+        "档案与回忆录互证：Whittingham 的专访、Kuribayashi 的回忆录、AERE 专利与索尼公司史。",
+        "用实物细节演小戏：三罐浆料、桌上滚过的 C 型电池、200 个 C-size 电芯。",
+        "敢留白：明说索尼与旭化成那段渊源 “gets hazy”，不把发明归属说死。"
+      ],
+      "lesson": "写产业史用接力棒结构：每节换主角，把上一次放弃写成下一棒伏笔。",
+      "quote": "It wasn’t until the development landed at the right company at the right time that it finally started down a path to battery world domination."
+    },
+    {
+      "id": "IA02",
+      "title": "The EV Transition Is Harder Than Anyone Thinks",
+      "author": "Robert N. Charette",
+      "outlet": "IEEE Spectrum",
+      "date": "2023-03-28",
+      "url": "https://spectrum.ieee.org/the-ev-transition-explained-2659602311",
+      "length": "medium",
+      "opening_move": "首段让三位车企高管当场对撞：沃尔沃 CEO 说 2025 年油电平价，奔驰 CTO 与雷诺 CEO 立刻回“Not likely”；下一段再让 IEA 的 2030 年 60% 预测撞上 Benchmark 的“还缺近 300 座新矿”。引句：“Not likely, counter Mercedes-Benz’s chief technology officer Markus Schäfer and Renault Group CEO Luca de Meo.”（16 词）读者被拉进一场正在吵的架，自然想问：到底谁对？",
+      "structure": "先用一串互相打架的断言把读者弄懵（“Confused? Join the crowd.”），交代作者两年采访、十二篇系列；随后三块：Scaling is hard——7.83% 的新车份额对当月 95 万辆燃油车、专家谈规模化之难；EVs are not just a technology change——把 EV 抬到产业政策与地缘竞争；Take a systems-engineering approach——以系统工程视角收束，点名政策与工程节奏错位，呼吁诚实面对取舍。",
+      "devices": [
+        "对撞式引语开场：CEO/CTO 与 IEA、Benchmark 的判断互相拆台，然后一句自嘲 “Confused? Join the crowd.”",
+        "用第一人称交代报道方法：两年、几十次采访、数百份报告，为质疑提供资格。",
+        "比例与绝对量并排：7.83% 的新车份额旁边放 66,416 辆纯电 + 14,143 辆插混，对当月 95 万辆燃油新车。",
+        "先自设边界（“Let me be very clear”承认脱碳目标合理），再引 Feynman “Nature cannot be fooled” 立论。"
+      ],
+      "lesson": "提反调前先承认目标合理；用两个对撞数字逼出真问题。",
+      "quote": "The transition to EVs is going to be messier, more expensive, and take far longer than the policymakers who are pushing it believe."
+    },
+    {
+      "id": "IA03",
+      "title": "Solid-State Batteries Could Face “Production Hell”",
+      "author": "Charles J. Murray",
+      "outlet": "IEEE Spectrum",
+      "date": "2024-01-26",
+      "url": "https://spectrum.ieee.org/solid-state-battery-production-challenges",
+      "length": "medium",
+      "opening_move": "首段先写大众、QuantumScape 的公告如何抬高市场期待，随后在同一句转折成“experts are warning”：一个从天而降的突破不会让行业翻盘。第二段让前 CATL 首席技术官 Bob Galyen 先用“Solid-state is a great technology”肯定技术，再以 But 转折把期待拉回时间表。引句：“But it’s going to be just like lithium-ion was in terms of the length of time it will take to hit the market.”（23 词）先用新闻热度设局，再让最有资格的人泼冷水。",
+      "structure": "从 2024 年初大众/QuantumScape、丰田、蔚来的公告讲起 → 逐条拆穿：NIO 其实是凝胶半固态，丰田的时间表与参数 → 引入 Galyen 的“五条黄金法则”（安全、性能、寿命、成本、环境），解释工程验证为何要几年：建厂两年、半年样件、再交客户跑循环 → 对照 Musk 的 “manufacturing hell”（2018 Model 3）→ 最后讲科学上的真卖点（少钴、锂金属负极）与“哪些公司偷偷领先不知道”，用 Galyen 的“十年内”预期收束。",
+      "devices": [
+        "让步—转折的专家引语（先用“Solid-state is a great technology”，随后 But）用来管理预期。",
+        "借旧例讲新风险：把 Musk 2018 年的“manufacturing hell”翻出来，用 Model 3 的教训说明电池量产的风险。",
+        "把流程写成时间表：建厂→半年原型→客户用→量产→发现 gotchas，合计七年以上。",
+        "用驾驶场景质疑：I-75 上的坑洼，会不会把固体电解质震裂？"
+      ],
+      "lesson": "写技术突破先算时间表：建厂、验证、量产各要几年。",
+      "quote": "I haven’t seen cost numbers that are even close to competing with liquid-state, lithium-ion batteries."
+    },
+    {
+      "id": "IA04",
+      "title": "Volvo’s Battery Passport Traces the Supply Chain",
+      "author": "Lawrence Ulrich",
+      "outlet": "IEEE Spectrum",
+      "date": "2024-06-14",
+      "url": "https://spectrum.ieee.org/volvo-ex90-battery-passport",
+      "length": "short",
+      "opening_move": "开篇不从沃尔沃讲起，而把三类读者的压力排成一串：消费者怕二手电池、监管者要 IRA 合规、材料被伦理审查；第三句“If that’s not complicated enough”才引出答案——Volvo 与 Circulor 的“电池护照”。引句：“EV batteries remain mysterious or even suspect for many consumers, including people leery of buying used EVs due to battery-life concerns.”（21 词）先让三种焦虑各自成立，再给一个具体产品。",
+      "structure": "先交代护照要回应的三方动机（消费者、IRA 补贴、材料伦理）→ 讲 Volvo/Circulor 的产品：EX90 首搭、扫码查数据、15 年健康追踪 → 扩大到欧盟 2027 年强制与美中贸易战 → 回到用户价值：二手车电池健康数据与 YouGov 调查 → 用美国二手 EV 市场的数字（176,000 辆、占约 2%）证明市场 → 最后讲数据如何靠全链条供应商持续回填及 2027 年全系覆盖。",
+      "devices": [
+        "把合规写成人的焦虑：先问消费者为什么怕二手电池，再给监管框架。",
+        "类比开题：“As a passport opens access for travelers,” 用护照的功能解释产品。",
+        "多方利益声部：Volvo 发言人、Circulor CEO、YouGov 调查、Cox Automotive 数据。",
+        "关键数字带比例：二手车销量是新车的 2 倍多；176,000 辆二手 EV 对 3,590 万辆二手车的总盘子。"
+      ],
+      "lesson": "把政策写成用户故事：先问谁为此焦虑，再解释条文与机制。",
+      "quote": "Instead of kicking tires and other guesswork, battery passports could give used-car shoppers more reliable data to help guide decisions."
+    },
+    {
+      "id": "IA05",
+      "title": "Natron's Closure Is Not the End for Sodium-Ion",
+      "author": "Julia Tilton",
+      "outlet": "IEEE Spectrum",
+      "date": "2025-10-06",
+      "url": "https://spectrum.ieee.org/natron-sodium-ion-battery-failure",
+      "length": "short",
+      "opening_move": "首段用两条硬事实对撞：Natron 9 月 3 日因资金问题停运；仅一年前它还宣布在北卡建 14 GWh、14 亿美元的“首创”工厂。同一段的后半句由专家定调：不能把这家公司之死当作行业挽歌，但西方确实落后中国。引句：“While experts say Natron’s closure shouldn’t be taken as a harbinger for the rest of the emerging industry in the United States”（22 词）倒闭新闻只是钩子，真问题是“美国钠电还有没有戏”。",
+      "structure": "先用倒闭新闻与一年前的扩张计划作反差，再按三个问题展开：Natron 的 Prussian Blue 电极强在哪，为何低能量密度 + 扩产反而烧钱；与锂电比成本，专家说它切入的时点太早；中国主导，75% 的全球电池销量、CATL 的 Naxtra 二代钠电，美国要补制造与良率。结尾用 Mana 的“和中国厂商合作”与“钠电的商业化甜点”回望美国还有没有机会。",
+      "devices": [
+        "用“一年前后”的时间差钉住新闻价值：14 亿美元建厂计划 → 停业。",
+        "批评均匀分布：资金节奏、能量密度、市场时机，不只怪一个原因。",
+        "把公司故事抬到国家比较：75% 的全球份额、CATL 的 Naxtra 二代钠电。",
+        "用行业俗语“There are a lot of tombstones”点题，又用“apples to oranges”限定可比性。"
+      ],
+      "lesson": "写倒闭别只写倒闭：拿一年前的承诺做反差，再问一家公司能否代表行业。",
+      "quote": "The battery business is very difficult. There are a lot of tombstones"
+    },
+    {
+      "id": "IA06",
+      "title": "CO2 Batteries That Store Grid Energy Take Off Globally",
+      "author": "Emily Waltz",
+      "outlet": "IEEE Spectrum",
+      "date": "2025-12-21",
+      "url": "https://spectrum.ieee.org/co2-battery-energy-storage",
+      "length": "medium",
+      "opening_move": "前 3 句从撒丁岛一个 “giant bubble” 起笔，给出 2,000 吨 CO₂ 的体量，随即用三重否定纠正读者的直觉：“wasn’t captured from factory emissions, nor was it pulled from the air”，最后才点明它是个储能电池。引句：“This giant bubble on the island of Sardinia holds 2,000 tonnes of carbon dioxide.”（14 词）先用可摸的物件和反常识事实钉住注意力，再给定义。",
+      "structure": "先现场（撒丁岛穹顶）→ 这是 Energy Dome 的“CO2 Battery”，200 MWh、20 MW 供 10 小时 → 2026 年起复制到印度 NTPC、美国 Alliant、Google 数据中心 → 解释 LDES 为何难：锂电只撑 4–8 小时、抽水蓄能受地形限制、多种长时储能各有限制 → 装置充放电循环（1→55 bar、10 小时、透平）→ 中国华电与东方电气也在做 → 作者 10 月进穹顶看到内部，再由“It is. But it’s physics”转入运转细节 → 三个问答式小节处理土地、龙卷风、穿孔泄漏 → 一句开放反问收尾。",
+      "devices": [
+        "否定式开场：先说它不是捕集来的 CO₂（“wasn’t captured from factory emissions, nor was it pulled from the air”），再把读者引向答案。",
+        "FAQ 式小标题：Why is Google investing…? / What happens if the dome is punctured? 每节正面处理一个疑问。",
+        "把安全风险量化成熟悉参照：2,000 吨 CO₂ ≈ 纽约—伦敦 777 往返 15 次；疏散 70 米。",
+        "记者的眼睛与反英雄金句：“When I visited Energy Dome’s Sardinia facility in October”以及向导的“It is. But it’s physics”"
+      ],
+      "lesson": "用一件实物加一句否定起笔：先说它不是什么，再给定义。",
+      "quote": "With no structural framing, the only thing keeping the dome upright was the small difference in pressure between the inside and outside air."
+    },
+    {
+      "id": "IA07",
+      "title": "Solid State Battery: Donut's Controversial Leap",
+      "author": "Lawrence Ulrich",
+      "outlet": "IEEE Spectrum",
+      "date": "2026-03-11",
+      "url": "https://spectrum.ieee.org/solid-state-battery-2675554640",
+      "length": "short",
+      "opening_move": "首段用时间、场合与冲突钉住故事：CES 2026 上，Donut 宣称为即将上市的 Verge 电动摩托造出固态电池，一句话点出这正是 CATL、BYD、QuantumScape 们没做到的突破。引句：“This past January, Donut Lab sparked a worldwide battery controversy at CES 2026”（13 词）一个“全场都在看”的场面，把读者拉进接下来的证据拉锯。",
+      "structure": "CES 发布与互怼 → 集中列公司主张（5 分钟充到 80%、10 万次循环、400 Wh/kg）→ 介绍 VTT 的独立测试，逐项核算 5C/11C、温度、容量保持 → 请专家 Eric Wachsman 逐条拆：只测 7 个循环、没公布化学体系、没称重、往返效率约 90%、电芯鼓包 → 指出从电芯到 pack、从实验室到量产的缺口 → 公司回应与交付延迟 → 用公司官网上的倒计时收尾，把问题悬在“等车到手、等拆解”。",
+      "devices": [
+        "先让最狠的指控上场（“That battery doesn’t exist in the world”），再给 Donut CTO 专访同篇幅回应。",
+        "小标题就是结论：“Extraordinary Claims Require Extraordinary Evidence” / “Seven Charge-Discharge Cycles Tested, 99,993 To Go”。",
+        "把夸大的循环寿命拆成对比：100,000 次对现有锂电的 2,000–3,000 次。",
+        "数字逐项过秤：24 Ah、3.6 V、94 Wh、5C 下 130 A、47 °C / 63 °C。"
+      ],
+      "lesson": "把公司宣称照单全列，再逐项核对其测试口径与样本量。",
+      "quote": "Seven Charge-Discharge Cycles Tested, 99,993 To Go"
+    },
+    {
+      "id": "IA08",
+      "title": "GM Backs Sodium Ion Batteries for U.S. Grid Storage",
+      "author": "Lawrence Ulrich",
+      "outlet": "IEEE Spectrum",
+      "date": "2026-07-22",
+      "url": "https://spectrum.ieee.org/sodium-ion-battery-peak-energy",
+      "length": "medium",
+      "opening_move": "首句一句“Despite setbacks”把主角放进逆境，第二段列 Natron、Bedrock 倒闭后的“ignominious list”，第三段让 CATL 给 HyperStrong 的 60 GWh 大单出场——中国又要复制 LFP 的胜利。引句：“Despite setbacks in sodium-ion battery development in the U.S.”（10 词）开篇先把后来者放在几乎不可能的位置，读者才想看他凭什么翻盘。",
+      "structure": "先铺美国钠电接连失败、中国拿下 60 GWh 大单的逆境 → 介绍 GM 押注的 Peak Energy 与 7,100 万美元、4 GWh 的加州工厂 → 关键账：LFP 电芯更便宜，但 Peak 用 20 年寿命、2 万次循环与被动散热把全生命周期成本打低 20% → 讲钠的资源禀赋（Wyoming 的 trona）却又指出加工在中国 → NFPP 正极、GM 在 55°C 下 170/190 Ah 的测试与 96% 往返效率 → RWE、Jupiter Power 的项目 → 用 Dales 的“钠只是锂的姐妹技术”反对“超级电池”收尾。",
+      "devices": [
+        "用“逆境—押注—翻盘证据”的体育叙事给公司故事加速。",
+        "用成对数字对照：LFP 8,000 次 / 70% 容量 vs Peak 20,000 次 / 80% 容量。",
+        "资源禀赋与供应链现实并排：Wyoming 的 trona 很丰富，加工却由中国主导。",
+        "放限制性数字：Benchmark 说钠电今年不到 1% 的新增储能。"
+      ],
+      "lesson": "写挑战者：先摆死对头与失败者，再用全生命周期账本翻案。",
+      "quote": "You don’t have to power a refrigerator in the desert for 20 years to keep the system operating properly"
+    },
+    {
+      "id": "IA09",
+      "title": "Second Life EV Batteries Quietly Back Up the Grid",
+      "author": "Vanessa Bates Ramirez",
+      "outlet": "IEEE Spectrum",
+      "date": "2026-07-02",
+      "url": "https://spectrum.ieee.org/second-life-ev-batteries",
+      "length": "medium",
+      "opening_move": "首句用堆积的报废电池开场；第二句马上给 70–80% 的容量门槛——不够上路，却够储能；第三句把读者拉进 June 的三连发（B2U 与 Waymo、Redwood 与 GM、Moment Energy）。引句：“Spent batteries from older electric vehicles are starting to pile up”（11 词）用“堆积”这个物理画面制造浪费感，再用 70% 把“报废”改写成“换岗”。",
+      "structure": "现象（退役潮 + 6 月三连发）→ 为什么淘汰电池还值钱（70–80% 容量；储能充电更慢、电流更小）→ 为什么以前没做成（缺电池、检测费钱、经济性不确定）→ 现在为何成（诊断进步 + 储能需求）→ 怎么测（UL 1974、BMS 数据、电化学阻抗谱、满充放测试太慢）→ 怎么并成系统（同化学体系、并联柜、电芯级监测）→ 经济性与竞争（新电池降价；LFP 适合梯次，含镍钴更适合回收）→ 用“2–3% → 20–25%”的预测收束。",
+      "devices": [
+        "三个日期串成一个月度快照：6 月 4 日、两周后、再一周后。",
+        "引标准（UL 1974）与工序（测容量→BMS 数据→阻抗谱→分选并柜），把“安全”写成可检查的动作。",
+        "用规模曲线压出紧迫感：2012 年 13 万辆 → 2025 年 2,000 万辆。",
+        "正反并陈：新电池在降价、回收也在抢料，不把梯次利用写成必胜。"
+      ],
+      "lesson": "写梯次利用先讲清凭什么能再用：容量、检测标准与成组工序。",
+      "quote": "Turning a car battery into a grid asset is more complex than just giving it a stationary address."
+    },
+    {
+      "id": "IA10",
+      "title": "The First Battery: Dead Frogs Sparked the Voltaic Pile",
+      "author": "Allison Marsh",
+      "outlet": "IEEE Spectrum",
+      "date": "2026-08-31",
+      "url": "https://spectrum.ieee.org/voltaic-pile-first-battery",
+      "length": "medium",
+      "opening_move": "首段从伦敦 Faraday Museum 展柜里“一叠灰金属片和吸墨纸”写起：一个不起眼的 stack，却可能是今天数十亿美元电池产业的起点；同一段再把它接到 1799 年 Volta 与 Galvani 关于死青蛙的争论。引句：“It’s not at all obvious that this humble object is the starting point of today’s multibillion-dollar global battery industry.”（19 词）先给一件可以“看见”的文物，再用“它竟是起点”的反差拉住人。",
+      "structure": "博物馆展柜的实物（伏打电堆）→ 它源出 Galvani 与 Volta 关于“动物电”的争论 → 讲 Galvani 的青蛙实验与理论 → Volta 的“金属电”与铜锌片叠堆（盐水布隔开）→ 电堆引发的电解、元素分离与 Aldini 的复苏表演（《Frankenstein》）→ 翻案：两人各对一半；批“赢家/输家”式科学史，拿牛顿/惠更斯、巴斯德/李比希作平行 → 以 Volta 晚年承认 Galvani 的话与一个开放问题收束。",
+      "devices": [
+        "文物式特写开场：展柜、金属片、吸墨纸——把“起点”落在手上的一件东西。",
+        "把争论讲成人物戏：青蛙腿、动物电、Aldini 电击尸体与《Frankenstein》。",
+        "用“双方都只对一半”的反高潮拆掉通俗叙事；把 Britannica 的 “victory was assured” 当靶子。",
+        "给时间以密度：1791 年论文、1799 年发明、六周后 Nicholson & Carlisle 电解水。"
+      ],
+      "lesson": "写发明史挑一件能上手文物开场，再把争论写成两个人。",
+      "quote": "Galvani was wrong in thinking that his frogs were electrical machines, but he was right that the muscle contractions were caused by electric signals."
+    },
+    {
+      "id": "IA11",
+      "title": "Early Electric Vehicles Were Designed With Women in Mind",
+      "author": "Allison Marsh",
+      "outlet": "IEEE Spectrum",
+      "date": "2026-10-31",
+      "url": "https://spectrum.ieee.org/early-electric-vehicles",
+      "length": "medium",
+      "opening_move": "前 3 句不写任何车，先给产业爆发曲线：1898 年约 50 家车厂，十年后 5 倍；1901 年 7,000 辆、1910 年 181,000 辆；第一段随后才引出电、蒸汽、汽油的三国演义。引句：“In 1901, the companies produced 7,000 vehicles. By 1910, production had reached 181,000.”（13 词）两个陡升的数字先把“技术路线未定”的时代感立起来，再谈为什么电动车盯上女性。",
+      "structure": "先给 1900 年代汽车业爆发与三条技术路线（蒸汽、电、汽油）的竞赛 → 电动车好开、无味，厂商因此将其营销给女性（GE 的充电器广告）→ 深入一位真实用户 Fannie Goodnow 的 1908 Bailey Victoria Phaeton 与她的汞弧整流充电器 → 技术解释：汞弧整流器如何把交流变直流、约 12 小时充满 → 车厂史：S.R. Bailey 从马车转到电动车，爱迪生电池漏液、Gould 铅酸电池 → 1910 年纽约—波士顿约 1,600 公里的宣传之旅 → 车厂 1915 年关门 → 回到 Goodnow 的充电器 2022 年捐给博物馆，作者想象她开车的样子。",
+      "devices": [
+        "以女性用户与广告为切口，把“技术路线未定”讲成社会文化史。",
+        "一条人物/物件线贯穿（Fannie Goodnow 的 Bailey Victoria Phaeton），从广告到实物、再到博物馆。",
+        "把技术原理嵌进故事：汞弧整流器、铅酸电池、64–80 km 的续航。",
+        "用今天的价格与车型翻译百年前的车价：2,000 美元 ≈ 今天 73,000 美元，约等于 Audi Q8 / BMW i5。"
+      ],
+      "lesson": "写技术路线未定，找一位普通用户和她的具体物件。",
+      "quote": "Electric carmakers looking for a way to differentiate their products decided that these attributes made their vehicles perfect for women."
+    },
+    {
+      "id": "IA12",
+      "title": "How IBM Watson Overpromised and Underdelivered on AI Health Care",
+      "author": "Eliza Strickland",
+      "outlet": "IEEE Spectrum",
+      "date": "2019-04-02",
+      "url": "https://spectrum.ieee.org/how-ibm-watson-overpromised-and-underdelivered-on-ai-health-care",
+      "length": "long",
+      "opening_move": "首段带读者进 IBM Watson 的 “immersion room”：像迷你天文馆，旋转凳、弧形屏幕、暗室；第二段才交代 2014 年的 demo 与 CEO 口中的 “moon shot”。引句：“It’s the closest you can get, IBMers sometimes say, to being inside Watson’s electronic brain.”（15 词）先让读者瞻仰神殿，下一段再让现实的医疗系统把它拉下神坛。",
+      "structure": "先扬（immersion room、Jeopardy! 后的 AI 医生承诺）→ 很快给总账：八年、数十亿收购、产品只是 AI 助手 → 按项目穿插：MD Anderson 的 Oncology Expert Advisor（6,200 万美元后取消）、Under Armour 的 Cognitive Coach、Medtronic 的 Sugar.IQ → 深入肿瘤项目：Watson 读病历在时间信息上仅 63–65% 准确；只能依指南，学不会 4 个病人带来的新证据 → 印度/韩国医院的一致性研究（73%、49%）与“没有研究证明患者获益” → 转折找亮点（Watson for Genomics 在 VA 70 家医院，却只是 “medical librarian”）→ 结尾用 “cautionary tale of hubris and hype” 与火箭比喻收束。",
+      "devices": [
+        "先给最亮的样板间（immersion room），再拿外部现实对照；这个场景首尾呼应。",
+        "把 overpromise 落成可查的账：6,200 万美元、约 40 亿美元收购、近 50 次公告，逐项举项目与失败方式。",
+        "让当事人、合作者、客户各自说话，并给 IBM 回应空间（Kelly、Royyuru）。",
+        "用具体机制解释大判断：时间信息准确率 63–65%、4 个病人的新证据 Watson 学不会。"
+      ],
+      "lesson": "写技术承诺：先描述最亮的演示，再对照时间表、金额与外部验证。",
+      "quote": "Everyone likes ambition, everyone likes moon shots, but nobody wants to climb into a rocket that doesn’t work."
+    },
+    {
+      "id": "IA13",
+      "title": "The Lost History of the Transistor",
+      "author": "Michael Riordan",
+      "outlet": "IEEE Spectrum",
+      "date": "2004-04-30",
+      "url": "https://spectrum.ieee.org/the-lost-history-of-the-transistor",
+      "length": "long",
+      "opening_move": "第一段直接引演讲者的话，第二段用两个短问句（“Silicon transistors? Did he say silicon transistors?”）和一句 “Yes—among the few in the world at that moment. It was 10 May 1954.” 把读者钉在 Dayton 的会场里。引句：“I happen to have a few of them here in my pocket.”（12 词）一句带挑衅的口袋台词，把技术史写成一场现场秀。",
+      "structure": "先重演 1954 年 Dayton 会议的口袋秀（晶体管、热油、Artie Shaw 唱片）→ 回拨 1947 年贝尔实验室的点接触晶体管与 Shockley 的结型晶体管 → 说明锗为何不够好、硅为何难做（熔点、杂质、少数载流子）→ 两条并行发明线：TI 的 Teal/Adcock（1954-04-14）与 Bell 的 Tanenbaum（1954-01-26，未公开）→ 技术细节（拉晶、rate growing、扩散）→ 解释两条线为何几乎同时成功（共同技术根、不同客户：军队 vs 电话系统）→ 贝尔为何没宣布、TI 如何抢先 → 结尾是 TI 因此成为巨头的产业后果。",
+      "devices": [
+        "以发布会现场作开场：引语、表情（jaws dropped）、道具（晶体管、热油、唱片机）和电话里的惊呼。",
+        "用精确日期（10 May 1954、26 Jan 1954、14 Apr 1954、17 Mar 1955）搭出竞赛时间线。",
+        "用短句和重复制造节拍：“Silicon transistors? Did he say silicon transistors?”",
+        "把“输赢”复杂化：Bell 更早做出硅晶体管却没公开，“invented twice”。"
+      ],
+      "lesson": "用一场发布会和精确日期，把技术优先权写成悬念。",
+      "quote": "It is hardly surprising that the silicon transistor was invented twice, in two seemingly independent achievements just months apart."
+    }
+  ],
+  "patterns": [
+    "用一件可指认的实物或一个现场开场：撒丁岛的 CO₂ 穹顶、博物馆展柜里的伏打电堆、1954 年口袋里的硅晶体管、IBM 的 immersion room。先让读者“看见”，再给机制和判断；不从“随着……的发展”起笔。",
+    "论证节奏是“先给承诺，再给反证”：公告 → 专家/测试/时间表泼冷水 → 留限定词（could、may、if）。标题常直接写出这层张力（Production Hell、Donut Lab Is on the Defensive）。",
+    "每个关键数字都带参照系或口径：200 MWh = 20 MW 供 10 小时，2,000 吨 CO₂ = 15 次纽约—伦敦 777 往返，100,000 次循环对锂电 2,000–3,000 次，7.83% 对 95 万辆油车；没测的就写没测，没回应的就写没回应。",
+    "让有姓名、职位、机构的人对峙：Bob Galyen 对车企公告、杨红新对 Donut CTO、Wachsman 逐条拆 VTT 测试、前 IBM 员工对老东家；给反方同篇幅，少用“业内人士称”。",
+    "小标题直接写问题或结论（Why is Google investing…? / What happens if the dome is punctured? / Seven Charge-Discharge Cycles Tested, 99,993 To Go），结尾回到开头的人、物、数字或悬而未决的问题，不做全文总结，也不升华。"
+  ],
+  "anti_patterns": [
+    "别用“这将改变世界/行业拐点已至”这类无对象的宏大判断开场，也别把公司公告当事实；本组文章的第一段总有一个可核实的对象或说法。",
+    "别把反证集中到最后一个“风险”小节，或只采访创始人和行业专家；真正的张力来自质疑反复打断主叙事（生产线、第三方测试、外部验证、倒闭）。",
+    "别用确定的“未来已来/又是骗局”收尾，也别用公司自报数据当证据；保留未决问题，标明谁测算、样本多大、谁没有回应。"
+  ]
+}

@@ -8,6 +8,8 @@
 | `content-reviewer.md` | L3 复核：抽取 / 中英对齐 / 语感，三遍独立执行 | 一个 JSON 对象，含 `passA` / `passB` / `passC` 与 `verdict` |
 | `scan-editor.md` | 素材责任编辑：复核当周 raw 素材，整合成事件、判断增量、找出新热点并给选题判断 | 一个 JSON 对象，含 `material_health` / `stories` / `hotspots` / `lead_recommendation` / `verdict` |
 
+`writer.md` 的 28 条撰稿原则来自 `docs/writing/` 的 100 篇科技长文读后：篇目见 `docs/writing/corpus-100.md`，逐篇笔记见 `docs/writing/raw-*.json`，读后总论见 `docs/writing/README.md`。
+
 ## 怎么跑
 
 在 DSH 里，把提示词交给一个子代理，并要求它只返回 JSON：

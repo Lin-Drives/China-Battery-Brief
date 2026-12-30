@@ -1,0 +1,244 @@
+{
+  "articles": [
+    {
+      "id": "AN01",
+      "title": "Hyundai Is Becoming the New Tesla",
+      "author": "Patrick George",
+      "outlet": "The Atlantic",
+      "date": "2024-12-17",
+      "url": "https://www.theatlantic.com/technology/archive/2024/12/hyundai-electric-cars-tesla-trump/681033/",
+      "length": "medium",
+      "opening_move": "第一句把一家韩国车企的命运押在‘a patch of rural Georgia’上，a lot riding 一语双关（坐着车、押着赌注）；第二、三句才补上 76 亿美元工厂和州史纪录。引句：“Hyundai has a lot riding on a patch of rural Georgia.” 抓住读者的是巨大数字与具体土地的反差，以及一个立刻浮现的问题：特朗普要撤补贴，这笔押注怎么办？",
+      "structure": "① 佐治亚工厂：$7.6bn、$13bn 总投资、8000 个岗位与 ‘Hyundai Day’；② 立刻转向特朗普将取消 IRA 抵免的悬念；③ 提出论点：现代是除特斯拉外唯一在美量产 EV 且盈利的公司；④ 对照 Rivian/Lucid/Ford 的‘死亡谷’，解释补贴为何是产业命门；⑤ 产品证据：Ioniq 6、约 $35k 的 Kia EV3、接入 Tesla 超充、V2H、模拟换挡；⑥ 回溯现代从‘cheap punch line’到技术公司的历史，夹一条韩国电池产业政策；⑦ 收在开放问题——没有补贴，美国人还会不会买？",
+      "devices": [
+        "把佐治亚一块地当成全篇锚点：先落下 $7.6bn 的工厂、$13bn 的总投资，再把 IRA 抵免的存废变成悬念。",
+        "逐项产品对照（Ioniq 6 充电更快、Kia EV3 约 $35k、接入 Tesla 超充、可给房屋供电、模拟换挡）替代空泛的‘产品力’。",
+        "让分析师与高管（DeGraff、Muñoz）承担判断，作者在政策转折处只用一句条件句。",
+        "开头的 ‘a lot riding’ 双关与结尾的 ‘sweet deal on a good car’ 首尾呼应。"
+      ],
+      "lesson": "写电池厂选址，就盯住一个县、一笔投资、一项补贴的存废，把公司命运写成可验算的赌局。",
+      "quote": "In spite of Elon Musk’s bromance with Trump, the most important EV company of his second term may turn out to be Hyundai."
+    },
+    {
+      "id": "AN02",
+      "title": "The Best Hope for Electric Cars Could Be the GOP Districts Where They’re Made",
+      "author": "Ronald Brownstein",
+      "outlet": "The Atlantic",
+      "date": "2024-05-10",
+      "url": "https://www.theatlantic.com/politics/archive/2024/05/electric-cars-republicans-democrats-biden-infrastructure/678341/",
+      "length": "medium",
+      "opening_move": "不先讲政策，而是把镜头放低：内华达仓库里退役电池像柴火一样码在托盘上，地点精确到雷诺以东 30 英里。引句：“Dozens of used electric-vehicle batteries were stacked like cordwood on pallets in a warehouse-style building about 30 miles east of Reno, Nevada” 具象废物与后文 95% 回收、Toyota/Panasonic 供应链之间的落差，构成继续读的理由。",
+      "structure": "① 内华达 Redwood Materials 现场：退役电池码成柴堆、95% 回收、300 英亩、900 员工；② 抛出 ‘red makers for blue takers’ 悖论；③ Brookings：$123bn 的 EV 投资有 70% 落在 2020 年特朗普赢的县；Climate Power：$352bn 清洁能源投资有 75% 在共和党选区；④ 另一边 EV 注册集中于蓝城（加州占三分之一）与两党民调差距；⑤ 解释区位：Deese 说是土地、产能与邻近供应链，劳工官员再补上 right-to-work——都不是政治；⑥ Redwood 的 $2bn 联邦贷款、地方就业与 Amodei 的反对票并置；⑦ 以‘红县的新工资单能不能成为 IRA 的政治防线’收尾。",
+      "devices": [
+        "用 Brookings 的 70% 与 Climate Power 的 75% 两组分布，对照 EV 注册集中在蓝城的事实，制造‘谁拿钱/谁买车’的空间错位。",
+        "造出 ‘red makers for blue takers’ 这个可复述的冲突名，全文围着它转。",
+        "把 Amodei 的反对票与 Redwood 的 $2bn 贷款、900 个岗位放在同一屏，让矛盾自己发声。",
+        "结尾用条件句 ‘may be’ 而非预言。"
+      ],
+      "lesson": "写产能投资，先做一张钱与票的地图：谁拿钱、谁买车、谁投反对票，矛盾就是结构。",
+      "quote": "the best defense for the emerging clean-energy industry may be the growing number of red communities benefiting from the green of new paychecks."
+    },
+    {
+      "id": "AN03",
+      "title": "The Used-Battery Gold Rush Is Coming",
+      "author": "Nora Lowe",
+      "outlet": "The Atlantic",
+      "date": "2026-11-09",
+      "url": "https://www.theatlantic.com/science/2026/11/electric-vehicle-battery-reuse/689326/",
+      "length": "short",
+      "opening_move": "从所有人都懂的电池衰减常识起笔，第二句给出 70–80% 的报废阈值，第三句马上翻转：剩下的电还够一户人家用。引句：“Like all batteries, the giant lithium-ion ones in electric cars eventually fade.” 先同意读者，再把‘废物’变成新资源，钩子来自这种价值反转。",
+      "structure": "① 电池衰减到 70–80% 即‘不够开车’，但余量仍可供一户人家；② Discord/Reddit/GitHub 的 DIY 圈与 YouTube 上的 Battery Man；③ 欧洲已有 Renault 2017、Audi 2019、阿姆斯特丹球场、Melilla 等案例及 EU 法规；④ 美国落差：各州新法、屋顶光伏、原材料关税、AI 数据中心需求；⑤ 公司案例：Moment Energy 的温哥华机场系统、Redwood 的 Rivian 电池与内华达微网；⑥ 降温：斯坦福 2024 研究、拆解难、火灾、公用事业仍在用新电池；⑦ 用一句 DIY 玩笑收。",
+      "devices": [
+        "一句换算：70–80% 的余电 ≈ 一户人家的用电，把‘报废’变成可感资源。",
+        "先写 Discord/Reddit/GitHub 的 DIY 玩家，再切到欧盟法规、初创公司和斯坦福研究，完成从趣闻到产业的升级。",
+        "用 2017 Renault、2019 Audi、阿姆斯特丹球场、Melilla 等一串短案例做时间线。",
+        "列完火灾、拆解难、经济师质疑后，以一句 DIY 笑话收束，避免技术乐观。"
+      ],
+      "lesson": "写退役电池，先换算：余电够几户人家？再把玩家、法规、火灾与成本轮番放进来。",
+      "quote": "But even a fraction of the energy needed to move a car is still a lot of energy—enough to, say, power the average house."
+    },
+    {
+      "id": "AN04",
+      "title": "A Country Full of Expensive, Underwhelming Cars",
+      "author": "Saahil Desai",
+      "outlet": "The Atlantic",
+      "date": "2026-12-22",
+      "url": "https://www.theatlantic.com/technology/2026/12/chinese-car-ban/689900/",
+      "length": "short",
+      "opening_move": "用一句带着笑意的绰号开场：英国卖得最火的车是‘Temu Range Rover’。第二句才说出真名 Jaecoo 7 与半价定位，第三句给销冠事实。引句：“The United Kingdom is falling hard for the \"Temu Range Rover.\"” 读者先被绰号勾住，再被‘中国车已在别国登顶’的落差推着读下去。",
+      "structure": "① 英国市场的‘英伦外观、中国价格’：Jaecoo 7 半价、整个秋季销冠；② 中国 2026 年产量将超过德日韩美之和，以及墨西哥/菲律宾/丹麦/阿联酋的车型细节；③ 反转：美国《Connected Vehicle Security Act》与 2042 年禁令、数据安全与‘消灭底特律’的恐惧；④ 关税已是事实，特朗普在 Detroit Economic Club 的口风又变了；⑤ 消费者账：新车均价 $51,000 的历史新高，保护主义的收益与代价；⑥ 中国压力：Ford 德国百年厂将关、VW 将裁 10 万、GM Blazer EV 的软件、Tesla 转 robotaxi；⑦ 仍存的希望：Ford $30k 电动皮卡、Rivian、Toyota/Hyundai；⑧ Kyle Chan 的最坏情形，最后回到 MacBook/Spotify 的日常。",
+      "devices": [
+        "绰号先行：‘Temu Range Rover’ 让读者自己完成价格与品牌联想；随后用半价、销冠把绰号坐实。",
+        "用 $51,000 的新车均价与‘中国 2026 年产量超过四国之和’两个数字，把贸易政策翻成消费者的账单。",
+        "把《Connected Vehicle Security Act》和 2042 年写进一个句子，让敌意有法律形状。",
+        "‘automotive hermit kingdom’ 与结尾 ‘rental-car lot’ 两个意象首尾扣合。"
+      ],
+      "lesson": "写出海，从一个市场的外号起笔，再落到法案与车价，让宏大政策有消费者后果。",
+      "quote": "Soon, one of the most exciting things about a trip abroad may be the rental-car lot."
+    },
+    {
+      "id": "AN05",
+      "title": "Boeing and the Dark Age of American Manufacturing",
+      "author": "Jerry Useem",
+      "outlet": "The Atlantic",
+      "date": "2024-04-20",
+      "url": "https://www.theatlantic.com/ideas/archive/2024/04/boeing-corporate-america-manufacturing/678137/",
+      "length": "medium",
+      "opening_move": "起笔是 1916 年的车间掌故：Bill Boeing 捡到一根切坏的翼肋，把它摔在地上慢慢踩碎，并扬言宁可关门。第二段切到 2024 年 CEO 从 2300 英里外飞来、737 门塞脱落。引句：“One day in 1916, Boeing spotted an imperfectly cut wing rib, dropped it to the floor, and slowly stomped it to bits.” 两个时代、同一种车间伦理的对比，把‘美国制造衰败’这一大词变成一桩可见的公案。",
+      "structure": "① 双场景：1916 年 Bill Boeing 在车间踩碎次品翼肋；2024 年 CEO Calhoun 从 2300 英里外飞来给 737 门塞善后——‘no records of the work being performed’；② 论点：波音 25 年里一步步把自己从‘造飞机’里抽离；③ 制度史：从 ‘manufactory’ 的美国制造体系、工程师掌权，到财务经理与 shareholder value 的兴起；④ 日本 lean production 与 1990 年 MIT 名作如何被美国误读；⑤ Phil Condit 把总部搬离车间、787 的 ‘capital light’ 外包；⑥ 引 2001 年 Hart-Smith 白皮书做预言，随后是 346 条人命与 Spirit 的洗洁精/奶酪布/房卡；⑦ 转机：回购 Spirit、777X 的自制机翼、GE/Intel 的返场；⑧ 用 ‘doors’ 的双关收。",
+      "devices": [
+        "两幕对切：1916 年 Bill Boeing 踩碎翼肋 vs 2024 年 CEO 从 2300 英里外飞来处理门塞。",
+        "把 2001 年 Hart-Smith 的白皮书当‘预言书’整段引用，让工程师的判断对上财务判断。",
+        "用 gemba、kaizen、muda、lean production 的传播史撑起制度分析。",
+        "结尾用 ‘doors have fallen off’ 与 ‘barely bolted together’ 回扣门塞并双关。"
+      ],
+      "lesson": "写产业空心化，用两个年份的同一车间对照开场，再拿一份被无视的内部备忘录下判断。",
+      "quote": "The doors have fallen off, and it’s plain for all to see: The story was barely bolted together."
+    },
+    {
+      "id": "AN06",
+      "title": "The GPT Era Is Already Ending",
+      "author": "Matteo Wong",
+      "outlet": "The Atlantic",
+      "date": "2024-12-06",
+      "url": "https://www.theatlantic.com/technology/archive/2024/12/openai-o1-reasoning-models/680906/",
+      "length": "long",
+      "opening_move": "以当周新闻的时点开篇：OpenAI 发布 Altman 口中的 ‘the smartest model in the world’，接着倒回 9 月 12 日的预告与‘昨天下午’的正式发布。引句：“OpenAI launched what its chief executive, Sam Altman, called \"the smartest model in the world\"” 把读者放进验货席：最高级是公司的说法，文章随后用外部研究者来核对。",
+      "structure": "① 从 o1 的发布开始：‘the smartest model in the world’ → 9 月 12 日预览 → 昨天正式版；② 先列 hype，再引外部研究者承认‘有真东西’；③ 作者的交待：数月采访、论文与公告，要搞清 OpenAI 眼里的‘智能’；④ 展开‘预测即理解’的旧范式：LLM 的下一词预测、Sora 的多模态、Claude 的 Golden Gate 神经元；⑤ 反证：stochastic parrots、strawberry/r 计数、缩写测试；⑥ 转向 o1 的推理：试错与测试时算力、‘parrots and rats’ 的对照、适用边界；⑦ 放大代价：数据中心的核反应堆量级用电、$200/月订阅、scaling 的边际递减；⑧ 以 ‘growth and debt’ 的投机飞轮作结。",
+      "devices": [
+        "密集时间戳（this week、September 12、as of yesterday、last spring）制造连载感和新闻性。",
+        "先让公司用最高级自证，再引外部研究者、测试与论文逐条验证或反驳。",
+        "用 ‘parrots and rats’ 的双隐喻，一句说清 GPT 与 o1 的范式差别。",
+        "不设解决方案，用 ‘Growth and debt are prerequisites...’ 的飞轮句收，留下冷判断。"
+      ],
+      "lesson": "写模型发布，用公司自己的最高级搭台，再引外部研究者拆解——让判断来自验货过程。",
+      "quote": "The GPT era is giving way to the reasoning era."
+    },
+    {
+      "id": "AN07",
+      "title": "Computer Chips Are the Most Magnificent Things Humanity Has Ever Made",
+      "author": "Gideon Lewis-Kraus",
+      "outlet": "The New Yorker",
+      "date": "2026-10-19",
+      "url": "https://www.newyorker.com/magazine/2026/10/26/computer-chips-are-the-most-magnificent-things-weve-ever-made",
+      "length": "long",
+      "opening_move": "标题断言‘芯片是人类最宏伟的造物’，第一句却先替读者说：‘This strikes almost all of us as ridiculous.’ 第二句起，它才用‘把东京刻进指甲盖’的类比辩护。引句：“This strikes almost all of us as ridiculous.” 先认领嘲讽再反转，是把自己的大判断变成一场辩论的开场方式。",
+      "structure": "① 先接住读者的 ‘ridiculous’，再用‘指甲盖上的东京’把芯片说成一座电子之城；② 反讽回望：从 ‘potato chips, computer chips’ 的自由贸易年代到今日的台湾国家安全；③ 技术史：Bell Labs、晶体管、集成电路、摩尔定律与 TI 计算器；④ ASML 的 EUV：光为何不可思议、Zeiss 的镜面、拖延 7 年的原型；⑤ TSMC：Morris Chang 的 foundry 发明、Nvidia/Apple、台湾的 ‘silicon shield’ 与工作文化；⑥ 亚利桑那移植：无尘室洗衣房、缺供应商、tacit knowledge、成本；⑦ 地缘政治、出口管制与 ‘a kind of coöperative, or a planned economy’ 的论点；⑧ 结尾切到巨石阵：不是个人天才，而是跨代的集体协作。",
+      "devices": [
+        "第一句先替读者说 ‘This strikes almost all of us as ridiculous.’，再用指甲盖上的都市类比反打。",
+        "事实密度 + 现场：从 Bell Labs 的晶体管到 ASML 一台 EUV、TSMC 的一场 handover 会，逐层落数字。",
+        "把隐形工人写成人物（Schafgans 拧旋钮、Assinck 的咖啡、Jack Chang 的 209 秒），用手艺解释护城河。",
+        "结尾跳到巨石阵，用‘他们怎么把它搬来的’回答开头的‘为什么了不起’。"
+      ],
+      "lesson": "写技术护城河，先承认读者觉得荒谬，再用一个尺度类比把零件写成文明工程。",
+      "quote": "The semiconductor supply chain is a planetary superorganism with its own ecology. It’s not like a plant that can be casually repotted."
+    },
+    {
+      "id": "AN08",
+      "title": "Why the Godfather of A.I. Fears What He’s Built",
+      "author": "Joshua Rothman",
+      "outlet": "The New Yorker",
+      "date": "2023-11-13",
+      "url": "https://www.newyorker.com/magazine/2023/11/20/geoffrey-hinton-profile-ai",
+      "length": "long",
+      "opening_move": "第一句是林中递来的一根手杖：Hinton 说‘你会用得着’，然后沿小路下到岸边。引句：“Geoffrey Hinton, the computer scientist who is often called “the godfather of A.I.,” handed me a walking stick.” 人物、地形与警告同时出现，把一篇九千多词的思想专访绑在一条真正的步道上，也预告了后面的岔路与风险。",
+      "structure": "① 从 Hinton 的岛和林间小路开场（手杖），展开他的警告与离开 Google；② 用蜻蜓/蛹的‘汤变成蝴蝶’比喻讲 LLM，再回到他的家世与剑桥；③ 学术史：connectionism、符号主义、Boltzmann Machine、backprop；④ 人生线并行：两任妻子的死、‘denial vs stoicism’、mortal computing；⑤ 解释 AI 风险、控制子目标与 ‘analogy machines’；⑥ 让 LeCun 在文中直接反驳，保留 ‘Hinton could be right’ 的悬置；⑦ 最后以抓蛇、摆渡回到那条海岸路径。",
+      "devices": [
+        "手杖、渡船、链锯、蛇四个道具反复回返，把九千多词的专访编成一条步道。",
+        "每个技术概念配一个家常比喻：Boltzmann Machine=Identikit，backprop=卡夫卡式法庭，蒸馏=美术老师。",
+        "把两任妻子的病亡与 ‘denial vs stoicism’ 带进 AI 风险判断，让私人经历成为论点。",
+        "让 LeCun 在文中直接反驳 Hinton，争议保留为未决。"
+      ],
+      "lesson": "写人物，把理论、人生与一次真实散步放在同一条路线，用手杖这类小道具做锚。",
+      "quote": "There are two approaches to A.I. There’s denial, and there’s stoicism."
+    },
+    {
+      "id": "AN09",
+      "title": "Inside the Data Centers That Train A.I. and Drain the Electrical Grid",
+      "author": "Stephen Witt",
+      "outlet": "The New Yorker",
+      "date": "2025-10-27",
+      "url": "https://www.newyorker.com/magazine/2025/11/03/inside-the-data-centers-that-train-ai-and-drain-the-electrical-grid",
+      "length": "long",
+      "opening_move": "第一句直接给 CoreWeave 的行业地位，但紧接着翻出它的来历：2017 年一群对冲基金交易员为奇幻橄榄球联赛的入场费开始挖矿，八年做成 AI 数据中心龙头。引句：“The leading independent operator of A.I. data centers in the United States is CoreWeave, which was founded eight years ago, as a casual experiment.” ‘casual experiment’ 与今天的资本体量构成喜剧式落差，读者想知道这是怎样发生的。",
+      "structure": "① CoreWeave 的起源：2017 年对冲基金交易员为了奇幻橄榄球联赛的入场费开始挖矿，买 GPU，2018 年抄底矿工；② 拉斯维加斯机房：耳塞、噪音、机柜、矩阵乘法的规模；③ CoreWeave 的上市、Nvidia 的关系、Supreme 球鞋的比喻；④ 微软的保密园区：农民出租的土地、断电许可（5 分钟 15 秒/年）；⑤ 农民视角：三次涨电价、表土被挖走、‘I use Claude’；⑥ 电网：Three Mile Island 重启、天然气、xAI 的孟菲斯污染、费城与 92 GW 的换算；⑦ 金融：铁路/1893 泡影、Blackstone 的 15 年租约、DeepSeek 冲击；⑧ 数据耗尽与机器人；⑨ 收在中国酒店机器人送面。",
+      "devices": [
+        "从 CoreWeave 的对冲基金/奇幻橄榄球起源开场，把 AI 基础设施写成一次偶然的创业。",
+        "五感现场：耳塞、机柜热风、噪声，以及远处农民的土地与表土。",
+        "把用电量换算成可比较的单位：费城、92 个费城、可观测恒星数；并落到居民电费的百分比。",
+        "用 Three Mile Island、1893 铁路泡沫、DeepSeek 冲击做金融史类比，最后以中国酒店送面机器人收镜头。"
+      ],
+      "lesson": "写数据中心，从荒诞的草根起底开场，再用耳塞、噪声与电价把宏大叙事拽回现场。",
+      "quote": "If Americans want to retire comfortably, Nvidia has to succeed."
+    },
+    {
+      "id": "AN10",
+      "title": "Inside Uniqlo’s Quest for Global Dominance",
+      "author": "Lauren Collins",
+      "outlet": "The New Yorker",
+      "date": "2025-09-15",
+      "url": "https://www.newyorker.com/magazine/2025/09/22/inside-uniqlos-quest-for-global-dominance",
+      "length": "long",
+      "opening_move": "从 Kendrick Lamar 中场秀的舞者入手：评论者猜是美国帮派、囚服，Uniqlo 最后才在社交媒体认领那件白 T 恤。引句：“One would have been hard pressed to identify them until Uniqlo piped up on social media” 用流行文化谜题延迟品牌名出场，让‘人人都穿 Uniqlo’的论点先变成一次猜谜。",
+      "structure": "① Kendrick Lamar 中场秀舞者服装 → Uniqlo 在社媒认领 → 公司体量（约 $20bn、2500 店）；② ‘universal donor of fashion’ 与 LifeWear 的玄学；③ Uniqlo City（仿城市街区、图书馆、客服 3100 万条信息、R&D）；④ 浅草店：UT、陈列五级评分、RFID、无打扰服务；⑤ 品牌史：Yanai 的男装店、ametora、1998 fleece、美国失败；⑥ Clare Waight Keller 的设计改良（取消紫色、V 领、AIRism 内缝）；⑦ 工厂与可持续性的对质（GU、Shein、捐衣）；⑧ Tate Modern 的 UT 大奖、Yanai 的巴黎访谈与层压名片，结尾揭出这张名片也是 ‘royal manners’ 的表演。",
+      "devices": [
+        "从 Kendrick Lamar 中场秀舞者服色之谜开场，直到 Uniqlo 在社媒认领那件白 T 恤，品牌名才出现。",
+        "用一条参观路线当目录：Uniqlo City → 浅草店 → 工厂 → Tate Modern → 巴黎专访。",
+        "运营细节代替形容词：叠衣五级评分、RFID 结账、3100 万条客服信息、单张订单 100 万件。",
+        "不断与品牌口号对账：LifeWear 的玄妙、‘not fast fashion’ 与 GU 的低价快反并置，保留狐疑。"
+      ],
+      "lesson": "写巨头，用流行文化谜团引出品牌，再沿一次总部走查给每个口号对账。",
+      "quote": "Uniqlo is the universal donor of fashion, intended to go with any life style or aesthetic."
+    },
+    {
+      "id": "AN11",
+      "title": "Why the Time Has Finally Come for Geothermal Energy",
+      "author": "Rivka Galchen",
+      "outlet": "The New Yorker",
+      "date": "2025-11-17",
+      "url": "https://www.newyorker.com/magazine/2025/11/24/why-the-time-has-finally-come-for-geothermal-energy",
+      "length": "long",
+      "opening_move": "没有戏剧性场景，它先给一句极简原理：‘The deeper you dig, the hotter the temperatures get.’ 随后几句从直接取暖的浅井讲到发电的深井与 150°C 门槛。引句：“In some ways, the process of harnessing geothermal energy is simple.” 用‘简单’二字设下期待，第二段就用 2008 年冰岛钻到岩浆的意外把教科书变成悬案。",
+      "structure": "① 地热原理：越挖越热，浅井直供与 150°C 发电；② 冰岛 2008 年意外钻入岩浆 → 最强地热井 → 井被腐蚀关停；③ 记者随 Landsvirkjun 走访 Krafla：食堂、井口、失败与 ptarmigan；④ 地热史：1904 年意大利的五盏灯泡、1921 年加州，以及‘只在火山带’的偏见；⑤ 为什么现在：$1.5bn 新投资、Google/Meta/Microsoft/Amazon 的购电与供能协议、税收抵免；⑥ 2006 年 MIT 报告被冷落 → 页岩革命 → Latimer 把 fracking 搬到 EGS（Fervo）；⑦ 供暖应用（圣帕特里克大教堂、康奈尔、纽约公寓）；⑧ 引到赞比亚的旱灾与盐矿蒸汽；⑨ 以 ‘curse of abundance’ 作结。",
+      "devices": [
+        "用 ‘The deeper you dig, the hotter’ 一句原理开场，第二段就用‘钻到岩浆’把科普变成冒险。",
+        "冰岛现场的五感（食堂的苹果蛋糕与 skyr、ptarmigan、冰岛马的 tölt）把能源稿写成旅行记。",
+        "时间线反转：2006 年 MIT 报告被冷落 → 页岩气革命 → 压裂技术反哺地热 EGS。",
+        "用数据中心的购电合同与赞比亚旱灾两个节点，把‘为什么是现在’写成跨洲因果。"
+      ],
+      "lesson": "写能源新技术，先用一句‘越挖越热’讲清原理，再让冰岛钻到岩浆的失败制造悬念。",
+      "quote": "The deeper you dig, the hotter the temperatures get."
+    },
+    {
+      "id": "AN12",
+      "title": "Is China’s E.V. Industry a Threat to the U.S.?",
+      "author": "John Cassidy",
+      "outlet": "The New Yorker",
+      "date": "2024-06-03",
+      "url": "https://www.newyorker.com/news/the-financial-page/is-china-electric-vehicle-industry-a-threat-to-the-us",
+      "length": "medium",
+      "opening_move": "从白宫经济顾问 Boushey 为对华 EV 关税的辩护写起：气候目标竟与 ‘somewhat counterintuitively’ 的加税同处一句。引句：“somewhat counterintuitively, raising tariffs on Chinese E.V.s and batteries” 让政策内部人自己点出悖论，读者马上要问：这怎么说得通？",
+      "structure": "① 从 Boushey 的‘气候目标也要加关税’这句反直觉辩护开场；② 选举筹码（密歇根、宾州）与 BYD 的崛起：$21k Dolphin Mini vs $28k Leaf vs $55k 均价；③ 追问：美国买不到便宜中国车，能不能学中国？④ 规模：1.73% GDP、是美国两倍；⑤ 三条经验：持续投入（光伏/Solyndra）、竞争与进入（500→100 家）、灵活性（Ford-CATL 合作）；⑥ 1980 年代日本车企的类比；⑦ 结论：政治环境让‘学中国’难发生，‘For now’ 回到 Nissan Leaf。",
+      "devices": [
+        "让白宫经济顾问自己说出 ‘somewhat counterintuitively’ 的关税悖论。",
+        "用 $21k / $28k / $55k 三档车价代替抽象的‘竞争力’讨论。",
+        "显式编号 ‘The first… / Another… / A third…’ 把中国经验拆成持续、竞争、灵活三条。",
+        "引入 1980 年代日本车企的类比，为‘合资学习’提供历史先例。"
+      ],
+      "lesson": "写贸易政策，先让政策内部人自曝悖论，再用比价与编号拆解别国经验。",
+      "quote": "There is a market test eventually."
+    }
+  ],
+  "patterns": [
+    "开头 3 句内必须有一个可抓的实物：码成柴堆的旧电池、递来的手杖、1916 年踩碎的翼肋、‘70–80% 余电’。先用可看可算的东西建立好奇，再补行业背景与宏观数字；没有一篇以‘随着……的发展’起笔。",
+    "每篇都有一个可命名的对照作骨架：red makers for blue takers、1916 vs 2024、Hyundai vs Tesla、parrot vs rat、生物智能 vs 数字智能；后续每段都在为这条对照加分或加限定条件。",
+    "数字一定换算：$7.6bn 落到一个州的一个县，余电换成一户人家的用电，92 GW 换成 92 个费城，1.73% GDP 兑成‘美国的两倍’；让人看到可比较的物理量，而不只是百分号。",
+    "给反方一整段：众议员 Amodei 的反对票、LeCun 的不害怕、火灾与拆解成本、对量产和补贴的怀疑；以具名人物与机构引语承担判断，作者少用形容词。",
+    "结尾拒绝‘未来已来’式升华：要么回到开头的物件（门塞、手杖、名片、蛇），要么停在一个具体场景（租车行、送面机器人、渡船）或一句带口气的隐语上。"
+  ],
+  "anti_patterns": [
+    "不要从行业综述、时代背景或‘随着……’的大词写起；本组文章的背景都推到具体的人、物、数字之后。先讲宏大趋势会让读者没有可以抓住的东西。",
+    "不要把技术术语当论据：EUV、backprop、EGS、E.V. 关税都先被一句人话或一个比喻解释，再进入论证；术语链和形容词堆叠不是专业感。",
+    "不要写没有出处、没有反方、没有限定的断言，也不要用‘未来已来’‘让我们拭目以待’收尾；本组几乎每篇都留着怀疑者、失败案例与条件句。"
+  ]
+}

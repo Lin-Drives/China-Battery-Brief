@@ -1,0 +1,302 @@
+{
+  "articles": [
+    {
+      "id": "EN01",
+      "title": "This EV battery recycling plant in Ohio is planning a huge expansion",
+      "author": "Maria Gallucci",
+      "outlet": "Canary Media",
+      "date": "2023-02-22",
+      "url": "https://www.canarymedia.com/articles/batteries/this-ev-battery-recycling-plant-in-ohio-is-planning-a-huge-expansion",
+      "length": "medium",
+      "opening_move": {
+        "quote": "Push them open, and a strange, nearly sweet scent immediately fills the air.",
+        "why": "以地点状语起笔，先写双门、甜味和“巨型马克笔”的比喻，再让现场经理用一句大白话接住气味。读者先被一个可闻的车间抓住，而不是先被告知“电池回收很重要”；感官细节也为后文的粉碎线、“黑粉”和“闭环”做了铺垫。"
+      },
+      "structure": "工厂门口的气味与双门 → 四倍扩产、相当于每年 20 万辆 EV 的电池材料 → 全球 700→4,700 GWh 的需求曲线与拜登政府的本土供应链目标 → 8200 万美元 DOE 补助、2 亿美元扩产、150 个岗位，及 Redwood 的 20 亿美元贷款对照 → 沿产线看拆包、锤磨、黑粉 → “Battery Belt” 与公司融资 → 全美锂电回收率不足 20% 的硬约束 → 直接正极回收等技术路线 → 回到 Lancaster，以“electrification transformation”收束。",
+      "devices": [
+        "感官入厂：甜味、黄色安全帽、冒蒸气的黑粉袋，把回收写成一个可参观的物理过程。",
+        "数字当量：四倍扩产换算成每年 200,000 辆 EV 的电池材料；需求从 700 到 4,700 GWh。",
+        "资金流与政策同框：DOE 8200 万美元补助、2 亿美元项目、150 个岗位，再对照 Redwood 的 20 亿美元贷款。",
+        "故意留反调：全美回收率不足 20%，受访研究者还说少开大电池 SUV、扩建公交同样重要。"
+      ],
+      "lesson": "以可闻可见的现场开场，再把每个扩产倍数换算成车、钱和岗位。",
+      "quote": "Soon, this facility will be able to churn out roughly four times more battery-grade material — potentially enough to power more than 200,000 new EVs annually."
+    },
+    {
+      "id": "EN02",
+      "title": "A renewable energy battery plant will rise in West Virginia where a steel mill once stood",
+      "author": "Dharna Noor",
+      "outlet": "Grist",
+      "date": "2023-08-26",
+      "url": "https://grist.org/energy/a-renewable-energy-battery-plant-will-rise-in-west-virginia-where-a-steel-mill-once-stood/",
+      "length": "medium",
+      "opening_move": {
+        "quote": "A cutting-edge energy storage company is building its main manufacturing plant where a once-thriving West Virginia steel mill once stood in the city of Weirton.",
+        "why": "第一句把“最前沿的储能”与“曾经兴旺的钢厂”放进同一个地点 Weirton，天然形成旧工业兴衰的对照；紧随其后用 IRA 给出制度因，并加一句“象征意义动人，但……”把兴奋降半格。读者会追问：这次会不会又是空头承诺？"
+      },
+      "structure": "Weirton 旧钢厂与新电池厂的同址开场 → Form Energy 的铁-空气电池（100 小时、铁/水/空气、7.6 亿美元、750 个岗位）→ 钢厂从 1940 年代的 1.3 万工人到 2003 年破产 → IRA 后的 83 个新/扩建制造项目（其中 14 个电池厂） → 工资/学徒标准决定享受 30% 还是 6% 抵免 → 工会组织难度 → 州补贴、免税与 2,000 多英亩土地 → “need a pioneer” → 用就业规模、税基与需求不确定性收尾。",
+      "devices": [
+        "工业史蒙太奇：同一块地上，13,000 人的钢厂变成不到 1,000 人的电池厂。",
+        "两代工人声音：三代钢铁工人 Glyptis 与 AFL-CIO 的 Smith 对读。",
+        "政策拆扣：达到工资/学徒标准拿 30% 抵免，不达标降到 6%。",
+        "把庆典放进账本：州政府已投入 2.5 亿美元，项目却免财产税；结论停在未答的问题上。"
+      ],
+      "lesson": "用一个旧工业地标作对照，把新能源项目写成一座城市命运的续篇。",
+      "quote": "You could literally graduate one day from high school and be hired at the steel mill making very good money"
+    },
+    {
+      "id": "EN03",
+      "title": "The next frontier in EV battery recycling: Graphite",
+      "author": "Maddie Stone",
+      "outlet": "Grist",
+      "date": "2024-01-05",
+      "url": "https://grist.org/transportation/the-next-frontier-in-ev-battery-recycling-graphite/",
+      "length": "medium",
+      "opening_move": {
+        "quote": "some are now taking a closer look at another battery mineral that today’s recycling processes treat as little more than waste.",
+        "why": "前两句顺着读者认知走：电动车热潮下，回收者只盯镍、钴。第三句用 But 拐弯，把石墨这个“按今天的工艺多半是废物”的材料推到台前；钩子是一次价值重估——被丢掉的东西可能是供应链的下一块拼图。"
+      },
+      "structure": "回收热潮 → 中国 2023 年 12 月 1 日石墨出口管制 → 石墨与阳极材料科普（锂离子如何嵌入碳层，天然与合成之别）→ 为什么回收商不感兴趣：便宜、最多占电芯重量三成、常被烧掉或填埋 → 火法、湿法、直接回收的障碍 → ABTC、Ascend、Princeton NuEnergy 三条公司路径 → 样品与“材料资格认证”要数年 → 关键矿物认定与 IRA 的“外国关注实体”规则 → 分析师对价格与政策的保留 → 业界乐观收束。",
+      "devices": [
+        "在文中插一小节材料科学：讲清锂离子、石墨层与阳极，才谈回收。",
+        "用反常识比例做钩子：石墨最多占电池重量 30%，却被烧掉或填埋。",
+        "三条工艺路线 × 三家公司一一对应，不把技术选项混成一句“创新”。",
+        "政策机制接价格：关键矿物认定带来清洁车辆抵免，分析师也提醒石墨可能仍“过度供应”。"
+      ],
+      "lesson": "先承认读者已知的回收故事，再用“但”把被当垃圾的材料抬到台前。",
+      "quote": "No customer cared about anode materials in the past."
+    },
+    {
+      "id": "EN04",
+      "title": "Is Sodium-Ion the Next Big Battery?",
+      "author": "Katie Brigham",
+      "outlet": "Heatmap News",
+      "date": "2024-07-12",
+      "url": "https://heatmap.news/technology/sodium-batteries-china",
+      "length": "medium",
+      "opening_move": {
+        "quote": "That supply chain, however, is dominated by Chinese manufacturing.",
+        "why": "首段先摆锂电的三组盛景数字（成本降约 97%、储能增速超风光、供应过剩），制造“势不可挡”的印象；下一段开头用 however 戳破：加工和约 85% 的电芯产能在中国。钩子是把读者的默认预期立稳，再让它摇晃。"
+      },
+      "structure": "锂电的盛世数字 → 中国对加工与电芯产能的支配 → 钠离子作为“可追的下一题”与未来产能 350% 的预测 → 成本、安全、耐寒、可放空电的优势 → Peak 与 Natron 两家公司 → 能量密度低 30%、循环寿命较弱 → 分析师对规模化的怀疑 → 5%–12% 的 2030 份额预测 → “补充而非替代”收尾。",
+      "devices": [
+        "先立后破的“yes, but”结构：每个优势后面都接一个限制。",
+        "同一指标双向引用：中国产能、Benchmark 与 BNEF 的份额预测各有版本。",
+        "用公司路线当证据：Peak 的 2027 本土电芯目标，Natron 的 600 MW 工厂。",
+        "把受访者的押注语和反方判断并置，让技术前景保持不确定。"
+      ],
+      "lesson": "先写清在位者的胜利与命门，再让挑战者带着条件进场。",
+      "quote": "We’re focused on catching up to China in lithium-ion batteries, where in our view, we should be leapfrogging to what’s next"
+    },
+    {
+      "id": "EN05",
+      "title": "Deja vu comes to Arkansas as lithium follows oil",
+      "author": "Katie Myers",
+      "outlet": "Grist",
+      "date": "2024-09-25",
+      "url": "https://grist.org/energy/deja-vu-comes-to-arkansas-as-lithium-follows-oil/",
+      "length": "long",
+      "opening_move": {
+        "quote": "She sees jobs, economic development, and a measure of prosperity returning to a region that needs them.",
+        "why": "第一句是典型的地方特写“人物—地点—光线”：老午餐柜台的尘光、Lewisville、市议员 Dunbar-Jones 对锂热的乐观。下一句把乐观展开成 jobs、economic development、prosperity；读者随即想知道，这片长期落后的地方是否真能等来它们。"
+      },
+      "structure": "午餐柜台上的市议员 → 她看到的锂热承诺 → Smackover 地质与 1920 年代石油繁荣的规模/衰败 → 当下 Exxon、Standard Lithium 的项目数字和州长把阿肯色变成美国锂都的宣言 → 本地群像：画廊老板、市长、年轻专业人士 → 收益分配与种族鸿沟 → DLE 原理、用水与废物流 → 岗位、技能与培训 → 权利金/开采税缺位、土地权属与投机 → 回到午餐柜台，以不确定收束。",
+      "devices": [
+        "百年平行叙事：1920 年代的 3,483 口井、每年 7,300 万桶，对今天的 440 万桶。",
+        "文献细节：1.82% 权利金申请、县法院的矿权卷宗、继承地（heirs’ property）。",
+        "用分配数字做社会剖面：9.2 万美元的岗位、3 万美元家庭收入中位数、60% 黑人居民。",
+        "回环收束：开头同一张柜台，结尾同一人的希望，但已被历史的阴影压住。"
+      ],
+      "lesson": "让一个本地人的半信半疑贯穿全文，用百年前的油价曲线映照今天的锂。",
+      "quote": "They’re going to ease in, they want to do all this work and create all these jobs for somebody and then ease out when it’s done in a few years."
+    },
+    {
+      "id": "EN06",
+      "title": "Meet the mothers in small-town Hungary leading a fight against Chinese EV battery plants",
+      "author": "Yvonne Lau",
+      "outlet": "Rest of World",
+      "date": "2024-10-18",
+      "url": "https://restofworld.org/2024/hungary-china-ev-battery-factory-environmental-protest-mothers/",
+      "length": "medium",
+      "opening_move": {
+        "quote": "A longtime resident of the village, Kozma pointed at the former farmland where Chinese battery giant CATL is building a factory.",
+        "why": "第一句先给动作与工地：挖掘机扬起尘土、平板卡车搬运钢梁，落在“宁静村庄的郊外”；第二句让本地居民 Kozma 指向原来的农田，随后才说出 CATL 和 8 亿美元。读者先看见变化，再知道变化的名字与价格。"
+      },
+      "structure": "工地镜头 → Kozma 指向的旧农田 → CATL 的 80 亿美元工厂与约 5,000 人的小镇 → Orbán 的“欧洲电池中心”战略及中国 FDI 数字 → 2022 年 CATL 之后的新一轮抗议 → 韩国电池厂污染/罚款的前史 → 居民把诉讼、许可异议、镇级政治串成工具包 → 其他城镇的成败（Heves 取消合同、Ács 官司）→ 政府调查公民组织 → CATL 称按计划投产，母亲们以誓言收尾。",
+      "devices": [
+        "风景对照：221 公顷工地、成捆干草与“以前这里有玉米、向日葵”。",
+        "有资历的本地证人：Kozma 有环境工程背景，是三个孩子的母亲，也是 Miakö 发起人。",
+        "用前史校准当下：三星 SDI 的 56 次罚款、近 55 万美元；SungEel 的爆炸和火灾。",
+        "把政策与司法写成可追踪动作：居民告许可、法官要求证明住在受影响地区；Heves 取消 1.09 亿美元合同。"
+      ],
+      "lesson": "把巨型工厂写成邻居的日常损失：先给景物，再给身份与证词。",
+      "quote": "We fear that CATL will bring pollution and environmental consequences on our land"
+    },
+    {
+      "id": "EN07",
+      "title": "The case for more novel battery manufacturing startups",
+      "author": "Julian Spector",
+      "outlet": "Canary Media",
+      "date": "2024-12-16",
+      "url": "https://www.canarymedia.com/articles/batteries/the-case-for-more-novel-battery-manufacturing-startups",
+      "length": "medium",
+      "opening_move": {
+        "quote": "Northvolt, Europe’s best hope for a homegrown battery titan, collapsed into bankruptcy this fall.",
+        "why": "第一句用 Northvolt 破产这个行业大事件当警铃；第二句立刻把它抬成路线问题——西方“追上中国”的整体努力是否走错了方向。读者不必懂 Northvolt，也会马上知道这不是讣闻，而是一场产业战略辩论。"
+      },
+      "structure": "Northvolt 破产事实 → 西方补贴、关税与“追赶中国”的困境 → 中国成本数据（115 美元/kWh，低至 45 美元/kWh）→ 论点：也许该比新化学体系 → Peak Energy：钠离子、融资、试验线、三阶段路线 → Lyten：锂硫、接盘 Northvolt 旧厂并改造 → 技术、循环寿命与成本的怀疑 → 自我反讽（Lyten 也未必成功）→ 以“敏捷”作结论。",
+      "devices": [
+        "成本锚点：全球均价 115 美元/kWh，中国可低到 45 美元/kWh。",
+        "三阶段路线图：先做电池包、再授权电芯、最后自研化学体系。",
+        "反套话引语：三年内规模化新电芯化学体系，可信度不足。",
+        "自我拆台式结尾：作者说几年后也许 Lyten 自己就会被收购。"
+      ],
+      "lesson": "用一家明星公司的失败当引信，把产业路线之争写成真问题。",
+      "quote": "Anybody who tells you that they’re scaling novel cell chemistry within two, three years, they’re probably lacking a bit of credibility"
+    },
+    {
+      "id": "EN08",
+      "title": "After Moss Landing, what’s next for battery storage?",
+      "author": "Diana DiGangi",
+      "outlet": "Utility Dive",
+      "date": "2025-02-28",
+      "url": "https://www.utilitydive.com/news/moss-landing-fire-battery-storage-industry-lithium/741283/",
+      "length": "medium",
+      "opening_move": {
+        "quote": "One local elected official compared the incident to the 1979 accident at the Three Mile Island nuclear power plant.",
+        "why": "从 300 MW Moss Landing 火灾的善后开笔：居民不适、律师与 Erin Brockovich 参与的诉讼、地方禁令、官员的“三里岛”类比——一场技术事故被写成政治事件。读者想知道：这个行业会不会被一次大火定了性？"
+      },
+      "structure": "起火与社区反应 → 诉讼、地方禁令和“三里岛”比喻 → 行业整体安全数据（20 起事故、25,000% 装机增长）→ 子标题一：锂电安全升级（标准、BMS、cell 级监测）→ 子标题二：非锂技术（液流、铁-空气、钠离子）的机会与成本 → 研究与 DOE 成本预测 → 结尾让“锂仍在降本”的反方把技术希望降温。",
+      "devices": [
+        "把突发事故写成政策链：居民不适 → 诉讼 → 分区退距提案 → 县区暂停批地。",
+        "用安全统计对撞灾难叙事：20 起火灾事故 vs 装机增长 25,000%。",
+        "问句小标题把两个选项变成戏剧问题：安全改造，还是换技术？",
+        "公司自报数字与专家反驳交替，结尾用“锂一直降本”压回非锂热潮。"
+      ],
+      "lesson": "先写事故如何变成诉讼、禁令与地方政治，再问技术能否过关。",
+      "quote": "We’ve tried in the past to invest on the thesis that people will say lithium is not safe, and it just hasn’t happened"
+    },
+    {
+      "id": "EN09",
+      "title": "How a Chinese battery factory sparked a political meltdown in a small Michigan town",
+      "author": "Viola Zhou",
+      "outlet": "Rest of World",
+      "date": "2025-03-11",
+      "url": "https://restofworld.org/2025/gotion-ev-battery-us-expansion-backlash-michigan/",
+      "length": "long",
+      "opening_move": {
+        "quote": "In the spring of 2024, Chuck Thelen came to an unpleasant conclusion: He would have to eat part of a battery.",
+        "why": "第一句把读者扔进一个荒诞却具体的决定：Gotion 美国项目负责人 Thelen 得“吃掉一部分电池”。第二个短句用轻描淡写的解释把荒诞压成悬念——这也许是解决问题的唯一办法。读者会先愣一下，再想知道：一场工厂争端何以走到这一步？"
+      },
+      "structure": "吃电池场景 → 回到 Gotion 2006 年在合肥的起点与中国 2009 年产业政策 → Gotion 出海、Volkswagen 入股 → Thelen 选中 Big Rapids，密歇根州 1.25 亿美元补贴 → “No Gos / Pro Gos” 的本地分裂、中国威胁叙事与全国政客 → 2023 年罢免、诉讼、被公开的短信 → 公司在伊利诺伊州 Manteno 的第二次尝试 → 重回 Big Rapids 的雪地、空地和 Brock 的胜者口吻 → 她根本不信 Thelen 吃的是真材料。",
+      "devices": [
+        "冷开场 + 长倒叙：先给吃电池的怪异画面，直到文末才回到这个动作的结果。",
+        "双城对照：密歇根 Big Rapids 项目停摆 vs 伊利诺伊 Manteno 产线开出。",
+        "文件入文：诉讼中的短信“knuckleheads”、Brock 的邮件“You are not wanted here!!!!”。",
+        "用本地/全国两级放大：镇民 Facebook 群、听证会，到参议员与副总统候选人的集会。"
+      ],
+      "lesson": "把最反常的动作放在第一句，再用长倒叙回答它为什么发生。",
+      "quote": "The No Gos were not impressed."
+    },
+    {
+      "id": "EN10",
+      "title": "Will tariffs help or hurt the US energy storage industry? It’s complicated, experts say",
+      "author": "Ethan Howland",
+      "outlet": "Utility Dive",
+      "date": "2025-05-01",
+      "url": "https://www.utilitydive.com/news/trump-tariffs-battery-energy-storage/746849/",
+      "length": "medium",
+      "opening_move": {
+        "quote": "We are in a totally different world than last month",
+        "why": "第一段不讲关税条文，而是一口气列出已经发生的动作——分析师看空、开发商推迟、压力可能延伸到来年；第二段让采购负责人说出“我们已完全不在上个月的世界里”。读者从政策标题落进决策者的时间压力与判断失灵。"
+      },
+      "structure": "后果清单与“另一个世界”的惊叹 → 平均 124.1% 关税、约为任期初的六倍 → 成本链：四小时锂电储能回到 2023 年以上、年增量恐下滑 → 开发商三条路：自己吞、延期、重谈 → 12–18 个月开发周期让已签约项目尚可、未来项目冻结 → 得州商业储能风险与 SB 388 → IRA 45X 制造抵免与上游瓶颈 → 谁能受益：韩日越、钠离子、现有美国产能 → 用“没人能预测六到十八个月”收尾。",
+      "devices": [
+        "政策翻译成公司选择：吃成本、推迟交付、重谈合同，三选一。",
+        "传导链式数字：124.1% 关税 → 四小时储能成本高于 2023 → 得州商业项目冻结。",
+        "按时间尺度分层：已签约的 2025 年项目、12–18 个月开发周期、矿端十年回收期。",
+        "给受益者名字：韩国、日本、越南、钠离子；不让结论停在“不确定性”。"
+      ],
+      "lesson": "把关税写成公司周一早上的三道选择题，而不是一串税率的流水账。",
+      "quote": "It’s hard to contract into a 100-percent-plus tariff environment"
+    },
+    {
+      "id": "EN11",
+      "title": "Nickel workers powered the EV battery boom. Now, layoffs have hit.",
+      "author": "Linda Yulisman",
+      "outlet": "Rest of World",
+      "date": "2025-07-23",
+      "url": "https://restofworld.org/2025/nickel-ev-batteries-indonesia-layoffs/",
+      "length": "medium",
+      "opening_move": {
+        "quote": "The residents of Sulawesi, Indonesia, once dreamed of becoming civil servants and earning a steady income.",
+        "why": "开头不写“印尼镍产业”，而写“这里的人曾梦想当公务员，工资稳定”；第二句承认“不富有，但有能过日子的土地”，为后面的暴富、工伤与裁员铺好落差。它把宏观商品周期写成一种“本来可以”的生活。"
+      },
+      "structure": "苏拉威西的过去 → 2020 年起的镍加工政策、全球 61% 份额、IMIP 规模 → 暴涨与刚发生的裁员：价格从 48,000 美元/吨跌到约 15,000 美元/吨 → 社会代价的铺垫 → 六份工人档案（司机、吊车工、化验员、炉工、电工、质检）→ 每份按岗位、学历、工作条件、报酬、职业前景列项；穿插 IMIP 回应 → 结尾是每个人具体的离开计划或渴望。",
+      "devices": [
+        "工位档案卡：固定栏目（岗位、学历、条件、薪酬、出路）反复出现，形成节拍。",
+        "双币标注与加班账：底薪 400 万印尼盾（244 美元）/月；加班后最高到 1,300 万（802 美元）。",
+        "学历/岗位错配：发展经济学本科生开翻斗车，化工专科生在煤电厂做化验。",
+        "高薪总带代价：炉工的烧伤、吊车工的抑郁、质检工的生育风险；每项指责后插入园区回应。"
+      ],
+      "lesson": "用同一张“工位档案卡”写六个人：岗位、学历、工时、薪酬、退路。",
+      "quote": "Even when we are sick, we force ourselves to work"
+    },
+    {
+      "id": "EN12",
+      "title": "US battery startup builds factory in China after nixing Kentucky plant",
+      "author": "Julian Spector",
+      "outlet": "Canary Media",
+      "date": "2026-04-29",
+      "url": "https://www.canarymedia.com/articles/long-duration-energy-storage/us-battery-startup-builds-factory-china",
+      "length": "medium",
+      "opening_move": {
+        "quote": "Battery startup EnerVenue is planning an iconoclastic comeback.",
+        "why": "第一句就下判断：这是一场“iconoclastic comeback”。第二句立刻给出矛盾明细——美国建厂失败，却又拿到 3 亿美元，并要执行一个反美国电池行业潮流的制造策略。读者自然要问：为什么这家美国公司往中国“逆流”走？"
+      },
+      "structure": "逆势判断 → NASA 镍氢电池的来历、3 万次循环与换掉铂催化剂的宣称 → 2020–2024 年融资、肯塔基 2.64 亿美元厂址取消 → 为什么去中国：第二代设计未成熟、资本强度高、供应链成熟 → 常州 250 MWh 线、2027 年 1 GWh → “外国关注实体”/税收抵免与香港投资人的会计难题 → 每天 3 次、30 年、零下 4 到 140 华氏度的运营画像 → 与锂电的 1–2 次日循环比较 → 成本与付费意愿的未解问题。",
+      "devices": [
+        "先给逆势决定，再补一句自问：同行都往美国走，为何它往中国走？",
+        "技术血统：NASA 空间站/哈勃镍氢电池；30,000 次循环，把“新奇”锚定在可验证用例上。",
+        "把补贴资格写成悬念：FEOC 测试、香港投资方的身份、能否拿抵免尚未确定。",
+        "用锂电作标尺：1–2 次/日、温度带宽；EnerVenue 的 3 次/日、30 年、宽温区，再算回本条件。"
+      ],
+      "lesson": "从反行业潮流的选址决策切入，让技术、资金、补贴三个约束依次现身。",
+      "quote": "That is the reason why we chose China to build the first scale-up."
+    },
+    {
+      "id": "EN13",
+      "title": "China and the West are taking opposite paths on EV battery recycling",
+      "author": "Indranil Ghosh",
+      "outlet": "Rest of World",
+      "date": "2026-06-24",
+      "url": "https://restofworld.org/2026/ev-battery-recycling-china-us/",
+      "length": "medium",
+      "opening_move": {
+        "quote": "The first wave of electric-vehicle batteries is reaching the end of the road",
+        "why": "第一句用“第一批电动车电池正走到路的尽头”的双关给时间感，紧接着把政策分歧翻成两个动作：中国“选了碎”，美欧“给第二春”。一个复杂的中西差异，被压缩成读者能记住的二元画面。"
+      },
+      "structure": "第一波退役潮 → 两种处理（整包复用 / 碎掉回收）→ 中国 4 月 1 日新规以金属回收为先，美欧押注梯次利用 → 为什么争金属：价格与供应安全 → 电池化学差异：镍钴值钱、LFP 回收不经济 → 美国“等一等”：旧包先做储能，Waymo–B2U 交易 → 中国强制：82 万吨、2030 年 100 万吨、85% 全球回收产能、溯源与车企回收 → 中国回收厂也半闲置 → 欧洲目标、美国短板与 Redwood 的 225 万吨 → 收尾引“leapfrog”判断。",
+      "devices": [
+        "给政策两次命名：shredder / second life，全文围绕这一对动作。",
+        "把机制拆成算术：82 万吨退役、85% 回收产能、逾九成钴镍锰和约六成锂靠进口。",
+        "在制度段落中插“但”：中国回收厂半闲置；美国缺联邦计划，却已有公司把旧包复用。",
+        "用类比和引语定调金属争抢：“urban mining”“a mine-on-wheels”与“The cheaper the battery…”。"
+      ],
+      "lesson": "用一个动作给政策分岔命名：中国“粉碎”、西方“第二春”，读者带着画面往下读。",
+      "quote": "The cheaper the battery, the less economic it is to recycle"
+    }
+  ],
+  "patterns": [
+    "用一个可拍摄的小场面先偷走注意力，再在 2–4 段内放大成系统问题：门与气味（EN01）、旧钢厂与新电池厂（EN02）、午餐柜台（EN05）、挖掘机与农田（EN06）、高管吃电池（EN09）、一场火后的居民诉讼（EN08）。",
+    "每个关键数字都带“尺子”：换算成车、钱、时间或占比——四倍产能=每年 20 万辆（EN01）、115 对 45 美元/kWh（EN07）、30% 对 6% 的抵免（EN02）、48,000 跌到 15,000 美元/吨（EN11）。",
+    "把政策写成操作方法与账单：谁有资格、谁承担成本、哪条时间线被改变；IRA 工资门槛、FEOC 测试、124.1% 关税、欧盟回收率目标都不是背景板，而是人物做选择的原因（EN02、EN10、EN12、EN13）。",
+    "术语先解释，再进入判断；解释尽量是一段小课而不是百科清单——石墨为何在阳极里、DLE 怎样抽卤水再回注、钠电循环寿命为何是核心指标（EN03、EN04、EN05）。",
+    "不让反方只当礼貌的平衡：公司乐观之后必有分析师、居民、文件或现场的反证，结尾常留下未完成的场地、诉讼、价格异常或一句刺人的话（EN06、EN08、EN09、EN11、EN13）。"
+  ],
+  "anti_patterns": [
+    "不要用“随着……加速”“在全球能源转型浪潮下”这种无对象的宏大起句；本组没有一篇靠大势判断开场。",
+    "不要把公司说法、专家引语和数据排成没有摩擦的流水席；每次乐观判断后，用成本、现场、文件或反方引语扣一次。",
+    "不要用“前景值得期待”“仍有待观察”或口号式升华结束；把不确定落在具体的人、文件或后果上。"
+  ]
+}

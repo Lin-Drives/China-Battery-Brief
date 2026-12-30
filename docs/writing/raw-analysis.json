@@ -1,0 +1,244 @@
+{
+  "patterns": [
+    "先把判断顶到前面：用一句反常识的设问、一个天价项目的现场、一个异常数字或一句自嘲，先制造“这里有事”；背景和定义后置。",
+    "用一件可复用的分析器具贯穿全篇：Christensen 的二分、B2B 软件样本、五层 stack、BOM、租期曲线、并网队列；每一节回答同一个追问，而不是按新闻顺序铺陈。",
+    "证据是一串拼图而不是一句断言：公司案例、原始数据与自建指数、一线访谈、历史先例、政策文件交替出现；数字尽量带单位和对照项。",
+    "小标题本身就在下判断：如“China Is Already Living In Another World”“Tragedy of the Commons”“The powerful shall inherit”；扫读标题即可复述论证。",
+    "结尾再拧一次：不复述全文，而是承认不确定、给出条件句或下一步，或落到一条机制性解法，常留一句可被单独引用的短句。"
+  ],
+  "anti_patterns": [
+    "不要用“随着……的发展”“时代变了”起笔，或把宏大判断当论证；这组文章都先给具体对象、机制或数字，再升维。",
+    "不要只堆术语、专名和百分比；每个概念先用一句话交代“是什么、谁在做什么、怎么计量”，否则读者无法判断数字。",
+    "不要把争议写成单边胜利叙事或预言；保留反例、失败、监管扭曲和“I don’t know”，否则文章会像公关稿或辩论稿。"
+  ],
+  "articles": [
+    {
+      "id": "ANL01",
+      "title": "AI and the Big Five",
+      "author": "Ben Thompson",
+      "outlet": "Stratechery",
+      "date": "2023-01-09",
+      "url": "https://stratechery.com/2023/ai-and-the-big-five/",
+      "length": "long",
+      "opening_move": "第一句用 DALL-E、MidJourney、Stable Diffusion 到 ChatGPT 的清单概括 2022，第二句直接下时代判断。引句：“It seems clear to me that this is a new epoch in technology.”（13 词）把一串产品发布升格为“新纪元”的断代判断，读者会立刻想知道：哪些在位者能活过这个时代。",
+      "structure": "首两段把 2022 年的模型发布潮定义为新 epoch，并引入 Christensen 的 sustaining/disruptive 区分与 Kodak、微软等前史，修正出“在位者也能赢得颠覆”。中段按 Apple、Amazon、Meta、Google、Microsoft 分节：苹果用“互补品商品化”，亚马逊看推理的边际成本与 AWS 需求，Meta 看广告数据和推荐，Google 看搜索的商业模式悖论，微软看云、OpenAI 与订阅分发。后段把镜头移到 OpenAI、开源模型、Nvidia 与台积电，最后以“最大影响可能还没被看见”和“epoch 以十年计”收束。",
+      "devices": [
+        "以 Christensen 的 sustaining/disruptive 当作全文检查表，每家公司都被同一组问题追问，而非随机点评。",
+        "把抽象判断落到具体算例：Stable Diffusion 用 256 张 A100、15 万小时、约 60 万美元训练；把推理成本写成商业模式的瓶颈。",
+        "引经据典但服务于论证：Spolsky 的“商品化互补品”解释苹果为何拥抱开源，Christensen 的框架解释 Google 的 Innovator’s Dilemma。",
+        "反高潮收尾：并列 OpenAI 平台化与开源商品化两种局面，再以“epoch 不是一夜之间”压住确定性。"
+      ],
+      "lesson": "先立一个时代判断，再用同一理论框架逐家公司拆，末段收敛回时间尺度。",
+      "quote": "This may be the beginning of the AI epoch, but even in tech, epochs take a decade or longer to transform everything around them."
+    },
+    {
+      "id": "ANL02",
+      "title": "A Chance to Build",
+      "author": "Ben Thompson",
+      "outlet": "Stratechery",
+      "date": "2024-11-18",
+      "url": "https://stratechery.com/2024/a-chance-to-build/",
+      "length": "long",
+      "opening_move": "从半导体产业的早期经济学（前期巨资、边际成本近零）起笔，第二句把读者带回 1956 年 Shockley 在 Mountain View 创业，随后写 Fairchild、TI 把组装放到香港、台湾、新加坡。引句：“Semiconductors are so integral to the history of Silicon Valley that they give the region its name”（17 词）用“半导体命名硅谷”的亲切事实，为接下来的反转铺路：这个美国神话从最初就把芯片组装外包到亚洲。",
+      "structure": "先讲 1956 年 Shockley 创业以及 Fairchild、TI 把组装迁往香港、台湾、新加坡：用 $2.50、$0.10、$0.11 的时薪和 Tariff Item 807.00 说明美国自己设计了这套跨境分工；随后用布雷顿森林、美元循环解释其延续。中段以电动车、软件定义汽车、Waymo 的 Geely Zeekr 与关税，以及特朗普 2024 年关税平台，把产业史接到现实政策；再借 Jobs–Obama 轶事与 Spolsky 的互补品理论，指出“缺工程师”其实是“缺岗位、缺生态”。末段列出关税与自动化的风险、机会及不能确定之处。",
+      "devices": [
+        "从工资数字和小切口制度证据（$2.50 到 $0.10/小时、Tariff Item 807.00）搭起宏大历史因果。",
+        "用传记里的饭桌对话（Jobs 与 Obama）做戏剧化证据，随即纠正 Jobs 的因果，制造熟悉叙事被推翻的顿挫。",
+        "始终围绕“互补品”这一经济学概念：硬件越便宜，软件越值钱，解释美国为什么主动外包。",
+        "结尾不作保证：并列关税可能只是嚷嚷、可能重塑规则、战争外生冲击等条件，并承认自己不确定。"
+      ],
+      "lesson": "把今天的产业格局写成八十年制度选择的结果；解释因果，不只列公司。",
+      "quote": "The easiest — and by extension, most low-value — aspect is assembly, which can happen anywhere labor is cheap."
+    },
+    {
+      "id": "ANL03",
+      "title": "Checking In on AI and the Big Five",
+      "author": "Ben Thompson",
+      "outlet": "Stratechery",
+      "date": "2025-06-23",
+      "url": "https://stratechery.com/2025/checking-in-on-ai-and-the-big-five/",
+      "length": "long",
+      "opening_move": "先摆出“旧文重登”的元叙事，原样重印 2023 年文章的开头，再自嘲它如今听来像陈词，随后用 Meta 的 Llama 4 失利和天价挖人解释为何现在重看。引句：“This is how I opened January 2023’s AI and the Big Five:”（12 词）把自己的旧判断摆上审判台，比重新写一段宏大导语更抓人。",
+      "structure": "先原样重印 2023 年文章的开头，承认“新纪元”的判断已像陈词，再用 Llama 4 落后、Zuckerberg 天价挖人这则即时新闻作为复查理由。中段给每家公司先列同一套字段（Infrastructure、Model、Partner、Data、Distribution、Core Business、Scarcity Risk、Disruptive/Sustaining），然后按 Apple、Google、Meta、Microsoft、Amazon 重估；再单列 OpenAI、Anthropic、xAI、Meta 等模型公司。结尾把 Anthropic 与 Amazon 的芯片依赖、以及“中国可能把芯片与 AI 商品化”纳入结论，没有强行给赢家。",
+      "devices": [
+        "旧稿回访与自我对账：先重印自己两年前的原句，再逐家公司更新，读者能看到一份预测的对错账本。",
+        "固定字段的记分卡，把定性判断变成可逐项比较的模板，五个公司读起来像同一场考试的五个考生。",
+        "用 Meta 挖人、Llama 4 受挫这类新闻作近因钩子，但主体分析拉长到两年，避免写成新闻综述。",
+        "在密集判断之间插入限定语，并用“where we might be in eight”与“中国商品化”两种情形拉长判断的时间尺度。"
+      ],
+      "lesson": "把旧预测原样贴回版面，逐项评对错；比重新表态更可信，也更有结构。",
+      "quote": "Sometimes the accuracy of a statement is measured by its banality, and that certainly seems to be the case here"
+    },
+    {
+      "id": "ANL04",
+      "title": "America Is Missing The New Labor Economy - Robotics Part 1",
+      "author": "Dylan Patel, Reyk Knuhtsen, Jeremie Eliahou Ontiveros, Joe Ryu, Robert Ghilduta, Niko Ciminelli",
+      "outlet": "SemiAnalysis",
+      "date": "2025-03-11",
+      "url": "https://newsletter.semianalysis.com/p/america-is-missing-the-new-labor-economy-robotics-part-1",
+      "length": "long",
+      "opening_move": "三句成段的宣言开场：第一句就是“Call for Action”，随后把机器人说成可叠加的 24/7 劳动力，最后把中国领先说成对美国的 existential threat。引句：“This is a Call for Action for the United States of America and the West.”（15 词）以近乎政策檄文的判决句抢住读者，再用“为什么是现在”解释紧迫性。",
+      "structure": "开篇直接下“Call for Action”：机器人是可叠加的 24/7 劳动力，唯一能拿下它的是中国。随后先定义机器人与通用机器人，指出数据稀缺；再给 form factor 分类（工业机器人、cobot、AGV、mobile manipulator、quadruped、humanoid），接着按 BOM 拆伺服电机、减速器、传感器、钕铁硼、锂电等零部件，并用供应链份额与成本举证。后半按韩国、日本、德国、美国、中国分国史，再集中写 Unitree、DJI 等公司与中国政策，末尾把最后优势缩到半导体、MCU、Orin，并预告下一篇。",
+      "devices": [
+        "宣言式开头加“如果中国先拿到会怎样”的后果推演，把分析写成政策文件，而不是中立报告。",
+        "把机器人拆成 BOM 的零部件清单：伺服电机、减速器、编码器、钕铁硼、锂电，每项都接市场份额和成本。",
+        "单一对比制造记忆点：同一台 UR5e 机械臂在美国造贵约 2.2 倍；GoPro Karma 与 DJI 的上市时间、价格、性能对照。",
+        "国别小史与公司案例交替：韩、日、德、美、中各成一节，最后落到 Unitree G1、Nvidia Orin 等可搜索的名字。"
+      ],
+      "lesson": "把“中国领先”拆到零部件份额、成本差额和迭代周期，才有预测力。",
+      "quote": "In the world of Robotics, manufacturing dominance is key."
+    },
+    {
+      "id": "ANL05",
+      "title": "The Great GPU Shortage – Rental Capacity – Launching our H100 1 Year Rental Price Index",
+      "author": "Daniel Nishball, Jordan Nanos, Cheang Kang Wen, Nigel Chiang, Dylan Patel",
+      "outlet": "SemiAnalysis",
+      "date": "2026-04-02",
+      "url": "https://newsletter.semianalysis.com/p/the-great-gpu-shortage-rental-capacity",
+      "length": "long",
+      "opening_move": "不设背景，先从 Anthropic 及 Claude Code 的需求暴涨写起；三句内依次放 ARR 单季从 $9B 到 $30B 以上、开源模型起量与融资潮，随后一句点明 GPU 被抢空。引句：“Anthropic’s Claude 4.6 Opus and Claude Code have soared in demand.”（11 词）先给一组同时指向需求侧的硬数字，让读者马上进入“为什么租金又涨”的现场。",
+      "structure": "开头从 Anthropic ARR 暴增、Claude Code 走红、开源模型起量、融资潮，解释 GPU 需求尖峰；随后给 H100 一年期租金从 $1.70/小时到 $2.35/小时、几乎涨 40% 的指数；再问租金为何反弹，复盘 2023 至 2024 年与 2025 年的市场周期。中段介绍公开 1Y H100 指数的方法，并按合同期限分节：on-demand 与现货、1 年内、1 至 3 年、4 至 5 年 offtake，说明谁在买、预付和租期如何变。末尾把现货紧张、价格上行与估值悲观相对照，推演自我强化的租金与 ROIC 循环。",
+      "devices": [
+        "先用 ARR 攀升、开源模型和融资潮的需求侧快照开篇，再用 H100 租金价格指数给出价格结果。",
+        "把一手采购见闻当证据：为 8 个节点（64 张 GPU）四处问价、多数供应商售罄、客户预付与续租，补充图表看不出的紧张。",
+        "按租期从 on-demand 与 spot 到 1 年再到 4 至 5 年 offtake，像收益率曲线一样分层，解释不同买家与合同条款。",
+        "用“last flight out”和“where the puck is going”等类比，最后指出资产价格与实体租金信号的背离，制造张力。"
+      ],
+      "lesson": "用可复现指数加一线询价，给“紧缺”定价；把期限结构写清，比形容词更有说服力。",
+      "quote": "The dynamic is self-reinforcing."
+    },
+    {
+      "id": "ANL06",
+      "title": "The Race to Capture Value: Cloud Lessons for the AI Era",
+      "author": "Peter Lauten and David George",
+      "outlet": "a16z",
+      "date": "2023-08-11",
+      "url": "https://a16z.com/cloud-lessons-for-the-ai-era/",
+      "length": "medium",
+      "opening_move": "首句直接抛问题：“When a platform shift reshapes the technology landscape, who wins?”（10 词）随后用从主机、PC、移动、互联网到云和 SaaS 的历程作答，再引出 262 家上市 B2B 软件公司、近 20 年的收入样本。这个悬念让读者等着一个可检验的答案，而不是先读一堆背景。",
+      "structure": "首句抛出“平台迁移时谁赢”之问，随后从大型机一路列到云和 SaaS，再说明来自 262 家上市 B2B 软件公司、近 20 年的收入样本。正文按“平台更替是正和、蛋糕变大；应用层新进者份额更高；在位者这次反应更快但仍多为薄壳；新基础设施层出现；云公司变成在位者；护城河来源（数据、网络、分发等）；消费者剩余”的次序论证。",
+      "devices": [
+        "开篇单问法，再用整篇回答；读者带着问题读证据。",
+        "自建数据集：262 家上市公司、近 20 年、$99B 到 $587B、5.9 倍，以及基础设施与应用层从 70/30 到 60/40 的结构变化。",
+        "用 SaaS 年代的公司并置做自然实验：Salesforce/Siebel、Workday/PeopleSoft、Figma/Adobe，说清替代的是部署方式与渠道，而不只是产品。",
+        "反预期与限定并用：说平台迁移常为正和，不是零和；也承认不能从单次平台迁移推出“自然规律”，并用脚注交代样本。"
+      ],
+      "lesson": "用上一轮平台迁移的数据作基准，先问哪些规律会重演，再谈赢家。",
+      "quote": "Despite popular David-versus-Goliath, zero-sum disruption narratives, platform shifts are usually positive-sum games."
+    },
+    {
+      "id": "ANL07",
+      "title": "A Deep Dive Into MCP and the Future of AI Tooling",
+      "author": "Yoko Li",
+      "outlet": "a16z",
+      "date": "2025-03-20",
+      "url": "https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/",
+      "length": "medium",
+      "opening_move": "从作者自己 2023 年以来的疑问写起，第一句交代观察；第二句指出 agent 每接一套系统都要写特殊逻辑的碎片化；第三句说缺一个标准接口，并以 API 类比。引句：“Since OpenAI released function calling in 2023, I’ve been thinking about what it would take to unlock an ecosystem of agent and tool use.”（24 词）把作者写成同路的实践者，又把抽象的协议问题写成开发者每天遇到的问题。",
+      "structure": "从作者自 2023 年以来的“agent 如何接工具”疑问起步，点出每接一个系统都要写特殊逻辑的碎片化，再用 API 的历史类比引出 MCP。正文先定义 MCP、与 LSP 对照，再分 dev-centric 与 net-new 两类，给 Cursor、Claude Desktop、Blender 等具体用例；接着展示 client、server、marketplace 的生态地图；最后逐项列 hosting、认证、授权、gateway、发现、执行环境、客户端标准、调试等缺口，并以三个问句和行动号召收尾。",
+      "devices": [
+        "以 LSP 这个开发者熟悉的旧协议做类比，并明确其反应式与 MCP 自主式的差别。",
+        "用产品 walkthrough 落地：Cursor 加 Slack、Resend、Replicate；Claude Desktop 加 Blender 让非技术用户也能用自然语言。",
+        "把不确定的基础设施逐项命名，形成读者可执行的 gap list，而不是只说“生态仍不成熟”。",
+        "配图、生态地图、粗体句；结尾以三个问句把开放问题变成下一年的观察清单。"
+      ],
+      "lesson": "给新协议找一个旧协议类比，再用具体产品流程和未解问题让它可操作。",
+      "quote": "APIs were the internet’s first great unifier—creating a shared language for software to communicate — but AI models lack an equivalent."
+    },
+    {
+      "id": "ANL08",
+      "title": "The Electro-Industrial Stack Will Move the World",
+      "author": "Ryan McEntush",
+      "outlet": "a16z",
+      "date": "2025-08-25",
+      "url": "https://a16z.com/the-electro-industrial-stack-will-move-the-world/",
+      "length": "medium",
+      "opening_move": "首句就用短判断点明软件对办公室的数字化，第二句用 filing cabinet 变数据库、human queue 变 API 两个具体意象补足；第三句说拥抱代码的公司跑赢。引句：“Software digitized the office. Filing cabinets became databases; human queues became APIs.”（12 词）一句话把几十年的软件史压成可看见的物件，接着用“但物理世界没有”转折，把读者带到 electro-industrial stack。",
+      "structure": "从“软件把办公室数字化了”与制造业生产率平台化的反差起笔，提出 electro-industrial stack 这一名称，并解释为何 2020 年代的 agents 才真正把 bits 接到 atoms。中段先单独立论，再依次走 minerals and metals、batteries、power electronics、motors and actuators、compute 五层：每层讲机制、供应瓶颈、被中国卡住的具体环节，再列美国的政策与投资动作。结尾回到 BYD 的一体化案例和一串因缺 stack 而做不成产品的公司，强调这是一套 system，不是单点技术。",
+      "devices": [
+        "把旧梗改造成新论点的 slogan：“Software ate the world. Now it will move it.”",
+        "用 stack 做分类学：五层标题本身就把论证结构摆出来，每层都是机制、中国位置、美国政策三拍。",
+        "微观数字锚：约 28 亿美元的 SiC 晶圆厂、约 18 个月爬坡；美国 80% 的电力变压器靠进口、部分价格上涨 95%。",
+        "用 BYD 做正例，用 Anduril、SpaceX 等做“缺栈就做不成”的后果例证；把抽象政策说成具体公司能不能造出东西。"
+      ],
+      "lesson": "先给战略一个可命名的系统，再逐层写清机制、瓶颈与动作，读者才能复用。",
+      "quote": "Software ate the world. Now it will move it."
+    },
+    {
+      "id": "ANL09",
+      "title": "The beauty of batteries",
+      "author": "Austin Vernon and Ben Southwood",
+      "outlet": "Works in Progress",
+      "date": "2025-10-17",
+      "url": "https://worksinprogress.co/issue/the-beauty-of-batteries/",
+      "length": "medium",
+      "opening_move": "先用“所有关键基础设施都有缓冲区、库存”的常识开场，罗列水库、血库、金融资本，再在第二段扔出例外：电。引句：“All critical infrastructure depends on buffers, inventories, and storage.”（9 词）用排比堆起共识，读者会本能地追问“那例外是什么”；答案让一个被说滥的电池题材重新变成结构性问题。",
+      "structure": "先以“所有基础设施都有库存，唯独电网没有”作例外式开头，解释频率、瞬时平衡、启动慢且易故障的火电厂、弃风弃光，以及电网为峰值过度建设。转折到电池的毫秒响应和可调度性：用 Hornsdale 救场、ERCOT 调频与备用成本、避开输电扩容等案例，分“降低成本”“减少冗余发电”“减少线路”三块论证。后段写监管分类与价格扭曲；结尾主张地点和时间定价、拍卖接入与 connect-and-manage。",
+      "devices": [
+        "从日常库存（水库、血库、资本缓冲）类比，先建立共识，再写“电网是唯一例外”。",
+        "故障叙事和黑历史：电厂冷启动、结冰、缺水、检修，以及 1965、1977、2003 年大停电，把可靠性风险故事化。",
+        "用一串可核对的价格和容量对照：Hornsdale 7.3 MW 毫秒级支撑；德州辅助服务 $3.74 到 $0.98/MWh；晚间批发电价 $332 到 $80。",
+        "从工程优点翻到制度障碍，再用“保险”“库存”等词和地点、时间定价的政策方案收尾。"
+      ],
+      "lesson": "先立住“所有基础设施都有库存，唯独电网没有”的反差，再讲机制。",
+      "quote": "The price system is the solution to most of the problems grids face."
+    },
+    {
+      "id": "ANL10",
+      "title": "Why American data centers can’t plug in",
+      "author": "Chris Gillett",
+      "outlet": "Works in Progress",
+      "date": "2026-06-22",
+      "url": "https://worksinprogress.co/issue/why-american-data-centers-cant-plug-in/",
+      "length": "long",
+      "opening_move": "以得州 Abilene 的 Stargate 工地开场：造价超过 400 亿美元、1.2 GW、相当于 31.3 万户家庭的峰值用电；再用电池厂和 TSMC 的兆瓦数把“AI 耗电”具体化。引句：“One of the most expensive projects in history is under construction in Abilene, Texas.”（14 词）用最大项目的现场感先立“AI 时代耗电惊人”，随后反转到真正的瓶颈：接网。",
+      "structure": "先用 Stargate 的 400 亿美元造价、1.2 GW、31.3 万户峰值用电，把 AI 的电力胃口量化；再补电池厂 115 MW、TSMC 亚利桑那 200 MW，让读者以为答案是缺电。随后反转：真正瓶颈是并网（中位等待从 2005 年不到 20 个月到 2023 年的 55 个月），并拆解电力市场、先到先得互联队列、退出与重研。后半评估需求响应、户用电池、数据中心 trilemma，落到拍卖快速通道与允许数据中心在少数尖峰时段离网的方案。",
+      "devices": [
+        "巨型项目加日常换算：Stargate 的 1.2 GW 约等于 31.3 万家庭峰值负荷，让电力代价可感。",
+        "假答案与真答案的转折：先说人人都在谈缺电，再写“不是能源荒，而是 55 个月的并网队列”。",
+        "把抽象的并网过程拆成阶段与数字：34.2 个月、72% 撤回、约 40% 的撤回发生在系统影响研究后。",
+        "用渔业可交易配额类比拍卖；给数据中心的“大、快、稳定电网服务”trilemma，落点 22 小时/年、76 GW。"
+      ],
+      "lesson": "先把“缺电”的故事讲大，再翻出真正的瓶颈，最后用一个制度类比给解法。",
+      "quote": "The primary bottleneck to this growth is the availability of electricity. But this doesn’t mean there is an energy shortage."
+    },
+    {
+      "id": "ANL11",
+      "title": "How China became rich",
+      "author": "Ben Southwood and Robin Rivaton",
+      "outlet": "Works in Progress",
+      "date": "2026-10-14",
+      "url": "https://www.worksinprogress.news/p/how-china-became-rich",
+      "length": "long",
+      "opening_move": "首句让读者做一个荒诞假设：如果 Y Combinator 拥有并运营旧金山，会发生什么？接着写高架路、地铁、摩天楼和减税；第三段才揭示“这其实只是对中国城市政府的一点漫画化”。引句：“Imagine if Y Combinator owned and ran San Francisco.”（9 词）熟悉的硅谷名字加荒谬的治理假设，迫使读者试着自己算答案，然后再被机制说服。",
+      "structure": "先用“YC 经营旧金山”的反事实写城市像 VC 一样投资，再把解释从“北京选冠军”转成“地方政府的锦标赛”。随后用华为、比亚迪、DJI、合肥押 BOE、NIO、CXMT、宁德时代、上海招引特斯拉等案例，证明地方官员的股权、补贴、土地与速度。再拆激励：GDP 考核、官员年龄门槛、财政留存、土地财政、cluster 配套；随后写廉价居民储蓄和银行资金供给的代价（过度投资、产能利用率低、统计造假、腐败），并讲中央的三项职能。最后接 1950 年代芝加哥、纽约、亚特兰大等美国城市增长机器，反转“中国例外”。",
+      "devices": [
+        "“Imagine if Y Combinator owned and ran San Francisco”的反事实思想实验，把陌生制度翻译成读者熟悉的 VC 逻辑。",
+        "三层证据链：个案（Hefei、BOE、NIO、CXMT，Tesla 上海，Kunshan 与 Foxconn）、全国数据（410 万家企业、1.05 亿工人）与激励机制（晋升、年龄线、财政留存）。",
+        "数字排比：Tesla 的 $289M 补助、$2.2B 贷款、10 个点税率优惠、50% 地价折扣；合肥十年 $25B 公共投资、$9B 收益。",
+        "用 1950 年代芝加哥、纽约、亚特兰大的 growth machines 对照当代中国，结尾反扣“西方需要的不是新模型，而是旧模型”；也写产能过剩、统计造假、腐败等反证。"
+      ],
+      "lesson": "先给一句好记的制度转译（城市就是 VC），再用案例、考核与财政把机制坐实。",
+      "quote": "The lesson from China’s economic miracle is not that the West needs a new economic model. It needs its old one."
+    },
+    {
+      "id": "ANL12",
+      "title": "The world’s most complex machine",
+      "author": "Neil Hacker",
+      "outlet": "Works in Progress",
+      "date": "2026-04-23",
+      "url": "https://worksinprogress.co/issue/the-worlds-most-complex-machine/",
+      "length": "long",
+      "opening_move": "以日常手机和阿波罗制导计算机的跨代对比开篇：两百万倍内存、数千倍速度；第二句抽离为“缩小晶体管”。引句：“This incredible shrinking act has been driven by our ability to make transistors smaller and smaller.”（16 词）先给一个反直觉的尺度，再把狂飙归因于一颗晶体管，读者自然想知道“谁造得出这种机器”。",
+      "structure": "先以手机与阿波罗制导计算机的数字反差和光刻机的体量（双层巴士、40 个集装箱、3 架货机、20 辆卡车）制造敬畏，再宣布 ASML 是唯一 EUV 供应商。接着用“Let there be light”解释光刻过程和 EUV 的锡滴、激光、镜面，随后按时间线倒叙：Philips 分拆、1984 年创办、PAS 2000 失败、PAS 5500 与 IBM、美国 EUV LLC 联盟、IMEC 试验、TWINSCAN 与沉浸式光刻、2012 年客户共同投资与 Cymer、TSMC 联合调试，最后写 tacit knowledge、供应商网络与下一轮技术威胁。",
+      "devices": [
+        "从手机与阿波罗计算机的跨代倍数（两百万倍、数千倍）开场，先造“不可能”的体感。",
+        "给机器做尺度换算：双层巴士大小、40 个集装箱、3 架货机、20 辆卡车；镜面若放大到德国那么大，误差只有毫米级。",
+        "用锡滴被两道激光击中，到等离子体、再到镜面反射的流程式解释，以及“水中的吸管”类比讲沉浸式光刻。",
+        "把公司史写成险些失败的时间线：PAS 2000 漏水、1988 年濒临倒闭、1997 年 EUV LLC、2012 年卖 23% 股份给客户、TSMC 联合调试；每步都有关键人物与引语。"
+      ],
+      "lesson": "写技术垄断，从一台机器的工作原理讲到一场持续三十年的组织和资本押注。",
+      "quote": "Had the company not joined a program funded by US chipmakers, Canon and Nikon would likely still dominate a less advanced lithography industry."
+    }
+  ]
+}

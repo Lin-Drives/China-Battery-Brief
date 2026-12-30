@@ -1,0 +1,263 @@
+{
+  "articles": [
+    {
+      "id": "MIT01",
+      "title": "Will we ever trust robots?",
+      "author": "James O'Donnell",
+      "outlet": "MIT Technology Review",
+      "date": "2024-12-23",
+      "url": "https://www.technologyreview.com/2024/12/23/1108466/general-purpose-robots-humanoids-ai-remote-assistants/",
+      "length": "long",
+      "opening_move": "前两句用“The world might seem to be on the brink of a humanoid-robot heyday.”抛出风口共识，紧接着列出 Figure 的 6.75 亿美元融资和 Optimus 抢走 Robotaxi 风头，让读者先接受“机器人盛世将至”；下一段却翻盘为“更像风格而非实质”，并点出演示多靠远程遥控（teleoperation）。钩子是期待与真相之间的落差。",
+      "structure": "以人形机器人热潮和远程遥控疑云开篇；随后跟随 Prosper 创始人 Shariq Hashme 进入“如何让人信任机器人”的设计题；借动画师 Buck Lewis 的《料理鼠王》经验讲 Alfie 的角色设计；再写管家顾问、菲律宾遥操作团队和 Hashme 的挪用公款案；最后回到“约 80% 任务仍靠远程助手”，把信任问题留在未决处。",
+      "devices": [
+        "先扬后抑：用融资、马斯克愿景、病毒视频建立热潮，再用“teleoperation”拆台。",
+        "用人物小传拆开抽象“信任”：Hashme 的创业与失信、Lewis 的动画角色设计、Heslop 的管家经验。",
+        "在价值判断旁摆硬证据：法院文件里的约 5.6 万美元、约 80% 任务外包、约 10 人菲律宾团队。",
+        "让道德难题留在结尾：机器人可信度与境外低薪遥操作互相拉扯，不提供廉价答案。"
+      ],
+      "lesson": "写黑灯工厂或人形机器人上产线时，先查哪些环节仍需人工遥操作。",
+      "quote": "The success or failure of Alfie will reveal much about society’s willingness to welcome humanoid robots into our private spaces."
+    },
+    {
+      "id": "MIT02",
+      "title": "This town’s mining battle reveals the contentious path to a cleaner future",
+      "author": "James Temple",
+      "outlet": "MIT Technology Review",
+      "date": "2024-01-23",
+      "url": "https://www.technologyreview.com/2024/01/23/1086458/critical-minerals-nickel-inflation-reduction-act-environmental-dangers/",
+      "length": "long",
+      "opening_move": "前两句从明尼苏达 210 号公路缩到 Tamarack Church，再到只剩一家生意的 Jackson’s Hole，第三句才把人放进百年老店改成的酒馆和折叠桌。引句：“A short drive off the highway, due south past the Tamarack Church, delivers you to Jackson’s Hole…” 读者先得到方位和土地质感，随后听证会上的冲突才显得身临其境。",
+      "structure": "先写 Jackson’s Hole 的社区说明会：Talon 的幻灯片、Ojibwe 女性 Skinaway-Lawrence 对野生稻的忧虑和被打断的问答；接着拉开到美国镍需求、IRA 补贴和“Green Nickel”营销；再下到 Talon 岩芯库、Mille Lacs 部落的 manoomin、反对者 Anderson 夫妇与就业支持者；末段把这些冲突抬成“绿色殖民主义”对全球脱碳的两难，停在对审批的观望。",
+      "devices": [
+        "地图式冷开场：州公路→教堂→酒馆→折叠桌，用地理纵深压低抽象政策。",
+        "把“绿色”拆成可见的岩芯、粉尘、硫酸盐、野生稻和鱼；一处一景反复回照。",
+        "数字与法规并用：725,000 吨原矿、每日 260 万加仑水、10 mg/L 硫酸盐标准。",
+        "多声部对打并保留张力：公司的“不用选边”与“green colonialism”的指控并置。"
+      ],
+      "lesson": "写海外矿权或镍矿时，并置当地水体、原住民与就业，不只引公司 ESG。",
+      "quote": "You can’t have manoomin anywhere else but here."
+    },
+    {
+      "id": "MIT03",
+      "title": "We did the math on AI’s energy footprint. Here’s the story you haven’t heard.",
+      "author": "James O'Donnell and Casey Crownhart",
+      "outlet": "MIT Technology Review",
+      "date": "2025-05-20",
+      "url": "https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/",
+      "length": "long",
+      "opening_move": "正文先用“AI 已成为十多年来最大的在线生活变化”与“数亿人日常使用”两句铺垫，第三句突然收成一个短问句：“But what’s powering all of that?” 它把熟视无睹的日常变成必须回答的账本，而导语预先承诺从单次查询算到全国总量，读者顺着问题进入。",
+      "structure": "先交代测量方法和边界，拆开训练与推理、文本/图片/视频；再把一次查询放回电网，追踪地点与时段造成的碳强度差，用一个马拉松筹款者的一天算出 2.9 kWh；之后扩展到全国数据中心 2024 年约 200 TWh、2028 年 AI 专用用电 165–326 TWh；最后把科技公司披露不足、居民电费和未知量都写成报道对象。",
+      "devices": [
+        "把量级写成故事：从一次文本/图像/视频查询，走到一天 2.9 kWh。",
+        "用生活尺度翻译能源：100 英里 e-bike、10 英里 EV、微波炉三个半小时。",
+        "方法自证：列模型、GPU、受访专家，并说明测不到 CPU、风扇和冷却的盲区。",
+        "把“无法知道”写成发现：48% 的碳强度差和科技公司拒绝给数，都成为追问对象。"
+      ],
+      "lesson": "写数据中心用电时，先算单次查询，再加规模、地点和时段，标出未披露项。",
+      "quote": "Crucially, there’s a lot we don’t know; tech giants are largely keeping quiet about the details."
+    },
+    {
+      "id": "MIT04",
+      "title": "Is this the electric grid of the future?",
+      "author": "Andrew Blum",
+      "outlet": "MIT Technology Review",
+      "date": "2025-06-19",
+      "url": "https://www.technologyreview.com/2025/06/19/1118248/electric-grid-future-lincoln-nebraska-utilities-energy-transition/",
+      "length": "long",
+      "opening_move": "前两句是一个几乎能听见风声的停电现场：三月早晨的暴风雪、时速 60 英里的大风、最多八英寸大雪，林肯市近一成用户断电；镜头跟着 CEO Emeka Anyanwu 刷新 outage map。下一段却提醒这只是“可预测的风暴”，真正的问题是后面的三难困境。引句：“One morning in the middle of March, a slow-moving spring blizzard stalled above eastern Nebraska…” 读者先被危机抓住，再被带进制度问题。",
+      "structure": "先用暴风雪应急建立现场与 Anyanwu 的性格；随后铺陈 AI 与电气化推高负荷、特朗普政策转向，以及清洁能源仍有惯性；接着解释内布拉斯加 100% 公共电力、LES 的 2040 净零目标和地方反对，再细写 SPP 容量 accreditation 规则变动如何把可靠性置于费率与可持续之前；末段回到 stewardship 与社区期望。",
+      "devices": [
+        "用天气和停电数字建立可信现场，让人物在具体事件中出场。",
+        "选一个 CEO 作贯穿人物的棱镜：个性、公开表述和决策都指向结构问题。",
+        "“potluck”类比把 RTO 容量义务讲成每个人带够食物的饭局。",
+        "用连续数字钉住趋势：负荷年增速从不到 1% 到预计超过 3%，五年新增容量预期从 23 GW 到 128 GW。"
+      ],
+      "lesson": "用一家地方公用事业作棱镜，把AI负荷、政策与费率串成一线。",
+      "quote": "Our role as a utility is stewardship. We are the diligent and vigilant agents of our community."
+    },
+    {
+      "id": "MIT05",
+      "title": "How these two brothers became go-to experts on America’s “mystery drone” invasion",
+      "author": "Matthew Phelan",
+      "outlet": "MIT Technology Review",
+      "date": "2025-08-26",
+      "url": "https://www.technologyreview.com/2025/08/26/1121458/ufo-hunters-mystery-drone-invasion/",
+      "length": "long",
+      "opening_move": "第一句把时间、地点、机构和后果一口气推出：去年 12 月一个周五晚，联邦、州、地方执法全被召到 Natick 军事研究基地；第二句说约 15–20 架无人机闯入禁飞区，第三句用“The culprits could not be found.”收住。引句：“A squadron of about 15 to 20 drones had been spotted violating the base’s restricted airspace.” 一个封闭军事基地找不到操纵者，天然地把读者拖进调查。",
+      "structure": "先写 Natick 基地事件和东海岸无人机潮；随后引出长岛双胞胎 John 与 Gerry Tedesco、他们的 RV“Nightcrawler”和自制频谱/雷达设备；进入 Gabreski 机场案例，展示射频异常与政府频段的疑问；再转向 FBI 合作、FOIA 涂黑和机构保密，最后写执法需求、设备限制与开放结尾。",
+      "devices": [
+        "“找不到嫌疑人”的悬案式冷开场，第二段立刻把它接进连续事件潮。",
+        "硬件细节与实测频率把悬疑落地；双胞胎接话的对话节奏增加人物质感。",
+        "把 FOIA 的 24/28 页全涂黑当作制度性证据，而不是花边。",
+        "不揭谜底，结尾反而抛出“他们可能正在揭开政府自己的秘密”的转向。"
+      ],
+      "lesson": "面对“无人机入侵”传言，核对频谱、文件与官方说法，别先下阴谋论结论。",
+      "quote": "The culprits could not be found."
+    },
+    {
+      "id": "MIT06",
+      "title": "Exclusive: A record-breaking baby has been born from an embryo that’s over 30 years old",
+      "author": "Jessica Hamzelou",
+      "outlet": "MIT Technology Review",
+      "date": "2025-07-29",
+      "url": "https://www.technologyreview.com/2025/07/29/1120769/exclusive-record-breaking-baby-born-embryo-over-30-years-old/",
+      "length": "medium",
+      "opening_move": "首句是纯新闻电讯：一个周末出生的男婴刷新“最老婴儿”纪录，紧跟姓名、出生日期和 30 年半的冷藏时间；随后用母亲“He is so chill”与“The baby has a 30-year-old sister”的日常对话把医疗纪录变回家庭故事。引句：「A baby boy born over the weekend holds the new record for the “oldest baby.”」 硬事实先给时间尺度，亲属关系再制造认知错位。",
+      "structure": "从婴儿出生和父母反应起笔→倒回 1994 年 Linda Archerd 的 IVF、储存费与更年期后的选择→她寻找胚胎“收养”机构和匹配→Rejoice Fertility 的宗教信仰与旧式冷冻/解冻风险→出生后两个家庭的联系，最后以“We just wanted to have a baby”压低戏剧性。",
+      "devices": [
+        "“30 岁姐姐”和“父亲当时还是幼儿”两个关系反差，让冷冻时长变得可感。",
+        "用每年约 1,000 美元的储存费和“three little hopes”的称呼写伦理选择。",
+        "慢速冷冻、玻璃化、两秒解冻、玻璃瓶割伤脸颊等实验室细节提供叙事张力。",
+        "让捐赠者、受孕父母、医生各自说话，不把宗教动机写成单一刻板印象。"
+      ],
+      "lesson": "用一条纪录事实切入，沿人物选择把技术、费用和伦理展开。",
+      "quote": "We just wanted to have a baby."
+    },
+    {
+      "id": "MIT07",
+      "title": "Happy birthday, baby! What the future holds for those born today",
+      "author": "Kara Platoni",
+      "outlet": "MIT Technology Review",
+      "date": "2024-08-15",
+      "url": "https://www.technologyreview.com/2024/08/15/1096178/125-years-predictions-babies-digital-agents/",
+      "length": "long",
+      "opening_move": "第一句直接对新生儿说：“You have been born into an era of intelligent machines.” 接着写你尚在子宫就被算法记录、父母用 app 追踪胎心；再把出生置于杂志 125 周年，明说这是一次请专家“get weird”的思想实验。引句：“You have been born into an era of intelligent machines.” 第二人称加超长时间轴，让读者既是婴儿也是被预测对象。",
+      "structure": "把预测按 0–10、16、25、35、50、75、125 岁切段，每段先写一个生活场景（智能玩具、AI 导师、AI 驾驶、AI 约会、AI 分身、居家机器人、老年护理、意识上传）；专家意见负责推进或泼冷水；末尾“Baby, we have caveats”集中交代前提，再以“depends on you”收束，提醒这是愿景不是保证。",
+      "devices": [
+        "第二人称未来传记，按年龄和年份做刻度，每个阶段只落一个生活场景。",
+        "请十余位专家认真“get weird”，让技术和奇想结合，但用 caveats 标出推测边界。",
+        "生活细节具身：追踪胎心的 app、发光的围巾、AI 分身“ditto”。",
+        "首尾都以“Baby/kid”称呼读者，最后一句把愿景转成责任。"
+      ],
+      "lesson": "预测未来时，按年龄或年份给每阶段一个具体场景，不列技术清单。",
+      "quote": "What happens next, kid, depends on you."
+    },
+    {
+      "id": "MIT08",
+      "title": "The messy quest to replace drugs with electricity",
+      "author": "Sally Adee",
+      "outlet": "MIT Technology Review",
+      "date": "2024-05-30",
+      "url": "https://www.technologyreview.com/2024/05/30/1092937/the-messy-quest-to-replace-drugs-with-electricity/",
+      "length": "long",
+      "opening_move": "第一句就用“hostile takeover”把电疗写成迫近的医疗革命；随后给 2013 年 Nature 的文章、GSK 的 100 万美元奖和 5000 万美元风险基金、40 位研究者。引句：“In the early 2010s, electricity seemed poised for a hostile takeover of your doctor’s office.” 承诺越大，读者越想追问十年后兑现了多少。",
+      "structure": "从 2010 年代初的宏大承诺与 GSK 资金起笔，回溯神经免疫学与 vagus nerve；再写临床落地为何难（靶向、脱靶、手术可及性），介绍 SetPoint、Galvani 的不同方案；随后转折，指出神经之外的非兴奋细胞也感电，写伤口愈合、电遗传造胰岛素等新方向；以研究者呼吁扩大定义、重建资助计划收束。",
+      "devices": [
+        "“承诺—失速—改道”的三段式，用十年时间差充当论证。",
+        "“highway/driveway”和 Etch A Sketch 等类比降低神经解剖与实验装置的门槛。",
+        "用“elegant and simple”回指故事，提醒读者：叙事越优雅，越要检查它省略了什么。",
+        "保留科学家姓名、机构、资金金额和试验时间表，让路线失败可被核对。"
+      ],
+      "lesson": "写固态电池等“下一代”路线时，追踪十年后的承诺兑现和路线复盘。",
+      "quote": "The story the researchers told about the future was elegant and simple."
+    },
+    {
+      "id": "MIT09",
+      "title": "This company is planning a lithium empire from the shores of the Great Salt Lake",
+      "author": "Alexander C. Kaufman",
+      "outlet": "MIT Technology Review",
+      "date": "2025-10-07",
+      "url": "https://www.technologyreview.com/2025/10/07/1125060/this-company-is-planning-a-lithium-empire-from-the-shores-of-the-great-salt-lake/",
+      "length": "medium",
+      "opening_move": "先写 dateline 后的犹他州大盐湖北臂：八月骄阳把盐照得刺眼、湖水被细菌染成 Pepto-Bismol 粉、红山围合，“像科幻片里的外星荒原”；直到第二段才揭晓这是 Lilac 的直接提锂试验场。引句：“In a part of the lake too shallow for boats, bacteria have turned the water a Pepto-Bismol pink.” 读者为奇观停下，接着被拉进一场关于美国锂供应的赌局。",
+      "structure": "奇观现场→Lilac 与直接提锂（DLE）、美国对中国锂供应链的焦虑→Thacker Pass 的阻力→大盐湖 70 ppm 为什么被当作低浓度压力测试→陶瓷珠流程、87% 回收率、99.97% 纯度与 2027 年 5,000 吨目标→许可/水风险/专家的怀疑→以 Lilac 只卖技术、不做矿山的商业模式收束。",
+      "devices": [
+        "dateline 加感官奇观：盐、粉红湖水、红山、盐渍软管。",
+        "把工程流程按“进水→过滤→陶瓷珠→酸洗→回注”走一遍。",
+        "用“45,000 座位的体育场里只有 3 个人”翻译 70 ppm。",
+        "公司口径的 87%/99.97% 与外部质疑紧挨着放，先给希望再标风险。"
+      ],
+      "lesson": "到盐湖或矿山现场，用 ppm 等数字配比例尺，再问商业化和许可风险。",
+      "quote": "So if you had a football stadium with 45,000 seats, this would be three people."
+    },
+    {
+      "id": "MIT10",
+      "title": "Namibia wants to build the world’s first hydrogen economy",
+      "author": "Jonathan W. Rosen",
+      "outlet": "MIT Technology Review",
+      "date": "2025-06-24",
+      "url": "https://www.technologyreview.com/2025/06/24/1118433/namibia-world-first-hydrogen-economy-wind-solar-power/",
+      "length": "long",
+      "opening_move": "在“世界最古老沙漠”的三月午后，先写 Johannes Michels 眼前的 40 个足球场大太阳能阵列，再写左边的 12 MW 电解槽、右边的回转窑；让读者先看见尺度，再知道这叫绿色氢炼铁。引句：“On an afternoon in March in the middle of the world’s oldest desert…” 沙漠、钢铁、氢三件不相干的事物被并置，钩子就是“未来工业能在沙里长出来吗”。",
+      "structure": "沙漠电解槽和直接还原铁现场→钢铁占全球 8% 排放的“硬工业”问题→HyIron 与纳米比亚绿氢国家战略→国家的高度不平等和采矿遗产→氢的全球贸易与运输约束→Hyphen 7 GW 超级项目的生态、融资与市场疑问→就业、社区、政局的不确定→以 Arandis 20 岁机械工学徒收尾。",
+      "devices": [
+        "用巨物尺度撑起国家愿景：40 个足球场、12 MW、7 GW、200 万吨氨。",
+        "把能源转型压到一个 CEO、一座工厂、一个学徒身上。",
+        "用氢的物理运输限制解释为什么要做铁和氨，而不是只卖氢气。",
+        "让环保人士、社区组织者和学者不断给未来打折。"
+      ],
+      "lesson": "写海外绿氢或绿氨项目，把国家愿景与当地就业、社区诉求放一起。",
+      "quote": "Given the small country that we are, we’re risking quite a lot entering into this global race."
+    },
+    {
+      "id": "MIT11",
+      "title": "Inside the controversial tree farms powering Apple’s carbon neutral goal",
+      "author": "Gregory Barber",
+      "outlet": "MIT Technology Review",
+      "date": "2025-04-24",
+      "url": "https://www.technologyreview.com/2025/04/24/1115751/apple-carbon-neutral-eucalyptus-tree-farm-brazil/",
+      "length": "long",
+      "opening_move": "第一人称的坏车场景先制造危险：天快黑了，离主路还有 20 公里，车在“一片奇怪的森林”边熄火；接着用没有林下层的百尺桉树墙、被整齐切成两边的荒地，把种植园写成“停工楼盘”。引句：“We were losing the light, and still about 20 kilometers from the main road…” 场景既美又不祥，读者自然想知道：是谁把这里种成这样？",
+      "structure": "路遇与森林描写→Apple 碳中和手表广告、Microsoft/Meta/TSMC 的碳信用需求→Apple 的 Restore Fund 与 BTG 的 Project Alpha、6.3 亿美元与 27 万公顷→巴西桉树种植史和造林信用争议→Cerrado 生态田野行与当地居民→科学家对碳储量和生态的质疑→碳抵消概念本身的争议→结尾作者亲手种树。",
+      "devices": [
+        "第一人称公路片式结构，从坏车到结尾种树形成闭合。",
+        "用“tree planted as currency”“sacrifice zone”“green halo”等短句和小标题给论证定调。",
+        "把宣传与需求放在同一张账上：700,000 吨已抵消对 9.6 百万吨的 2030 目标。",
+        "让对立面的科学家也拥有最有力的语言，避免单一控诉。"
+      ],
+      "lesson": "写企业碳中和宣传时，顺资金查土地，再到现场问碳汇。",
+      "quote": "The number of trees planted has become a kind of currency, but it’s meaningless."
+    },
+    {
+      "id": "MIT12",
+      "title": "Taiwan’s “silicon shield” could be weakening",
+      "author": "Johanna M. Costigan",
+      "outlet": "MIT Technology Review",
+      "date": "2025-08-15",
+      "url": "https://www.technologyreview.com/2025/08/15/1121358/taiwan-silicon-shield-tsmc-china-chip-manufacturing/",
+      "length": "long",
+      "opening_move": "用一间台北会议室里的周末民防课冷开场：三个二十多岁的女生花约 40 美元，其中一人装死或受伤，另两人把她拖过地板，笨拙到笑场；她们的练习只为一个问题——“Will China invade?” 引句：“One winter afternoon in a conference room in Taipei, a pair of twentysomething women dragged their friend across the floor.” 小动作和生死问题之间的反差，是全文的发动机。",
+      "structure": "民防课现场→台海军事紧张与“硅盾”论→TSMC 如何成为全球芯片制造核心→赴 Arizona、日本、德国扩产如何被台湾人担心“盾”变薄→特朗普关税、保护主义与对美依赖→亚利桑那的 3,000 名员工、培训和复制模式的困难→中国认知战→2028 选举与“比硅更坚固”的结语。",
+      "devices": [
+        "从一间会议室、一个身体动作切入万亿级地缘政治。",
+        "让官员、学者、企业、民防参加者多立场互证。",
+        "把“硅盾”作贯穿隐喻，并在结尾反转成“something much stronger than silicon”。",
+        "用数字托底：超过 90% 的最先进芯片、首年 5 万亿美元损失估算、3,000 名亚利桑那员工。"
+      ],
+      "lesson": "写芯片或电池地缘风险，从普通人的准备动作切入，再连到产业。",
+      "quote": "it may need to be made of something much stronger than silicon."
+    },
+    {
+      "id": "MIT13",
+      "title": "The data center boom in the desert",
+      "author": "James Temple",
+      "outlet": "MIT Technology Review",
+      "date": "2025-05-20",
+      "url": "https://www.technologyreview.com/2025/05/20/1116287/ai-data-centers-nevada-water-reno-computing-environmental-impact/",
+      "length": "long",
+      "opening_move": "第一句从高空看施工：Reno 以东高地，“construction crews are flattening the golden foothills”，为一座数据中心城市打地基；第二句用 Google、Switch、Vantage 等一串公司把单一工地扩成产业带，第三句给出“比底特律市还大的工业园”。引句：“In the high desert east of Reno, Nevada, construction crews are flattening the golden foothills…” 读者被“荒漠里造城市”的规模震住。",
+      "structure": "从 Reno 高地施工现场和数据中心园区→1999 年预批准、税收优惠和招商引资史→转向水：Truckee River、雪包与干旱→数据中心的直接冷却水与发电间接水耗→NV Energy 的 12 个请求、每年 8.6 亿至 57 亿加仑、天然气调峰/光伏/储能→TRI 的井水许可与当地自信→Pyramid Lake Paiute 部落的水权与鱼→“空气冷却把水耗转到电里”和居民听证→结尾在 Pyramid Lake 旁收。",
+      "devices": [
+        "把“电、水、税”三本账砌进同一篇报道，而不是分三个专题。",
+        "施工与地面证据同 NV Energy 文件数字交替，形成“现场—文件—现场”的节奏。",
+        "用“比底特律大”“五座帝国大厦”等尺度换算，让跑马场和千兆瓦有触感。",
+        "不让公司声明决定事实：用部落、水文学家、州工程师和居民去校验。"
+      ],
+      "lesson": "把一个数据中心拆成电、水、税三本账，追问外部成本谁承担。",
+      "quote": "We just don’t want to be in a situation where the tail is wagging the dog."
+    }
+  ],
+  "patterns": [
+    "用 2–4 段完成“现场—机制—权力”三级跳：先用一个人、一个物件或一次事故把读者带进现场，再解释单位和机制，最后才把个案抬到产业或国家尺度；不要从宏观趋势起笔。",
+    "把抽象数字换算成可感尺度：725,000 吨矿石、70 ppm、2.9 kWh 都要配比例尺或生活类比（足球场、微波炉、e-bike、帝国大厦），并在同一段交代谁测算、口径是什么。",
+    "让冲突由多声部引语承担：公司、社区、监管者、科学家与居民对同一证据各执一词；保留反证、失败和未决问题，结尾常回到开头的人、地点或动作。",
+    "把技术写成有时间刻度和版本更迭的路线：曾承诺什么、哪一步卡住、哪些指标来自公司自报、哪些被外部验证；“承诺—失速—改道”比静态技术介绍更有信息量。",
+    "标题、小标题和结构都围绕具体对象与问题升级：名词要指名（公司、矿名、项目、数字），少用“趋势/变革/未来”；文章的升级链是事件→账本→谁承担，而不是“总—分—总”。"
+  ],
+  "anti_patterns": [
+    "不要用“AI/绿能/中国将改变世界”的空泛大词起笔；没有现场、人物或可核实数字，宏大判断就只是噪音。",
+    "不要把反方意见集中到一个“争议”小节，或只采访创始人与行业专家；本组好文让质疑多次打断主叙事，并交代资助、利益和政策来源。",
+    "不要用确定的“未来已来/又是骗局”收尾或段末强行升华；更好的结尾是一个未决问题、一个具体动作（种树、看湖、听证会）或回到开头的人。"
+  ]
+}

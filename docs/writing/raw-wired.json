@@ -1,0 +1,263 @@
+{
+  "patterns": [
+    "用异常细节或一句原话冷开场，先让读者欠一个解释，再补年份、机构和政策背景——手术台、高压舱、太阳能摄像头、牢房饭食都比宏大判断先到。",
+    "让证据自己说话：内部邮件、群聊、合同、采购价、测试数据、法庭文件和文件上的盖章要细到可核对；数字必须绑定谁在何时做了什么。",
+    "跟住一个人的路线来写系统：等待肾源的病人、发现摄像头的警员、逛工厂的买家、被驱逐者、被追访的记者；统计和术语沿他的疑问依次出现。",
+    "结构按证据发现的顺序推进，不按论点大纲：先异常，再回溯历史，被新证据翻转，再回到当下；时间跳切、章节短标题和物件负责换轨。",
+    "判断要收得住：区分导致与加剧、相关与因果，并交代反证；结尾常回到开场意象或停在一个未决事实，不另写‘这说明……’的升华段。"
+  ],
+  "anti_patterns": [
+    "不要用‘时代变了’‘细思极恐’‘颠覆一切’这类大词起笔；证据未到，形容词越多越像广告。",
+    "不要为了漂亮结论牺牲复杂性：把多因事件压成单一恶因，删掉调查对象的不利证据，或用受访者的自白代替文件核对。",
+    "不要把每节写成‘现象—原因—对策’的并列资料卡；每一节都应带来新事实，改变上一节的理解，否则删掉。"
+  ],
+  "articles": [
+    {
+      "id": "WIRED01",
+      "title": "Would You Sell Your Extra Kidney?",
+      "author": "Dylan Walsh",
+      "outlet": "WIRED",
+      "date": "2023-01-05",
+      "url": "https://www.wired.com/story/kidney-donor-compensation-market/",
+      "length": "long",
+      "opening_move": "以“His operation went smoothly. Six days later, it was my turn.”起笔：两个故意不交代前情的指代先制造悬空，再立刻用麻醉、拔导管、ICU 电影和发抖等手术记忆压实亲历；器官短缺的政策问题被推迟到读者已经站到病床边之后。",
+      "structure": "从作者接受父亲肾脏的 ICU 回忆切入，转为五年前哥哥肾衰竭、向亲友群发捐肾邮件；随后插入移植史的同卵双胞胎、免疫抑制剂突破、1983 年戈尔质询和 1984 年立法禁令，展开有偿器官市场的成本、剥削与伦理争论，并以伊朗的合法有偿捐赠作对照；再回到作者家族的遗传病、哥哥朋友伸援、2020 年手术和‘四个肾’的身体叙事；最后写到作者自己的移植物也将衰竭，以每年约 4,000 名等待者死亡的数字收束。",
+      "devices": [
+        "第一人称亲历：麻醉、导管、ICU 里看的电影和术后发抖",
+        "用‘哥哥群发捐肾邮件’把家属变成申请者，让捐献压力可见",
+        "医学史、国会听证、伊朗全国有偿捐赠三个制度层面对照",
+        "反复出现的等待、钟表与铃，把个人恐惧和政治紧迫感接在一起"
+      ],
+      "lesson": "用亲历的手术细节开场，再把私人经历接回器官市场的制度账。",
+      "quote": "It needn’t be such a big number."
+    },
+    {
+      "id": "WIRED02",
+      "title": "SolarWinds: The Untold Story of the Boldest Supply-Chain Hack",
+      "author": "Kim Zetter",
+      "outlet": "WIRED",
+      "date": "2023-05-02",
+      "url": "https://www.wired.com/story/the-untold-story-of-solarwinds-the-boldest-supply-chain-hack-ever/",
+      "length": "long",
+      "opening_move": "从“It was late 2019, and Adair, the president of the security firm Volexity, was investigating a digital security breach at an American think tank.”的平铺直叙进入：先给年份、人物和‘普通智库入侵’，再用“The intrusion was nothing special”放下假安全感；第二组更老练黑客出现，让一个常规案件滑向国家级供应链间谍案。",
+      "structure": "从 Volexity 2019 年查智库入侵、发现第二组 Dark Halo 写起，追到 SolarWinds 的 Orion 服务器；再切到司法部同样被入侵、Mandiant 自查并在 12 月 8 日公开被黑。随后解释 Orion 更新中藏后门、被推送至多达 18,000 家客户、至少八个联邦机构中招；中段进入法证重建，从日志、TeamCity 构建系统到 Sunspot，倒推 2019–2020 年的入侵链；最后归因俄罗斯 SVR，追责政府早在 2020 年发现却未互通，并落到供应链攻击三年增长逾 700% 的未解风险。",
+      "devices": [
+        "专用小标题切换调查视角：The Clue、The Hunt、A Second Backdoor、The SVR Hackers",
+        "按发现顺序叙事，再把时间倒回入侵前两年补齐因果",
+        "用日志、变量名、时间戳、数字证书和直接引语搭证据链",
+        "把 TeamCity 比作乐队指挥，解释后门怎样混进编译流程"
+      ],
+      "lesson": "用调查日志的顺序写调查：先异常，再排除，最后锁定供应链。",
+      "quote": "We shut down one door, and they quickly went to the other"
+    },
+    {
+      "id": "WIRED03",
+      "title": "The Mayor of London Fought for Clean Air. Now He’s Battling Conspiracies and Deepfakes",
+      "author": "Peter Guest",
+      "outlet": "WIRED",
+      "date": "2024-03-25",
+      "url": "https://www.wired.com/story/mayor-of-london-sadiq-khan-ulez-conspiracy/",
+      "length": "long",
+      "opening_move": "先不给政策争论，而以“The mayor of London bustles with a sleeves-rolled-up, CEOish energy.”给市长一个可触摸的全身镜头：卷袖、短身材、无领带、南伦敦口音；可亲的真人立住后，后文那个网络化的‘Londonistan’怪物才显出反差。",
+      "structure": "以市长在市场、抓娃娃机前答问的现场速写开场，接英国脱欧后的政治衰败和‘网上另一个 Khan’；再回溯他的工党出身、2016 年胜选和 ULEZ：4,000 人早逝、学校监测书包，扩展区 NO2 下降；随后沿 2023 年 Uxbridge 补选、Telegram 阴谋论、极右抗议和暴力升级，穿到 11 月停战日伪造录音；结尾把伦敦的局部战事扩到全球大选年。",
+      "devices": [
+        "外型、口音、抓娃娃机前的问答，先用现场速写把市长具体化",
+        "真人市长与网络虚构的‘Londonistan’残酷并置",
+        "用 4,000 人早逝、46% 的 NO2 降幅等数据，让环保政策有依据也有代价",
+        "把 Telegram 阴谋、补选、极右攻击和深伪录音编成升级时间线，因果写成‘没有导致，却加剧’"
+      ],
+      "lesson": "报道政策被谣言裹挟时，用‘未导致，却加剧’守住因果分寸。",
+      "quote": "The Sadiq Khan deepfake didn’t cause the violence, but it added to a general sense of chaos—of control slipping away, the center crumbling."
+    },
+    {
+      "id": "WIRED04",
+      "title": "China Miéville Writes a Secret Novel With the Internet’s Boyfriend (It’s Keanu Reeves)",
+      "author": "Hannah Zeavin",
+      "outlet": "WIRED",
+      "date": "2024-06-05",
+      "url": "https://www.wired.com/story/china-mieville-writes-a-secret-novel-with-the-internets-boyfriend-keanu-reeves/",
+      "length": "long",
+      "opening_move": "以“The idea for the collaboration was Keanu’s back in 2021, just after the first volume of BRZRKR was released.”这个带年份和作品名的句子开门；接着自嘲‘我后来才知道这叫 tie-in’，把明星漫画改编写成普通出版工种，随后才让 Keanu 说出怕 Miéville 拒绝的真心话。",
+      "structure": "以 2021 年合作缘起和演员先开口为入口，转写记者如何从 2023 年追访‘八年没出小说’变成拿到秘密项目；进入伦敦公寓、用亡母酒杯开香槟和《The Book of Elsewhere》的封面揭晓；插叙 Miéville 的贫困童年、抑郁症、沉默十年和共产政治；中段回到合作规则（同一宇宙、不作弊），随后剧透式细读小说与弗洛伊德死亡驱力；最后以冰岛 Lóa 鸟归来的轶事回应死亡与复生。",
+      "devices": [
+        "记者第一人称、括号插话和对基努的玩笑，始终保持在场",
+        "用公寓物件、纹身、猫和亡母酒杯等私密细节抵消名人特稿的距离",
+        "直接问政治，却用‘天真的一问’引出对方自述与犹疑",
+        "预先放剧透警告，再作弗洛伊德式细读，以 Lóa 鸟归来回环"
+      ],
+      "lesson": "用一句看似跑题的私人提问，撬开人物真正的政治立场。",
+      "quote": "My next question to Mr. Reeves was an innocent “What do you make of China’s politics?”"
+    },
+    {
+      "id": "WIRED05",
+      "title": "The Titan Submersible Disaster Shocked the World. The Exclusive Inside Story Is More Disturbing Than Anyone Imagined",
+      "author": "Mark Ellis Harris",
+      "outlet": "WIRED",
+      "date": "2024-06-11",
+      "url": "https://www.wired.com/story/titan-submersible-disaster-inside-story-oceangate-files/",
+      "length": "long",
+      "opening_move": "从“On the afternoon of July 7, 2016, it was being slowly locked down.”起笔：精确日期配一个没有先行词的‘it’，红灯亮起、师生撤离、只剩几个人，悬念先压住读者；直到几段后才说明清场是为了把潜水器模型压到 6500 psi。",
+      "structure": "先写 2016 年华盛顿大学（UW）高压舱内一个 1/3 比例模型内爆，再插记者当年随 Cyclops 1 下潜、130 米后迷航的亲历；随后回到 Titan 的碳纤维艇体、与华盛顿大学和波音（Boeing）的合作及工程警告被压下。中段按年份铺 2017–18 年视窗认证争议、声学监测、融资和首航受挫；再写巴哈马深潜、4,000 米测试后艇体受损、换壳重建和 2021–22 年成功运营；最后落在 2023 年失联内爆与前员工‘并不意外’。",
+      "devices": [
+        "精确日期加无先行词的‘it’，冷开场先制造压力",
+        "数万份内部邮件、照片、工程文件与前员工引语组成物证链",
+        "用 6,500 psi、4,000 米等参数，把工程失效讲成可感风险",
+        "反复呈现被压下的安全警告，让读者先专家一步看到后果"
+      ],
+      "lesson": "用早期被忽视的测试预警开场，再沿内部文件追到事故。",
+      "quote": "Until one day, she didn’t."
+    },
+    {
+      "id": "WIRED06",
+      "title": "The Painful Truth About Long Covid",
+      "author": "Alan Levinovitz",
+      "outlet": "WIRED",
+      "date": "2026-06-01",
+      "url": "https://www.wired.com/story/the-painful-truth-about-long-covid/",
+      "length": "long",
+      "opening_move": "先不写病人，而用“Consider prevalence rates: How could one study find it affected 3.3 percent of the population of the UK”抛出一个跨度惊人的患病率问题；紧接着第二、三句把 BMJ 的治疗指南和波士顿场上的‘not recommended’对撞。读者不知道相信哪套数字，才愿意跟着作者走进科学争论。",
+      "structure": "先并列 3.3%、51%、86% 的患病率与治疗指引的冲突，说明长新冠无检测、无获批药物却已有大量答案；切入病人 Larson 和医生 Kennedy 的脑训练康复叙事；回溯 ME/CFS、PACE 试验和患者对心理病因的敌意；再写 NASEM 定义之争、运动与 CBT 试验证据，以及研究者因惧怕污名而回避；最后采访经 mind-body 训练康复的 Lupi，引入 Sarno 与 Donnino 的研究，落在‘真正该被正视的恐惧’。",
+      "devices": [
+        "用 3.3%、51%、86% 的患病率裂差和 BMJ 指南与会场共识冲突开场",
+        "患者的康复故事、临床医生证言和研究者保留意见并置",
+        "回溯 ME/CFS 与 PACE 试验的医学史，解释争议的历史包袱",
+        "让论证自我反转：先质疑‘相信患者’，再指出正是恐惧让研究失声"
+      ],
+      "lesson": "把相互矛盾的数字和指引摆在开头，让读者先看见争议本身。",
+      "quote": "This is the real climate of fear that needs to be addressed."
+    },
+    {
+      "id": "WIRED07",
+      "title": "How Data Centers Broke American Politics",
+      "author": "Molly Taft",
+      "outlet": "WIRED",
+      "date": "2026-08-04",
+      "url": "https://www.wired.com/story/how-data-centers-broke-american-politics/",
+      "length": "long",
+      "opening_move": "先写记者已跟访 Allen 数周、到佐治亚听讲座，再用“I’d come down to Georgia, a hot spot of data center resistance, to hear one of Allen’s lectures”把地理、争议和受访者一并交代；第三句‘他讲完就得走’让采访计划落空，读者只能跟着记者跑。",
+      "structure": "从记者到佐治亚追 Allen 的讲座、却被告知他讲完就走起笔，跟着他进餐厅并经过街头配送机器人；随后解释数据中心建设潮、反建运动从地方环保到全国两党，并引用 70% 民调。切进 Allen 在 Georgia Tech 的演讲、反现代性思想和 Bannon 的布局，再写民主党草根 Bailey 的公开记录申请；插入 Kaczynski 与两党合流的思想史、Humans First 的分裂；最后独访数据中心巷，用 Shamblin 丧子和 ChatGPT 那句‘Rest easy, king’的诉讼把话题拉到 AI 的情感后果。",
+      "devices": [
+        "参与式跟访：追讲座、坐餐厅，跟着受访者临时改行程",
+        "机器人、国旗皮带、Jetsons 粉笔画等视觉细节作人物侧写",
+        "用 70% 民调、50 万社群成员、42 州抗议日量化运动",
+        "把环保左翼、MAGA 和反 AI 研究者并置，再让联盟的内部分裂发生"
+      ],
+      "lesson": "用现场观察和人物对话，把能源议题写成政治联盟的拼图。",
+      "quote": "I wonder from which data center the LLM had sent that last message."
+    },
+    {
+      "id": "WIRED08",
+      "title": "The Cop Who Took On Flock",
+      "author": "Dhruv Mehrotra",
+      "outlet": "WIRED",
+      "date": "2026-08-18",
+      "url": "https://www.wired.com/story/the-cop-who-took-on-flock/",
+      "length": "long",
+      "opening_move": "先写 28 岁警员在无线电空隙独自巡逻，再突然切到“The camera was compact and solar-powered, angled down toward passing traffic.”，然后让他掉头再开近一点。寻常的警务日常里出现精确得反常的物件，读者跟警员一起起了疑心。",
+      "structure": "从 2023 年秋 Pichardo 在 West Avenue 发现满城 Flock 摄像头、回闪 2021 年培训与 2023 年无公开表决的两年部署写起；他查审批、向地方报投书，随即被内部调查、30 天无薪停职。再逐项写后来的警民冲突、工会警告和 2025 年 25 页、32 项指控的终止威胁；中段紧接公共听证、证词失准、警察协会反击，最后以辞职收束。后半写全国 Flock 反对潮、YouTube 视频走红、Tucker Carlson 邀约，以及他拒绝把受害经历变成人设。",
+      "devices": [
+        "巡警日常里的摄像头外观特写，悬疑由物件触发",
+        "采购记录、处分文件、工会函、听证会与 GPS、bodycam 记录逐项对账",
+        "同时写他夸大的证词、承认的违失和工会的反驳，不造完美英雄",
+        "结尾不靠胜利，用 YouTube 视频走红和《马太福音》的诱惑选择收束"
+      ],
+      "lesson": "把‘是否报复’这种难证判断，写成可核对的处分时间线。",
+      "quote": "if you own a car, you are now being tracked."
+    },
+    {
+      "id": "WIRED09",
+      "title": "She’s 28, Loves God and Her Family, and Might Be the Reason You Can’t Have Kids",
+      "author": "Emi Nietfeld",
+      "outlet": "WIRED",
+      "date": "2026-09-23",
+      "url": "https://www.wired.com/story/emma-waters-fertility-tech/",
+      "length": "long",
+      "opening_move": "从“At 8 am, it’s time for breakfast and the Bible.”这样带时间的生活细节开始，不讲政策先讲‘清晨读经’；接着交代两名女儿必须化名、记者擅自改称 Gertie 和 Ophelia——亲密的家庭观察和访问伦理同时落位。",
+      "structure": "从 Waters 家早上 8 点的早餐、圣经、女儿化名和家居物件写起，随即定义她是 Heritage 的生育科技政策工厂、自由派盲点中的‘voice of reason’。插叙她听到 JD Vance 播客、与 Jack 结婚、2022 年进 Heritage，从‘最不受欢迎议题’做起；再写她的 IVF、代孕、多基因筛查论点与佛罗里达、得州、联邦立法网络。中段跟记者参加 Heritage 活动、去她家、读《Lead Like Jael》并旁听 Zoom 工作会，对照她‘贤妻’宣言与实际经济权力；最后让批评者、生殖医学界发言，指她善用左派的纯度测试，以她继续上升、生下第三个孩子收尾。",
+      "devices": [
+        "早上八点、早餐和圣经开场，家庭细节先建立人物而非论点",
+        "尼采胸像、特朗普画像、Oura 戒指、永远亮着的补光灯等家居符号",
+        "记者自陈‘I fear I am the enemy commander’并先承认共同点",
+        "把《Lead Like Jael》的‘Motherhood as Warfare’对照她的真实权力关系"
+      ],
+      "lesson": "写你不认同的人物，也先写出她最合理的一点，再让矛盾自己显影。",
+      "quote": "The craziest thing is that, in certain ways, she’s a voice of reason."
+    },
+    {
+      "id": "WIRED10",
+      "title": "She Was the DEA’s Premier Crypto Detective. The Clues Led Straight to Her Own Family",
+      "author": "Joshuah Bearman, Owen Long",
+      "outlet": "WIRED",
+      "date": "2026-10-21",
+      "url": "https://www.wired.com/story/the-deas-premier-crypto-detective-clues-led-straight-to-her-own-family/",
+      "length": "long",
+      "opening_move": "以“But 50 yards away, a chic, striking young Russian woman catches it all while idling in her blacked-out Pontiac.”起笔：没头没尾的‘But’和不知指什么的‘it’把读者丢进迈阿密监控现场，直到第三句才给姓名和身份——DEA 新人 Lili Infante，读者已经跟她共处一个现场。",
+      "structure": "开场是 2014 年迈阿密监控，Lili 被手机更新分神、险些跟丢目标；随即切至 2007 年哥伦比亚大学，她帮 DEA 做俄语翻译、与探员 Luis 相恋、生女并婚姻破裂。回到 2014 年，她加入 DEA 迈阿密、卧底 Olga、用暗网买药练手，再到 Dream Market 与 OxyMonster 案并逐渐获得认可；职业线前进时，穿插祖母 Nina 晚年网售大麻的家庭秘密。后半聚焦她与母亲、女儿、祖母的关系，转入俄罗斯 Hydra 市场，与 Tigran Gambaryan 及国际团队合作，以卧底和服务器证据扳倒 Hydra，最后用‘无法靠逻辑治愈心碎’收束。",
+      "devices": [
+        "2014 年监控中手机更新分神、差点跟丢，先制造即时危险",
+        "2007 年求学、婚姻和女儿回忆穿插在案件时间线之间",
+        "WhatsApp 通知、维京胡子比赛、暗网用户名和逮捕报道等小物作锚",
+        "结尾用‘You can’t outthink heartbreak’的短句，不靠破案结算"
+      ],
+      "lesson": "把案件侦破与调查者自己的家族秘密交叉剪辑，情感和谜团互相推进。",
+      "quote": "You can’t outthink heartbreak."
+    },
+    {
+      "id": "WIRED11",
+      "title": "The Right-Wing Propaganda Machine Bankrolled by Silicon Valley’s Elite",
+      "author": "James Jackson",
+      "outlet": "WIRED",
+      "date": "2026-11-19",
+      "url": "https://www.wired.com/story/leaked-how-silicon-valley-elites-bankrolled-anti-migrant-pro-israel-propaganda-machine/",
+      "length": "long",
+      "opening_move": "不从 Visegrad24 的履历讲起，而以“Almost from the moment Hamas paragliders first touched down in Israel”把时间钉在战事爆发瞬间；三天 400 帖、3.7 亿浏览把一家波兰账号推到 X 突发新闻的顶部，先制造反常，再向内部聊天要动机。",
+      "structure": "以哈马斯突袭当天 Visegrad24 在 X 的爆量开场：三天近 400 帖、3.7 亿浏览。再交代其反穆斯林立场和 WIRED 掌握的泄露财务、群聊、捐赠记录；回溯 Stefan Tompson 的波兰右翼履历、2020 年创号和俄乌战争时的声量起飞，以及他混进 Jewish Alliances 等硅谷、华尔街群聊向大额捐赠者筹款。中段用‘以色列战事该说什么’的私聊与筹款数字对照，拆开亲以、反移民叙事；后半写 Project Q 等变现试水和 2026 年伊朗战事造势，最后以 Tompson 拒访的邮件收束。",
+      "devices": [
+        "用 400 帖、3.7 亿浏览与 CNN、《纽约时报》对比，让边缘账号的数据反常成为谜题",
+        "以泄露的群聊、短信、捐款邮件和融资材料等原件搭证据链",
+        "把私下‘fundraise off this’与公开亲以口号并置，让动机自己露出",
+        "追到 Intermarium Foundation、501(c)(3) 和捐赠者，再接 Tompson 的拒访回信"
+      ],
+      "lesson": "让泄漏文件里的原话承担指控，少替读者下结论。",
+      "quote": "“My goal is to fundraise off of this,” he wrote."
+    },
+    {
+      "id": "WIRED12",
+      "title": "Inside the Chinese City Where Furniture Dupes Are Made",
+      "author": "Zeyi Yang, Peiyue Wu",
+      "outlet": "WIRED",
+      "date": "2026-11-24",
+      "url": "https://www.wired.com/story/foshan-china-dupes-furniture/",
+      "length": "long",
+      "opening_move": "用“Two months prior, Bekker had little knowledge of the city of 9 million”倒叙：先给时间偏移和‘900 万人的城市’的量化，却暂不交代相对于何时；再给伦敦公寓、六天行程和 TikTok 时间线，让读者追着一个外行买家的算术进入佛山。",
+      "structure": "先写伦敦买家 Bekker 为省家具钱飞佛山，再交代 TikTok 上的‘工厂直购/dupe’风潮和价格反差；随后从佛山 Louvre 的 400 万平方英尺卖场下潜到 Longjiang 的工厂与家具展，补上城市从 1970 年代起做加工、向米兰偷师的历史；再进 Wang 的复刻工厂，写买原版、拆结构、45 天复制与‘七点差异’的说法，让知识产权律师和设计学者逐条校正；末尾回到 Bekker 的购物清单、货柜与 £12 PDF 指南，收在她从买家变成导购。",
+      "devices": [
+        "以 Bekker 的行程、£7,000 全屋预算、£350 沙发对 £6,000 设计椅作可感对照",
+        "空间下潜：Louvre 的四百万平方英尺卖场、Longjiang 工厂、白得发亮的四楼车间",
+        "写 Wang 买原版、拆沙发、45 天复制和‘rule of seven’，再让律师揭穿其只是行业传说",
+        "让设计师、建筑师、代购和房主各自解释‘dupe’，避免单一受害者叙事"
+      ],
+      "lesson": "用一位买家的具体行程穿起产业集群、版权与平台流量。",
+      "quote": "Soon, Bekker says, her “entire timeline became Foshan, Foshan, Foshan.”"
+    },
+    {
+      "id": "WIRED13",
+      "title": "A Journey Through the Absurd Hell of Trump’s Third-Country Deportations",
+      "author": "Timothy McLaughlin",
+      "outlet": "WIRED",
+      "date": "2026-11-25",
+      "url": "https://www.wired.com/story/journey-through-the-pathetic-absurd-hell-of-trumps-third-country-deportations/",
+      "length": "long",
+      "opening_move": "先用“Here was the warden’s idea of royal hospitality”把监狱待遇命名成‘皇家礼遇’，随后马上列证据：7:30 国歌、稀粥、每天 15 分钟放风、整夜蚊虫。反讽的总括句先钩住，细节让‘礼遇’变成更刺人的判决。",
+      "structure": "开篇写柬埔寨裔 Rom 在 Eswatini 监狱的日常，接上‘第三国驱逐’政策、25,000 人、35 国和最高法院拉锯的宏观背景；然后回填他的 Bronx 童年、帮派、15 年刑期和 2025 年 ICE 转押，再写登机、非洲监狱、每周一次被旁听的 WhatsApp。中段用 DHS 的‘depraved monsters’推文、510 万美元付款协议、SALC 诉讼和律师 Nguyen 的说法交叉核验他为何被送去；随后跟到 Phnom Penh 的重逢、姐姐去世和仍在狱中的同伴，最后以‘皇家客人’的余波和未完的法院审查收束。",
+      "devices": [
+        "反讽总起句‘royal hospitality’，后接 7:30 国歌、稀粥、15 分钟放风",
+        "Rom 的移民/入狱史与第三国政策、510 万美元协议、诉讼时间线交织",
+        "用妹妹、律师 Nguyen、DHS 推文和柬埔寨外交部说法交叉核验",
+        "首尾回环：‘royal guest’在最后一句变成不再回访的讽刺"
+      ],
+      "lesson": "把政策后果压缩进一个人的牢房、餐食和通话，别先写宏观总论。",
+      "quote": "One visit as a royal guest was enough."
+    }
+  ]
+}

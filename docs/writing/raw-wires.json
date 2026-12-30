@@ -1,0 +1,408 @@
+{
+  "patterns": [
+    {
+      "pattern": "以可指认的微观现场起笔：人物动作、器物或一处地方先出现，规模与政策在第二、三段才展开。",
+      "evidence_ids": [
+        "WIRE03",
+        "WIRE04",
+        "WIRE05",
+        "WIRE10",
+        "WIRE12"
+      ]
+    },
+    {
+      "pattern": "数字必须带参照系：把产能、用水、速度换算成楼高、家庭数、加油时间或价格差，并给出比较基线。",
+      "evidence_ids": [
+        "WIRE02",
+        "WIRE07",
+        "WIRE08",
+        "WIRE11"
+      ]
+    },
+    {
+      "pattern": "术语首次出现即用一句话说明机制或单位（HBM、EUV、LMR、10-C、梯次利用），随后才放数字。",
+      "evidence_ids": [
+        "WIRE02",
+        "WIRE06",
+        "WIRE07",
+        "WIRE10"
+      ]
+    },
+    {
+      "pattern": "把当下的公司动作接回时间线：旧承诺、长期研发、政策变动或产量起点，用来说明为什么是现在。",
+      "evidence_ids": [
+        "WIRE01",
+        "WIRE03",
+        "WIRE04",
+        "WIRE08",
+        "WIRE10"
+      ]
+    },
+    {
+      "pattern": "收尾不喊口号：以未解决的代价、条件句、反讽或开放问题留下下一步。",
+      "evidence_ids": [
+        "WIRE04",
+        "WIRE05",
+        "WIRE09",
+        "WIRE10",
+        "WIRE11"
+      ]
+    }
+  ],
+  "anti_patterns": [
+    {
+      "anti_pattern": "把公司计划或新闻稿写成完成时：“将投产”与“已量产”混用，2028 年的目标被写成今天的产能。",
+      "fix": "每个产能或技术承诺都同时写明主语、日期、条件与出处；未兑现的旧目标与当前进度并列。"
+    },
+    {
+      "anti_pattern": "用无比较范围的最高级撑场：“世界最大/最快/首个”若不交代口径、年份和基线，读者无法复核。",
+      "fix": "紧跟一句给出比较对象、统计范围和来源；能换算就换算，不能换算就删掉形容词。"
+    },
+    {
+      "anti_pattern": "让段落沦为“专家表示”或宏大背景的串联，缺少人物、文件和可复现的数字。",
+      "fix": "每段至少落在一个具体主体或证据上：一个人、一份文件、一处现场或一组可比数据。"
+    }
+  ],
+  "articles": [
+    {
+      "id": "WIRE01",
+      "title": "Why a small China-made EV has global auto execs and politicians on edge",
+      "author": "Michael Wayland",
+      "outlet": "CNBC",
+      "date": "2024-03-22",
+      "url": "https://www.cnbc.com/2024/03/22/byd-seagull-ev-puts-global-auto-execs-politicians-on-edge.html",
+      "length": "medium",
+      "opening_move": {
+        "summary": "先用利沃尼亚电头加一句“小车、大冲击”的矛盾定调；第二句把焦点从车本身推到价格；第三句才给车型、69,800 元和据报“有利润”的反常识信息。它先让人相信这是一场正在发生的产业威胁，再用不足一万美元的价格把它坐实。",
+        "excerpt": "LIVONIA, Mich. – A small electric vehicle is having a big impact on the global automotive industry."
+      },
+      "structure": [
+        "电头＋“小车大冲击”悖论；随即把不足 1 万美元的 Seagull 与盈利并置，并引行业和政策声音把威胁国际化。",
+        "“How the Seagull stacks up”：从试驾质感（静、快、屏幕、座椅）切到 Caresoft 的整车拆解，按车身、续航、马力、零件与售价逐项对标美国竞品。",
+        "解释成本来源：垂直整合、刀片电池、自制零部件与海外建厂；用 Tesla 的一体压铸和“没有地板”的 Model 3 作类比。",
+        "“Growing concerns”：把企业优势接上美国政治；三巨头市占率 75%→40%、27.5% 关税、墨西哥转口与 100% 关税提议依次上场。",
+        "用福特高管与 Woychowski 的“learn, unlearn”引语收尾，把竞争压力落实为组织能否改流程。"
+      ],
+      "devices": [
+        "拆车实证：Caresoft 逐件拆解并做物理与数字对标，把“便宜”落到工程与供应链。",
+        "标尺对照：69,800 元 vs 美国电动车均价逾 52,000 美元；2020 年 130,970 辆 vs 2023 年 157 万辆。",
+        "多方引语对撞：拆解顾问、行业组织、能源部长、参议员、福特高管给出不同立场。",
+        "行动令收尾：用“learn, unlearn”直接引语收束，同时保留百年流程不等于应该继续的反讽。"
+      ],
+      "lesson": "用拆解与对标找成本证据；先给具体价格，再谈宏观威胁。",
+      "quote": "It's not the EV itself that's making waves but its price — and its potential to disrupt domestic auto industries around the world."
+    },
+    {
+      "id": "WIRE02",
+      "title": "BYD’s Five-Minute Charging Puts China in the Lead for EVs",
+      "author": "Lawrence Ulrich",
+      "outlet": "IEEE Spectrum",
+      "date": "2025-06-06",
+      "url": "https://spectrum.ieee.org/byd-megawatt-charging",
+      "length": "short",
+      "opening_move": {
+        "summary": "首句用 11 词的硬事实宣布 BYD 刷新充电纪录；第二句把五分钟充电译成“汽油加注”，并用 quixotic dream 的文学用典抬高赌注；第三句以 electric Don Quixotes 的双关宣布 Megawatt charging 已在中国落地。它先用熟悉经验定义突破，再让读者追问别处为何没有。",
+        "excerpt": "A five-minute charge for an EV, virtually as quick as a gasoline fill-up, has long seemed a quixotic dream."
+      },
+      "structure": [
+        "一句话硬首发；随后把五分钟充电翻成“像加汽油”，再用堂吉诃德双关转到“白日梦成真”。",
+        "上海实测：Han L 的 1,002 kW 峰值、13%→60%、421 公里；与 Ioniq 5、Model Y、Lucid Gravity 及 400/500 kW 桩横比。",
+        "引 Tu Le 回答“为何是系统级创新”：车、桩、电池三者齐备；再拆 1000 V 平台、1500 V SiC、30,000 rpm 电机与售价。",
+        "进入电池与充电桩细节：LFP Blade、10-C 定义、内阻降 50%、冷却与寿命；再写 1360 kW、储能缓冲和双枪 500 kW。",
+        "镜头拉回政策与竞争：美国 incentives 的不确定、华为与极氪的 1500 kW 宣言，最后用 Le 的“outdo your competitor”收尾。"
+      ],
+      "devices": [
+        "文学双关：quixotic dream → electric Don Quixotes，把参数新闻写成一场带幽默的挑战。",
+        "同题横比：BYD 的 5 分钟/400 km 对照 Ioniq 5、Model Y、Lucid Gravity，而非孤立喊“最快”。",
+        "数字当场折算：解释 1-C 与 10-C、每秒补一公里；峰值 1,002 kW 后降至 463 kW 也不省略。",
+        "第一人称试驾：以自己在 Ioniq 5 上实测 18 分钟补 270 公里作参照，建立可信基线。"
+      ],
+      "lesson": "把性能数字翻成日常经验，并紧跟同题产品与基线比较。",
+      "quote": "The numbers are staggering: More than a kilometer of added driving range per second on the plug."
+    },
+    {
+      "id": "WIRE03",
+      "title": "China figured out how to sell EVs. Now it has to deal with their aging batteries.",
+      "author": "Caiwei Chen",
+      "outlet": "MIT Technology Review",
+      "date": "2025-12-18",
+      "url": "https://www.technologyreview.com/2025/12/18/1130148/china-ev-battery-recycle/",
+      "length": "medium",
+      "opening_move": {
+        "summary": "以 2025 年 8 月一个具体日期和具名车主起笔，“终于”和“告别”制造原因悬念；第二句只补出他 2016 年购车、电动车当时在北京仍属实验性，第三句给品牌，仍不揭晓电池衰减。普通人的卖车动作，先让读者跟着他走，再通往 82 万吨的行业账。",
+        "excerpt": "In August 2025, Wang Lei decided it was finally time to say goodbye to his electric vehicle."
+      },
+      "structure": [
+        "故事入口：王磊卖掉 2016 年买的电动车——抖音广告、微信联系人、次日上门、8,000 元卖车款与共约 28,000 元收益都是实账。",
+        "由个案放大：2025 年末新能源渗透率近六成、EVTank 估算 82 万吨退役量、18 万家相关企业（其中 3 万家当年新注册）。",
+        "先拆概念：容量低于 80% 退车；梯次利用 vs 全回收；正规企业的环保、消防、污水、合规、税负 vs 小作坊的优势。",
+        "灰色链条的从业者证词：Gary Lin 说拆包重组、翻新当新电池、按重量卖粉碎料、废水直排；对照 156 家白名单企业。",
+        "转回车企闭环：比亚迪、吉利、宁德时代旗下邦普的网点与 99% 金属回收率；但 400 多个小品牌已倒闭，最后以“trace, reuse and recycle”收束。"
+      ],
+      "devices": [
+        "小人物的交易账：8,000 元、2.8 万元、抖音私信与次日上门，构成可跟随的入口。",
+        "逐级放大的量级：82 万吨、18 万家企业、3 万家新注册、156 家白名单。",
+        "灰色产业内部证词：前无证回收工描述拆包、重组、粉碎与污水直排。",
+        "落差结构：正规企业的隐形成本 vs 小作坊的价格优势；车企回收闭环 vs 倒闭品牌造成“无主电池”。"
+      ],
+      "lesson": "用一个车主的交易作入口，再从个案推到吨数、企业与监管。",
+      "quote": "But smaller, illicit battery recycling centers can offer higher prices to consumers because they ignore costs that formal recyclers can’t avoid, like environmental protection, fire safety"
+    },
+    {
+      "id": "WIRE04",
+      "title": "Chinese EV Batteries Are Eating the World",
+      "author": "Zeyi Yang",
+      "outlet": "WIRED",
+      "date": "2026-01-20",
+      "url": "https://www.wired.com/story/chinese-ev-batteries/",
+      "length": "short",
+      "opening_move": {
+        "summary": "以马克龙在杜埃煤城举着锂电池与矿灯的同框动作开篇；第二句补出这个法国北部煤城的历史，第三句把旧煤城接到电池工厂的“经济与生态革命”。一个道具同时压着旧能源和新能源，反差本身就是全文论点。",
+        "excerpt": "THE symbolism was clear last June when Emmanuel Macron, surrounded by factory workers, held up a sleek lithium battery in his right hand..."
+      },
+      "structure": [
+        "杜埃揭幕场景：马克龙举电池和矿灯，紧接着点出旁边的远景创始人张雷，瞬间把“法国制造”改写为“中国技术+欧洲工厂”。",
+        "升至全球坐标：2024 年中国产逾 80% 电池电芯、十年 68 家海外工厂、450 亿美元；CATL 海外利润率 29% vs 中国约 23%。",
+        "回访创新能力：2019 年 Engel 在中方实验室见 60 多名电池研究生，以“we simply couldn’t”说明人才规模。",
+        "多国政要站台之后转入冲突：匈牙利 CATL 裁员百余人引发调查与突击搜查，水权与环保诉讼；本地就业承诺遇阻。",
+        "反向类比收尾：当年中国为苹果代工被问“谁受益”，现在轮到他国追问中国电池企业的收益分配。"
+      ],
+      "devices": [
+        "道具并置：右手锂电池、左手矿灯，把煤城的过去与新能源未来放进同一画框。",
+        "自有数据组：WIRED 与 Rhodium 的 68 家/$45B，加上 29% vs 23% 的利润率对照。",
+        "历史倒影：从苹果的中国工厂到中国电池的海外工厂，反转“谁受益、谁被利用”的问题。",
+        "冷暖对切：政要“lovefest”之后立刻接匈牙利抗议和裁员，避免单向度扩张叙事。"
+      ],
+      "lesson": "用一组自有数据把“海外扩张”变成可核对的工厂数、金额和时点。",
+      "quote": "As China’s battery technology takes over the world, Chinese companies are the ones now raising these questions—of who ultimately benefits and who is exploiting whom."
+    },
+    {
+      "id": "WIRE05",
+      "title": "Hyundai’s new EV factory is teeming with robots — and wariness about the future",
+      "author": "Lawrence Ulrich",
+      "outlet": "The Verge",
+      "date": "2025-05-29",
+      "url": "https://www.theverge.com/electric-cars/675597/hyundais-new-ev-factory-is-teeming-with-robots-and-wariness-about-the-future",
+      "length": "medium",
+      "opening_move": {
+        "summary": "以记者驾驶 2026 款 Ioniq 9 绕佐治亚 Metaplant 试驾起笔：第一句写“胜利巡游”的得意，第二句用三排座和“每四辆卖一辆”展示需求，第三句亮出关税与本土化的反差。读者先被带进车厢，再被提醒这是一场政治逆向行驶。",
+        "excerpt": "Driving a 2026 Ioniq 9 SUV around the Hyundai Motor Group Metaplant in Georgia can feel like a victory lap for the South Korean automaker."
+      },
+      "structure": [
+        "驾驶 2026 款 Ioniq 9 的胜利巡游开场；紧接 $7.6B 工厂、$4B 电池厂、$21B 对美投资与华盛顿政治风向。",
+        "下车间：约 300 台 AGV、475 台焊接机器人、Spot 机器狗与 Atlas 计划，把自动化写成“要招工”与“少用人”的 catch-22。",
+        "穿插绿色制造与产品参数：氢燃料卡车、太阳能车棚、Ioniq 9 的续航/充电/价格，避免纯参观稿。",
+        "掉转方向：7,500 美元消费者税收抵免与拜登时期支持正在消失；本土零件占比从 2% 拉到 63% 的努力撞上补贴取消。",
+        "分三组收束：对关税支持者、对车企、对所有 EV 厂商各讲一课，最后以“they are on their own”的冷结论结束。"
+      ],
+      "devices": [
+        "第一人称试驾与参观：以“victory lap”的骄傲感开始，再自我纠正为制度性讽刺。",
+        "机器群像＋人的数字：约 300 台 AGV、475 台焊装机器人、1,340 名现员工 vs 8,500 目标。",
+        "隐喻密度：Category 5 Washington winds、surgically clean、modern museum of manufacturing art。",
+        "政策反讽：为让 Ioniq 5 在佐治亚拿抵免而迁厂，车下线时抵免却被砍。"
+      ],
+      "lesson": "写参观，不只写机器；把自动化的效率账和谁失掉饭碗并排写。",
+      "quote": "As I watch these electric SUVs roll off a surgically clean assembly line, Hyundai’s opportunistic timing looms as large as the hulking robots that help build its cars."
+    },
+    {
+      "id": "WIRE06",
+      "title": "‘I want to see red’: General Motors is teaching its engineers to fail fast and ‘speak fearlessly’ as they take the EV battery fight to China",
+      "author": "Nick Lichtenberg",
+      "outlet": "Fortune",
+      "date": "2026-10-20",
+      "url": "https://fortune.com/2026/10/20/general-motors-ev-battery-china-tesla-culture-change/",
+      "length": "long",
+      "opening_move": {
+        "summary": "以通用汽车技术中心的建筑细部起笔：1950 年代 Eero Saarinen 的低矮玻璃和钢盒子、彩色砖墙与人工湖；第二句交代 1956 年落成，第三句用“像一所巨型公立高中”把旧校园拉进现实。空间对比先立起“老巨头如何改自己”的框架，随后才进入 9 亿美元的新电池中心。",
+        "excerpt": "The General Motors Technical Center in Warren, Mich., still looks the way Eero Saarinen drew it in the 1950s..."
+      },
+      "structure": [
+        "建筑与人物蒙太奇：通用技术中心的历史校园、$900M BCDC 新楼、工程师 Andy Oury 与电池负责人 Kurt Kelty。",
+        "进电池工厂：烤箱、搅拌机、蛋糕比喻、Gallegos 的“黑魔法”；从几千只电芯的试产线解释 LMR 化学与 LFP 的差别。",
+        "把技术选型变成组织选择：LMR 镍含量 30–40% vs 高镍 85%、比 LFP 多约三分之一能量密度、2028 年与 LG 量产；同时注明这是业内 long shot。",
+        "Kelty 的季度红黄绿灯、‘I want to see red’ 与 ‘speak fearlessly’：用匿名评审案例、员工引语和具体季度成效坐实文化变化。",
+        "外扩到 CFO 的自由现金流、产品官 Sterling Anderson 的 ‘no sacred cows’、Cruise 遗产和两年开发周期，以“和中国一样快”收束。"
+      ],
+      "devices": [
+        "人物化比喻：校园、science teacher、grad student、蛋糕与“黑魔法”，把电池工艺变成可感知的场景。",
+        "可验证的数字：LMR 镍 30–40% vs 高镍 85%、比 LFP 多约 1/3 能量密度、2028 量产。",
+        "引语即组织接口：‘I want to see red’、‘speak fearlessly’、‘no sacred cows’三句内部口号。",
+        "对冲段落：每讲一个豪赌就补上“行业认为 long shot”“if it works”，不把愿景写成既成事实。"
+      ],
+      "lesson": "写技术路线，同时交代成本差、量产时点和“如果失败”的下行风险。",
+      "quote": "Batteries, he said, are “a mix of chemistry, mechanical interfaces [and] dark, dark black magic.”"
+    },
+    {
+      "id": "WIRE07",
+      "title": "An inside look at SK Hynix $720 billion AI-fueled buildout that's taking over South Korea",
+      "author": "Katie Tarasov",
+      "outlet": "CNBC",
+      "date": "2026-08-13",
+      "url": "https://www.cnbc.com/2026/08/13/inside-sk-hynixs-720-billion-bet-to-build-enough-memory-for-ai.html",
+      "length": "short",
+      "opening_move": {
+        "summary": "不以财报开头，而以韩国山地施工之难起笔；首句就把 $720 billion、世界最大存储工厂群和地形放进一句；第二句用市值翻五倍、突破 1 万亿美元说明这个赌注已被市场定价；第三句转到 AI 需求与长期合同。地形和资本规模，让存储周期题材有了工程与地缘重量。",
+        "excerpt": "In South Korea, where a mountainous landscape makes building huge projects an incredible undertaking..."
+      },
+      "structure": [
+        "宏观开场：韩国山地、$720B、全球最大存储工厂群；其后补上市值跳涨、股价回撤与 AI 需求。",
+        "解释 HBM 行业：SK Hynix 占 58%、Samsung/Micron 各 21%；$26.5B 纳斯达克上市；10 份长期合同与内存周期的改变。",
+        "参观线：清州洁净室与龙仁园区；50 层楼高、六个洁净室垂直叠放 vs 亚利桑那单层 fab，并解释为何耸起。",
+        "人物与道具：Chey Tae-won 的 “It’s like a war”、黄仁勋留言 “Please make more.” 的晶圆、酒店全满与客户签约。",
+        "地缘竞争收束：美光/英特尔/中国 CXMT、HBM 对华出口管制、美国封装厂选址与 custom HBM 的下一轮。"
+      ],
+      "devices": [
+        "高度作尺度：50 层楼高、多层洁净室 vs 亚利桑那单层 fab，用剖面解释资本开支。",
+        "道具入文：黄仁勋留言“Please make more.”的晶圆，把 AI 需求变成可看见的物件。",
+        "战争隐喻：会长 Chey Tae-won 的“It’s like a war”，为军备竞赛定调。",
+        "先扬后抑：$720B 与市占率之后立刻给股价 21% 回撤，避免只报喜。"
+      ],
+      "lesson": "用现场尺度——楼高、工位、原话——解释资本开支，而非复述财报数字。",
+      "quote": "If you name any company in Big Tech, they are all in Korea to sign a contract"
+    },
+    {
+      "id": "WIRE08",
+      "title": "TSMC says first advanced U.S. chip plant 'dang near back' on schedule. Here's an inside look at the Arizona fab",
+      "author": "Katie Tarasov",
+      "outlet": "CNBC",
+      "date": "2024-12-13",
+      "url": "https://www.cnbc.com/2024/12/13/inside-tsmcs-new-chip-fab-where-apple-will-make-chips-in-the-us-.html",
+      "length": "medium",
+      "opening_move": {
+        "summary": "从 350 万平方英尺厂房顶端的台积电标志起笔；第二句落到亚利桑那首座先进 fab 的“美国最先进”身份与苹果这个大客户；第三句用 CNBC 在 2021 年破土后首次来访建立时间锚点。它先给触得到的尺度，再预留“三年后变成怎样”的追问。",
+        "excerpt": "Atop a newly completed, 3.5-million-square-foot building that stands on 1,100 acres in the Arizona desert north of Phoenix..."
+      },
+      "structure": [
+        "屋顶俯拍式开场；立即用 2021 vs 2024 的造价、制程、投产时间对比——“dang near back”到底有多近。",
+        "现场校正说法：fab 仍在 pilot production，最初承诺的 2024 已延至 2025；同时公布扩至三座、总投资 $65B。",
+        "拉到产业安全：92% 最先进芯片仍由台湾生产、美国只生产 10%、疫情断供、地震、CHIPS Act 与特朗普的反对/补贴落地。",
+        "回到人：600 名工程师赴台受训、Jeff Patz 的“厨房”隐喻、3,000 人招聘与本地人才瓶颈。",
+        "资源账：日用水 470 万加仑拟降至 100 万、65% 回收；每日 2.85 GWh≈10 万户；把扩张落到水、电、输电容量与下一座 2nm 厂。"
+      ],
+      "devices": [
+        "前后账本：$12B→$20B、5nm 2024→4nm 2025、pilot→full production。",
+        "尺度意象：屋顶 logo、350 万平方英尺、1,100 英亩。",
+        "专家梯度：董事长、分析师、前商务部长、受训工程师依次发言，各有立场。",
+        "可复用类比：“dang near back”、“You have to have a kitchen to cook”。"
+      ],
+      "lesson": "把几年前的承诺贴在今天的进度旁，用时间差交代成本与延迟。",
+      "quote": "The U.S. company has a far different business model, designing and manufacturing its own chips, while TSMC only makes chips for others."
+    },
+    {
+      "id": "WIRE09",
+      "title": "Inside Intel's Hail Mary to Reclaim Chip Dominance",
+      "author": "Lauren Goode",
+      "outlet": "WIRED",
+      "date": "2025-10-09",
+      "url": "https://www.wired.com/story/intel-arizona-fabrication-chips-trump-manufacturing/",
+      "length": "medium",
+      "opening_move": {
+        "summary": "用 25 词硬新闻直给：四年建设后 Fab 52 周四产出首批芯片，并点出 18A 制程；第二句补“更先进 CPU”，第三句把新闻拉进特朗普政府 9.9% 入股、89 亿美元换股的政治金融语境。它把工厂进展写成“公司能否自救”的悬念。",
+        "excerpt": "After four years of construction, Intel said on Thursday that its Fab 52 semiconductor plant in Chandler, Arizona, is now turning out its first chips."
+      },
+      "structure": [
+        "先报 Fab 52 首片与 18A，再补特朗普 9.9% 入股、Nvidia $5B 战略投资；“announcement comes six weeks after”给采访加政治注脚。",
+        "“Make or Break”：英特尔错过移动、被 Nvidia/AMD 抛离、市值不到 $100B；18A 的成败与 TSMC 的量产优势。",
+        "“Inside the Fab”：bunny suit、空气每六秒一换、橙色铜区、FOUP 吊轨与 ASML Twinscan 的绿光，带读者穿过洁净室。",
+        "“Design Overhaul”：解释 RibbonFET 与 PowerVia，列 Panther Lake/Clearwater Forest 时间表，并说性能仍待客户量产验证。",
+        "收束到四组目光：hyperscaler 的“鲸鱼”订单、特朗普政府、华尔街、分析师和芯片发烧友；最后只问“能否 comeback”，不下胜利判决。"
+      ],
+      "devices": [
+        "估值对照：Intel 不到 $100B vs Nvidia 约 $4T，给“自救”以利害刻度。",
+        "洁净室感官细节：头套脚套、六秒换气、光线下变色的洁净服、ASML 机器。",
+        "政策—资本时间线：政府入股→Nvidia 投资→Fab 52 开放媒体参观。",
+        "技术解释＋条件句：RibbonFET/PowerVia，同时反复标出 supposed to、待验证。"
+      ],
+      "lesson": "把一条工厂进展写成公司命运：政策、资本、技术和现场四线并进。",
+      "quote": "The not-so-subtle message: Intel must be saved, but it has proven it can’t save itself."
+    },
+    {
+      "id": "WIRE10",
+      "title": "The $400 million machine powering the future of chipmaking",
+      "author": "Clive Thompson",
+      "outlet": "MIT Technology Review",
+      "date": "2026-06-23",
+      "url": "https://www.technologyreview.com/2026/06/23/1138837/asml-400-million-dollar-machine-powering-future-of-chipmaking/",
+      "length": "long",
+      "opening_move": {
+        "summary": "首句只有 14 词：技术负责人 Jos Benschop 正在爬梯子，去看他最新的机器；第二句说这趟攀爬“有点折腾”，第三句以双层巴士、150 吨铝和管线把它变成奇观。动作先于解释，读者跟着他往上爬，自然想知道机器是什么。",
+        "excerpt": "Jos Benschop is climbing a ladder to get to the top of his newest machine."
+      },
+      "structure": [
+        "梯子上的 Jos Benschop；从双层巴士尺度、150 吨、$400M 与 90% 市场份额，交代“这是什么”及为何昂贵。",
+        "用丝网印 T 恤比图案转移，讲波长、数值孔径、EUV 与长达 16 年、约 $10B 的研发赌注。",
+        "地缘层：美国 2019 年施压荷兰禁令、中国自研 EUV 的未证实进展与 DUV 多图案替代。",
+        "核心工程：高 NA 造成 reticle 阴影、被逼到 22g 加速和更大的 Zeiss 镜片；Intel 首买、TSMC 观望。",
+        "竞争层：Substrate 的 X 射线加速器、Lace 的氦原子束；ASML 管理者对其可量产的质疑。",
+        "把路线图推至 hyper-NA 与 2030 年代，最后用“trick of the light”的开放问题收束。"
+      ],
+      "devices": [
+        "场景先于原理：climb ladder → 200 立方米机器 → 光刻。",
+        "类比链：丝网印 T 恤、two-step dance、chips are the new oil、ASML 是 Strait of Hormuz。",
+        "工程问题解决叙事：higher NA→阴影→加长 reticle→22g 加速→更大的 Zeiss 镜片。",
+        "时间与钱作节拍：6 年预测→16 年实际、$10B 研发、$400M 一台、90% 份额。"
+      ],
+      "lesson": "先用“爬梯子看机器”带读者进场，再用历史与时间尺度解释为何重要。",
+      "quote": "Will any of them succeed? The near future clearly belongs to ASML, but as its engineers well know, you can unseat a giant with the right trick of the light."
+    },
+    {
+      "id": "WIRE11",
+      "title": "The new silicon valley (literally)",
+      "author": "Justine Calma",
+      "outlet": "The Verge",
+      "date": "2025-11-21",
+      "url": "https://www.theverge.com/features/825207/semiconductor-chip-manufacturing-new-silicon-valley",
+      "length": "long",
+      "opening_move": {
+        "summary": "首句用亚利桑那延续多年的“五个 C”（棉花、牛、柑橘、铜、气候）做地方志式铺垫；第二句翻转出新的第六个 C——芯片；第三句写新路名 Processor Parkway、Transistor Terrace，把抽象产业落到路牌。它凭地方语言的机灵和对“新硅谷”具体细节的掌控抓住读者。",
+        "excerpt": "Arizona’s economy was once dominated by the “five C’s”: cotton, cattle, citrus, copper, and climate."
+      },
+      "structure": [
+        "“五个 C”开场；用路牌与 Semicon West 的 35,000 人把亚利桑那芯片热写成都市场景。",
+        "一英里外的 “The Dark Side of the Chip”：不到 100 人，场面对切，点出谁在庆祝、谁在问责。",
+        "政策与投资：CHIPS Act $52.7B、Intel $7.86B、TSMC $6.6B/总 $165B，及两家公司的先进制程与历史。",
+        "“Jobs, but for whom?”：3.3 万岗位、裁员、H-1B 与外派、TSMC 诉讼与匿名工人；转入毒性问题。",
+        "“Toxic workplaces?”：Superfund、PFAS、工伤、EPA 监管与公司回应，文件与现场证词交错。",
+        "“Water and power”：日用水 475 万加仑≈1.4 万户、三厂 1,640 万加仑、超纯水 1,000 需 1,600 加仑、旱情与电价。",
+        "“Don’t give up”：Peoria 居民逼退 Amkor 迁址，工会与社区推动；以 Orosco 的 “Stick together” 收尾。"
+      ],
+      "devices": [
+        "场景对切：35,000 人的 Semicon West vs 一英里外不到 100 人的 Dark Side 会场。",
+        "分母换算：475 万加仑/日≈14,000 户用水；1,000 加仑超纯水最多耗 1,600 加仑市政水。",
+        "文件入稿：8-K、FOIA 取得的 CHIPS 合同、州监管罚单与公司回应。",
+        "居民特写：Kathy、Cheryl、Bea 三人互接话、银项链与手势；匿名工人 Farhan。"
+      ],
+      "lesson": "每写一项产业利好，就给一名受影响居民和一个可核实的环境数字。",
+      "quote": "Put simply, access to water and power are matters of survival, perhaps more starkly here than in most places."
+    },
+    {
+      "id": "WIRE12",
+      "title": "Why It’s Impossible for Most Small Businesses to Manufacture in the US",
+      "author": "Zeyi Yang",
+      "outlet": "WIRED",
+      "date": "2025-04-14",
+      "url": "https://www.wired.com/story/tariffs-small-businesses-why-make-things-in-china/",
+      "length": "medium",
+      "opening_move": {
+        "summary": "首句介绍达拉斯小企业主 Allen Walton 刚卖光一款执法与侦探用监控摄像头；第二句说这本该是好消息；第三句用“但”把关税不确定性砸下来：卖光了却不知该不该补货。它先把一个反常识的经营困境放到读者手里，再带进宏观经济。",
+        "excerpt": "But thanks to the Trump administration’s ever-shifting tariff policies, Walton says he doesn’t know if he should replenish his stock."
+      },
+      "structure": [
+        "达拉斯小企业主 Allen Walton 的“卖光却不敢补货”悖论开场，接 145% 新关税与他的产品主要产自中国。",
+        "先交代采访范围：十多位企业主，从小店到年营收过亿美元品牌；抛“中国制造仍是世界金标准”的反常识判断。",
+        "“The Myth of Cheap Prices”：低工资≠低质，用 Goodfit 做谜题被本地厂报三倍价、专业度、起订量、小单与产业带解释。",
+        "“One-Stop Shop”：纹身针盒、Beilun 3,000 家模具厂、Gaoyou 1,300 家路灯厂、shanzhai，写清“完整生态”。",
+        "“Factories Won’t Appear Overnight”：$8–10M 建线、技能、设备、移民与全球分工；再回 Walton 与每周变化的关税。",
+        "以 Dieux 创始人的“在员工或顾客之间二选一”收束，留而未决。"
+      ],
+      "devices": [
+        "倒置的“好消息”：卖断货反而不知是否补货，用经营悖论开场。",
+        "反常识拆解：低工资≠低价；熟练工、模具、供应商集群与柔性小单才是壁垒。",
+        "具体商品与集群数字：纹身针盒、EVA 包、谜题、Beilun/Gaoyou。",
+        "众声合唱：从 SpyGuy 到 Tattz、Bogg、Dieux，用企业家口述串起同一处境。"
+      ],
+      "lesson": "查“为何不能替代”时，写清技能、模具和供应商集群，而非只谈工资。",
+      "quote": "Once an industry is gone, once you lose this broader ecosystem, then it's really, really hard to bring back."
+    }
+  ]
+}

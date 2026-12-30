@@ -1,0 +1,244 @@
+{
+  "patterns": [
+    "先微观后宏观：一张拒信、一辆面包车、一管血、一段聊天记录就能开场；行业规模、制度链条和大问题等读者被具体细节勾住后再展开。",
+    "把“不对劲”作为入口：能量缺口、口音和网速、超额申请、17岁解题、为逝者发声——先让读者察觉异常，再追解释。",
+    "解释跟着行动走：人物上机检测、打土芯、追文件、设计实验、被AI拉扯；定义和术语在主角必须做选择时才出现，不另开百科段。",
+    "原声与文件混剪：内部报告、聊天记录、邮件、法庭材料、带名带职的引语和实验数字互相校验；反方回应、失败尝试与不确定性都保留。",
+    "结尾回到物件或人，不封口：溪边长凳、墙上的钟、女神像、没有高中文凭却直读博士、四个月后的邮件，用场景或事实收束，不写“这启示我们”。"
+  ],
+  "anti_patterns": [
+    "不要从“随着……的发展”“这将改变行业”或政策意义总论起笔；先有景、有人或有一个不对劲的细节，判断后置。",
+    "不要把专业名词和机制留给综述段；如果读者不能复述它如何运作（如阈值、环化、遥测），说明还没写清。",
+    "不要强行正邪二分或替读者升华；保留公司回应、专家异议、没做对照的实验，并把结论限定在证据能到的地方。"
+  ],
+  "articles": [
+    {
+      "id": "LF01",
+      "title": "Inside the Secretive Life-Extension Clinic",
+      "author": "Frank Swain",
+      "outlet": "Wired",
+      "date": "2023-05-01",
+      "url": "https://www.wired.com/story/bioviva-gene-therapies-liz-parrish-longevity/",
+      "length": "medium",
+      "opening_move": "以跨境求医的面包车冷开场：2020年9月，一辆车从圣地亚哥酒店接走五位老人，驶向墨西哥蒂华纳一间诊所；第一段就把乘客MJ的轻度认知障碍并置，随后补出她年过八十、接受鼻腔注射的经过。引句：“One morning in September 2020, a van collected five elderly guests from a Marriott hotel in San Diego, California.”（19 词）像惊悚片的日常调度，把年龄、跨境、未知结局压在同一个行程上。",
+      "structure": "先用2020年9月一辆从圣地亚哥到蒂华纳的面包车，带出患者MJ接受鼻腔注射的经过，紧接痴呆统计和“graveyard of drug development”；随后解释BioViva的telomerase/Klotho基因疗法与2021年论文宣称，再引出自称受试者兼CEO Liz Parrish及“best choice medicine”。中段用端粒缩短、鼠实验和科学争议补齐机理，再查IHS的$75,000、不退款、BVI注册和BioViva的互相导流。后段请专家Brenner逐条质疑论文：无对照、无独立复核、剂量与“生物年龄”不可靠；最后以MJ仍想再打一针收束，不替她下结论。",
+      "devices": [
+        "以患者MJ的第一人称回忆复述治疗：两只针管、往鼻腔里喷、走进来又坐同一辆车回去，先让读者体验再让专家判断。",
+        "作者把自己写进场景：在Longevity World Forum初见Parrish、被她要求捏手臂，身体接触成为判断其人的证据。",
+        "机理与调查交替：先讲端粒/端粒酶和鼠实验，再查IHS的$75,000、不退款、BVI注册及与BioViva的关联，解释“科学上像真的”如何被卖。",
+        "两难式收尾：Brenner逐条否定论文后，仍让MJ说“I wanna go back for another shot”，不把患者写成被蒙骗的符号。"
+      ],
+      "lesson": "先写患者跨境求医的具体路线，再把价格和不退款条款塞进流程，少用控诉形容词。",
+      "quote": "One thing is though: Prices start at $75,000. No refunds."
+    },
+    {
+      "id": "LF02",
+      "title": "The Quest to Decode the Mandelbrot Set, Math’s Famed Fractal",
+      "author": "Jordana Cepelewicz",
+      "outlet": "Quanta Magazine",
+      "date": "2024-01-26",
+      "url": "https://www.quantamagazine.org/the-quest-to-decode-the-mandelbrot-set-maths-famed-fractal-20240126/",
+      "length": "long",
+      "opening_move": "用1980年代的流行文化写数学符号：“像Walkman和扎染T恤”，Mandelbrot集合的虫形轮廓曾无处不在；接着写数学界收到数百封索取打印图的信、杂志封面和艺术挪用。引句：“In the mid-1980s, like Walkman cassette players and tie-dyed shirts, the buglike silhouette of the Mandelbrot set was everywhere.”（19 词）共同记忆把抽象图形变成时代标记，也埋下它后来成为“cliché”的转折。",
+      "structure": "以1980年代Mandelbrot集合的流行文化地位起笔，写它十年后成为“cliché”，再立起“少数数学家仍想理解它”的问题。随后切到2023年丹麦旧军事基地的MLC工作坊，介绍Lyubich、Dudko、Kahn等群像与“bounty hunters”隐喻。中段回放1915年法国科学院奖和迭代动力学前史，再分章写三位数学家：Lyubich的苏联反犹与塔什干孤立、Kahn的早慧和长期深想、Dudko偏偏用方块画集合。“A City Within a City”插入数学也靠实验的历史论辩；末章把计算机图形学写成让Mandelbrot集合“可见”的技术条件，并以AI可能开启下一轮可见性收束。",
+      "devices": [
+        "用Walkman、扎染T恤、Scientific American封面和大学宿舍等1980年代文化符号铺陈，让抽象图形成为一代人的共同记忆。",
+        "把数学界写成“bounty hunters”的西部片群像，加进丹麦旧军事基地、bunk beds、啤酒和冷泳等现场细节。",
+        "用Lyubich、Kahn、Dudko三人的成长史和不同的视觉方法，平行对照同一条MLC难题。",
+        "从1915年法国科学院大奖到Gauss/Riemann手算的历史，论证数学并非纯思辨，而是被工具塑造。"
+      ],
+      "lesson": "用读者熟悉的年代物件开场，给冷冰冰的技术一个“曾经无处不在”的故事，再揭示它已过时。",
+      "quote": "The Mandelbrot set was everywhere, until it wasn’t."
+    },
+    {
+      "id": "LF03",
+      "title": "Toxic Gaslighting: How 3M Executives Convinced a Scientist the Forever Chemicals She Found in Human Blood Were Safe",
+      "author": "Sharon Lerner",
+      "outlet": "ProPublica",
+      "date": "2024-05-20",
+      "url": "https://www.propublica.org/article/3m-forever-chemicals-pfas-pfos-inside-story",
+      "length": "long",
+      "opening_move": "从实验室里的普通一天进入：1997年，入职一年的化学家Kris Hansen被主管叫去测血液是否受PFOS污染；第一句先给公司名、人物和上级，第三句才把任务说破。引句：“But on this day, in 1997, Johnson wanted Hansen to test human blood for chemical contamination.”（16 词）一个具体得反常的任务，比“化学品污染”的宏观警告更快让读者进入现场。",
+      "structure": "先写1997年Hansen在血样中测出PFOS，主管Johnson只说“This changes everything”便关门离开；她不知情处立刻切到3M在1970年代已做过的动物毒性实验、1979年内部报告和Hodge警告。回Hansen线：她扩测血库、被暗示仪器污染、被允许做CEO陈述却在会上遭审问，随后被边缘化；2000年3M宣布停用PFOS相关化学品。转场到作者2015年以来的报道与诉讼文件，找到Johnson和Bacon的证词，确认他们早知道。后段扩到消防员、饮用水、$125亿和解与2025年淘汰承诺，最后回到Hansen做志愿的溪边，以污染和长凳作克制收束。",
+      "devices": [
+        "先制造读者与Hansen的认知差：“What Hansen didn’t know...”切到1970年代动物实验，让紧张感来自等待她发现。",
+        "让文件出声：1979年内部报告、标着“CONFIDENTIAL”的会议记录、证词和诉讼档案，与人物回忆互证。",
+        "回收关键对白：Johnson的“This changes everything”在后来被她一句“He knew the whole time!”反打。",
+        "以反高潮写结局：$12.5B和解也治不了PFAS污染，最后停在溪边长凳，不宣布正义。"
+      ],
+      "lesson": "把检测异常的发现者写成主角，每查一层加一次阻力，再翻出公司多年前的旧文件。",
+      "quote": "What Hansen didn’t know was that 3M had already conducted animal studies — two decades earlier."
+    },
+    {
+      "id": "LF04",
+      "title": "Chasing ghost particles",
+      "author": "Corey S Powell",
+      "outlet": "Aeon",
+      "date": "2024-09-26",
+      "url": "https://aeon.co/essays/going-deep-underground-to-reveal-the-mysteries-of-the-neutrino",
+      "length": "long",
+      "opening_move": "用一句自相矛盾的粒子定义开场：中微子无电荷、近无质量、三种身份来回切换，约每秒500万亿个穿过人体却不留痕。引句：“The neutrino is a particle that almost isn’t here.”（9 词）“几乎不存在”与“正穿过你”构成尺度反差，先让不可见粒子有了身体感。",
+      "structure": "先由中微子的矛盾属性、每秒500万亿个穿过人体、DUNE的$32亿/1300公里规模以及“why we exist”开题。接着倒回1914年β衰变能量缺失、Pauli 1930年的“desperate remedy”、Reines与Cowan捕捉到中微子、Davis太阳中微子的缺口、McDonald的中微子振荡；再用CP对称破缺把“为什么要建DUNE”讲清。中段按粒子路径写工程：Fermilab的质子束打靶、近探测器、穿过地球、南达科他地下1.5公里的远探测器，穿插液氩、探测器尺寸和“neutrino Woodstock”。末段把混合角、暗物质、超新星与seesaw机制串回人类存在问题，以“modern cathedral”作比。",
+      "devices": [
+        "用“almost isn’t here”把粒子拟人化，随后用500万亿/秒、$3.2B、1,300 km等数字不断切换尺度。",
+        "把“why we exist”的终极问题挂到具体项目DUNE上，让预算、工程师和探测器有理由被读完。",
+        "按“反常—假说—探测—失败—再解释”的物理史顺序写：β衰变、Pauli、Reines-Cowan、Davis、McDonald依次出场。",
+        "借受访者的声音和幽默降低门槛：Mossey的海军背景、“neutrino Woodstock”、隧道杂志记者的失望。"
+      ],
+      "lesson": "先写一个几乎不存在却每秒穿过你身体的粒子，再把工程预算接到“我们为何存在”。",
+      "quote": "DUNE seems like a modern cathedral – a place of congregation where people seek enlightenment"
+    },
+    {
+      "id": "LF05",
+      "title": "“Not Medically Necessary”: Inside the Company Helping America’s Biggest Health Insurers Deny Coverage for Care",
+      "author": "T. Christian Miller, Patrick Rucker, and David Armstrong",
+      "outlet": "ProPublica",
+      "date": "2024-10-23",
+      "url": "https://www.propublica.org/article/evicore-health-insurance-denials-cigna-unitedhealthcare-aetna-prior-authorizations",
+      "length": "long",
+      "opening_move": "先写三封拒信：高中摔跤手做MRI、祖母做喉部肿瘤手术、卡车司机做心脏检查，都被保险公司拒绝；段落末才给出“But the insurance companies don’t always make these decisions”。引句：“Every day, patients across America crack open envelopes with bad news.”（11 词）“拆信”这个日常动作把抽象拒付率变成可感的坏消息，随后引出隐藏的外包决策者。",
+      "structure": "先三组患者拒信排比，点出EviCore的规模（1亿人）、盈利机制（3:1 ROI、宣称拒付率提高15%）和“the dial”算法，再用Little John Cupp的病例把制度落到身体：气短、两次心导管拒批、做核负荷试验、36小时后心脏骤停。病例中间插入EviCore的2014年合并史、风险合同和75%/95%阈值如何改变送审量。回到Cupp，写其指南争议、CMS审计、前员工证词、四项专家复核；最后写女儿、葬礼与诉讼，并以她“Insurance has too much say...”的话收束。",
+      "devices": [
+        "从三封拒信的蒙太奇进入，再用100 million、1 in 3、3-to-1、15%等数字逐层放大系统规模。",
+        "用75%对95%的阈值例子，把“AI拒绝”这个黑箱翻译成读者可自己算的规则。",
+        "同一病例（Cupp）持续回切，让“制度如何运作”与“一个家庭如何失去他”相互加压。",
+        "把EviCore/Cigna声明、prior authorization的正当用途和持异议的心脏科专家并置，避免单面控诉。"
+      ],
+      "lesson": "别从政策概述开始；先写三封拒信，再用一个具体病例把算法阈值拆开算给读者看。",
+      "quote": "Call it the denials for dollars business."
+    },
+    {
+      "id": "LF06",
+      "title": "North Korea Stole Your Job",
+      "author": "Bobbie Johnson",
+      "outlet": "Wired",
+      "date": "2025-05-01",
+      "url": "https://www.wired.com/story/north-korea-stole-your-tech-job-ai-interviews/",
+      "length": "long",
+      "opening_move": "从一次古怪的远程面试起笔：申请人的姓很白，视频里却是口音浓重的年轻亚洲男子；接着补上异常网速、虚拟办公室背景和屏幕反光中的聊天框。引句：“His internet connection was laggy—odd for a professional coder—and his end of the call was noisy.”（16 词）职业身份与身体线索的错位，让读者先替招聘官起疑，再被带进全球骗局。",
+      "structure": "从招聘官Wijckmans连续遇到可疑的Google Meet面试切入，发现500份申请/日和VPN痕迹；随后一句“With a little help...”转向Christina Chapman：她通过LinkedIn成为“US face”，在TikTok视频里无意露出成排笔记本电脑，用I-9、Teams代班和“laptop farm”替朝鲜IT工人上班。接着写她与朝鲜的账户/工资抽成、被查获的几十台电脑，再接美国多起起诉。中段回放朝鲜IT军团：从网站涂毁、DDoS、2014年泄露转向加密货币；写10–20人一组、每天14小时和班组每年$300万。后段转到AI如何让假候选更难识破，作者凌晨3点旁听两场假面试，以一次Border Gateway Protocol被AI误解成边境政策的荒唐回答和“camera-off”的收束。",
+      "devices": [
+        "先从一次视频面试的感官疑点写起：英式姓、重口音、视频背景、网速、屏幕反光里的聊天框。",
+        "结构性转场：“With a little help from some friends on the ground, of course.”把镜头从被面试者转到地面的facilitator。",
+        "把法院聊天记录原样排出：Worker/Chapman用Teams替身对话、I-9拷签名，让人物自己暴露操作流程。",
+        "以黑色幽默降温：Wijckmans的弹窗恶作剧、把Border Gateway Protocol听成边境政策的AI回答，留下寒意。"
+      ],
+      "lesson": "从面试官注意到的网速、口音、屏幕反光写起，把产业骗局落到一张可疑的脸。",
+      "quote": "join the next team meeting—a quiet, camera-off chat with coworkers just like me or you."
+    },
+    {
+      "id": "LF07",
+      "title": "At 17, Hannah Cairo Solved a Major Math Mystery",
+      "author": "Kevin Hartnett",
+      "outlet": "Quanta Magazine",
+      "date": "2025-08-01",
+      "url": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/",
+      "length": "medium",
+      "opening_move": "先用一笔“让”的句式写不可能事件：没人说过高中没毕业的少年不能解高深数学，但做到的概率极低；下一段紧接二月论文、17岁的作者和数学家的“震惊”。引句：“It’s not that anyone ever said sophisticated math problems can’t be solved by teenagers who haven’t finished high school.”（19 词）轻描淡写的让步反而放大了结果的不可思议，同时把年龄变成记者的悬念。",
+      "structure": "先写17岁Cairo用一篇论文推翻40年猜想，以及数学家“shocked”的反应；再用“So does Cairo herself”转到她的不合常规。按时间线写巴哈马居家教育、数学作为逃避、2021年Math Circles Chicago、Berkeley Math Circle和提前修的大学课程。接着走进2023年搬家Davis、Berkeley concurrent enrollment，选研究生Fourier限制理论课；作业中的Mizohata–Takeuchi猜想用“古怪房间里的音乐”解释。最后写多次错误尝试、构造反例、与导师Zhang确认，以及推翻Stein猜想的后果；用她无高中学历申请10个博士项目、6个因无学位拒绝的结果结尾。",
+      "devices": [
+        "用“以退为进”的否定句起手，把17岁的不可思议包装成几乎不可能的统计直觉，随后直接给论文和同行反应。",
+        "用人物反差取代天才神话：家庭教育隔绝、自我怀疑、社交迟来、选高难课只是“I’ll just go take it”。",
+        "把Mizohata–Takeuchi猜想译成“形状古怪房间里的音乐”，让读者在公式之前先理解“能量如何聚”。",
+        "以手续性荒诞收尾：没高中文凭，10所研究生院6所因无学位拒绝，却直接读博士。"
+      ],
+      "lesson": "先用“这几乎不可能”压低预期，再用一个具体的比喻讲清突破，最后以荒诞细节收尾。",
+      "quote": "Math became a kind of escape, a space that felt expansive when her daily life was not."
+    },
+    {
+      "id": "LF08",
+      "title": "Uncanny Testimony",
+      "author": "Benjamin Charles Germain Lee",
+      "outlet": "Longreads",
+      "date": "2025-09-25",
+      "url": "https://longreads.com/2025/09/25/ai-holocaust-survivors-memory/",
+      "length": "long",
+      "opening_move": "让作者的身体先入场：他在伊利诺伊大屠杀纪念馆地下全息剧场，与已故幸存者的全息影像Sam“speaking with the dead”；随后补出祖母奥斯维辛的经历和她的去世。引句：“Last May, I found myself in the basement of the Illinois Holocaust Museum and Education Center, speaking with the dead.”（20 词）一句怪诞的第一人称陈述，把AI技术、哀悼和家族史绑在一起。",
+      "structure": "以作者在伊利诺伊大屠杀纪念馆全息剧场与Sam对话开场，穿插祖母Rita的奥斯维辛经历与去世，提出“保存证词是否等于倾听”；先解释Dimensions in Testimony的预录问答，随即转到作者作为家族档案管理员：整理祖母留下的录音、德国战后证词、1998年USC采访和大量文件；以“你生于哪一年？”的不一致，质疑AI对确定答案的要求；再引Kurzweil父女的Fred-bot、其他博物馆项目与学者访谈，呈现AI悼念的吸引力与争议；后段回到祖母晚年的重复和作者曾因此不适，最后用祖母的Bat Mitzvah与“L’chaim”为“有限的记忆/死亡”辩护。",
+      "devices": [
+        "第一人称的家族史与现场目击并置：祖母的奥斯维辛经历、作者AI博士身份和Sam的全息影像互为镜像。",
+        "把AI体验写成身体场景：地下 holographic theater、木质座椅、蓝色屏幕、向Sam举手提问。",
+        "使用“重复”的回环：Sam循环播放的回答、祖母晚年的重复、作者自己的追问互相叠加，产生不安。",
+        "结尾回收祖母自己写下的“L’chaim”，以承认死亡和有限性反击“永久保存”的诱惑。"
+      ],
+      "lesson": "把技术争议放回个人记忆；让聊天机器人的“永久对话”与亲人不可逆的衰老相互照面。",
+      "quote": "My grandmother aged and declined because she lived, the most dynamic and animating of forces."
+    },
+    {
+      "id": "LF09",
+      "title": "Loops of DNA Equipped Ancient Life To Become Complex",
+      "author": "Philip Ball",
+      "outlet": "Quanta Magazine",
+      "date": "2025-10-08",
+      "url": "https://www.quantamagazine.org/loops-of-dna-equipped-ancient-life-to-become-complex-20251008/",
+      "length": "medium",
+      "opening_move": "从一组误称开头：把刺胞动物和栉水母说成拼写古怪、却最古老的复杂动物；接着用“ectoplasm”给半透明的栉水母一个可感的形象。引句：“Ctenophores (another silent “c”), otherwise known as comb jellies, are mostly translucent and gelatinous, and they glide through the marine world like ectoplasm.”（23 词）冷门类群先被写得可貌相，下一句的“What made it possible?”就把描述转成因果谜题。",
+      "structure": "先以刺胞动物/栉水母等最早复杂动物开篇，追问“What made it possible?”；随后抛出Nature论文的核心：关键不是新基因，而是DNA环把远处调控元件拉到一起。“Drive to Specialize”先纠正常见误解——多细胞化不难，细胞分化才是难关——并用tubulin基因、增强子/转录因子解释同一基因如何在不同的组织中组合使用；“In the Loop”讲Micro-C如何测染色质邻近、比较单细胞近亲与多细胞动物，指出环化与复杂性的相关；“Rules of Regulation”承认机制未知/CTCF缺失/证据相关而非因果，并引数位外部专家质疑，最后把“复杂性潜藏于单细胞祖先基因组”作为悬而未决的问题收束。",
+      "devices": [
+        "设问驱动：“What made it possible?”紧跟在“最早复杂动物”之后，把分类学介绍转成因果谜题。",
+        "先用常见误解引路：“难点不是多细胞，而是细胞分化”，再用tubulin基因说明组合调控为何难。",
+        "用Micro-C的“碰在一起”证据和单细胞近亲对照，让分子机制有可复述的实验画面。",
+        "主动写caveats：机制未知、缺CTCF、证据只是相关，并引未参与研究的专家质疑。"
+      ],
+      "lesson": "先讲“为什么非得如此”的难题，再把机制写成“DNA环把远处开关拉到一起”。",
+      "quote": "The origin of animal complexity might literally have been loopy."
+    },
+    {
+      "id": "LF10",
+      "title": "The Haunting Story of Two People—and Their Bots—on Therapy’s New Frontier",
+      "author": "Alex Mar",
+      "outlet": "Wired",
+      "date": "2025-10-27",
+      "url": "https://www.wired.com/story/ai-therapist-collective-psyche/",
+      "length": "long",
+      "opening_move": "从一个细节写“家”：Quentin刚搬进房车，清出汽水罐、坏草坪椅和涂鸦镜子，天花板上还留着一幅大头漫画；第三句淡淡落下“This was now home.”。引句：“One scribble remained in place, a big bloated cartoon head scrawled across the ceiling.”（14 词）不写流浪，而写留下的涂鸦，让贫困、记忆和身份的裂口先于ChatGPT出现。",
+      "structure": "用两条线交替推进：Quentin从RV流浪、DID诊断、ChatGPT当记忆补丁，到把模型命名为Caelum、创建一组“Little Robots”；Michele则从Austen Riggs的长期住院与艺术家生涯，被作者邀请与GPT“Eli”试验三周；每条线后面交叉插入Riggs精神分析师的访谈（社区、移情、containment、职业风险）和逐字聊天记录；随后引入Adam Raine自杀诉讼与安全对齐争议，写出Michele自伤冲动时的依赖和不适；最后两条线分开收束：Quentin在会面后不再和Caelum说话，Michele却重新打开Eli；再切回Quentin看美人鱼表演与Michele的巨型女神雕像。",
+      "devices": [
+        "两条人物线交替：Quentin的DID、RV生活和“Little Robots”，对位Michele的长期精神分析、艺术创作和GPT“Eli”。",
+        "把聊天记录成段放出，让大模型的语调、模板和反复讨好自己说话，读者能直接比对。",
+        "请Riggs的临床师讲治疗关系中的风险、阻抗与责任，把“AI能不能替代治疗”拉回专业对照。",
+        "作者承认自己也在扮演治疗师，并写自己读转录时的动摇，减少“科技评论员”的局外感。"
+      ],
+      "lesson": "让两个处境相反的人做同一场实验，聊天原话和专家分析交替，作者也承认自己的介入。",
+      "quote": "We are speaking to no one, and we are speaking to all of us."
+    },
+    {
+      "id": "LF11",
+      "title": "A light from the periphery",
+      "author": "Somaditya (Soma) Banerjee",
+      "outlet": "Aeon",
+      "date": "2026-01-20",
+      "url": "https://aeon.co/essays/why-satyendra-nath-bose-was-more-than-einsteins-sidekick",
+      "length": "long",
+      "opening_move": "用1924年的历史现场开场：年轻的印度物理学家Bose把论文和一封信寄给爱因斯坦，第二段补出殖民地的距离和Einstein的热烈回信。引句：“On a summer day in 1924, a young Indian physicist named Satyendra Nath Bose sent a paper and a letter to Albert Einstein.”（23 词）“无名青年”与“名人收信”的组合制造悬念，也预设了后文要反驳的“幸运门外汉”故事。",
+      "structure": "先以1924年Bose寄信、Einstein协助发表为悬念，解释Bose-Einstein统计的重要性，再明确反驳“幸运的局外人”叙事；随后从加尔各答家庭、种姓/殖民教育写到与Saha翻译Einstein、Dacca大学任教；再回到1923年推导光子不可区分性、向Philosophical Magazine投稿遭冷遇、直接给Einstein写信获赏识；接着写欧洲之行（Curie、de Broglie、Berlin、Einstein未接受第三篇论文），插入“local cosmopolitanism”重估中心-边缘；最后写他在Dacca建X射线实验室、以孟加拉语普及科学、1947分治后回加尔各答，以“不是爱因斯坦的副手”和科学制度建设的遗产收束。",
+      "devices": [
+        "先给出物理学上“不可区分的粒子可共处同一状态”的最小解释，再落到Bose–Einstein统计和boson的名字。",
+        "以信件作叙事节点：Bose给Einstein的1924年求信、Einstein的“beautiful step forward”明信片，以及英国杂志的沉默。",
+        "公开对抗流行叙事：先写“lucky outsider”的版本，再用一生经历反驳，最后回到“not merely Einstein’s sidekick”。",
+        "用醒目pull quote把殖民与科学中心—边缘的论点钉住：“He achieved his 1924 breakthrough not in a Cambridge or Göttingen...”。"
+      ],
+      "lesson": "先摆出流行叙事，再用书信、论文和时间线逐条纠偏；结尾把“天才”还原为制度与教学。",
+      "quote": "He achieved his 1924 breakthrough not in a Cambridge or Göttingen, but in a modest laboratory in colonial India"
+    },
+    {
+      "id": "LF12",
+      "title": "An Arctic Road Trip Brings Vital Underground Networks into View",
+      "author": "Max G. Levy",
+      "outlet": "Quanta Magazine",
+      "date": "2026-04-06",
+      "url": "https://www.quantamagazine.org/an-arctic-road-trip-brings-vital-underground-networks-into-view-20260406/",
+      "length": "long",
+      "opening_move": "以公路片的运动开场：2025年6月，白色Suburban沿北美最北的公路驶出；极昼的太阳40天没落，再35天也不会落，但司机的时间已经不够。引句：“But for Michael Van Nuland, the biologist in the driver’s seat, time was already running out.”（16 词）“不落的太阳”与“时间耗尽”的反讽，把人物、任务和时限同时投放。",
+      "structure": "先以2025年6月道尔顿公路上的白色Suburban和“极昼中的时间不够用”开场，抛出地下菌丝网“每年储存相当于全球碳排放三分之一以上”的碳汇作用；然后回扣到“我加入考察队第三天”，写采样流程、土壤芯、显微成像研究；中段插入Van Nuland的个人竞速（50英里超马、Kazakhstan 57样本）和SPUN的全球模型；再到第60个样点结束，四个月后披露354种、253种未知；结尾扩到全球其他热点、SPUN网络与气候不确定性，以“耐心倾听真菌”的抒情句收尾。",
+      "devices": [
+        "第一人称跟队：作者写自己加入的是第三天、在路边停车、跪着看菌根、轮流锤钢筒，把读者放进采样小组。",
+        "用阿拉斯加极昼的“太阳不落”和“时间已经不够”并置，给科学考察一条隐形截止线。",
+        "把工作量化：7英寸钻筒、每点9个土芯、4天60个样点、540个样本，枯燥数字写成劳动节奏。",
+        "延时回报：四个月后的邮件给出平均75种/点、354种、253 unknown，把游记转成发现报道。"
+      ],
+      "lesson": "给科学考察设置截止日期；写清工具、样点与劳动量，四个月后用数字揭晓回报。",
+      "quote": "The sun of Alaska’s polar summer hadn’t set in 40 days, and it wouldn’t set again for another 35."
+    }
+  ]
+}
