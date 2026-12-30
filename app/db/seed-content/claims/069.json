@@ -83,6 +83,19 @@
         "c-catl-661gwh"
       ],
       "note": "0.25 ÷ 661 = 0.0378%，稿中写 0.04%"
+    },
+    {
+      "id": "c-gotion-ratio",
+      "value": 8,
+      "unit": "x",
+      "basis": "国轩高科筹备中的 2 GWh 量产线 ÷ 宁德时代 250 MWh 研发线 = 8 倍",
+      "asOf": "2026-12-17",
+      "kind": "derived",
+      "from": [
+        "c-gotion-2gwh",
+        "c-catl-250mwh"
+      ],
+      "note": "2 ÷ 0.25 = 8；稿中以 eight times the nominal capacity / 八倍出现"
     }
   ]
 }
