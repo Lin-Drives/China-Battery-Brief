@@ -36,7 +36,7 @@ The approval requires a fresh environmental review if construction starts more t
 <!-- k:#6B6558|THE TAKE -->
 ## CATL's 250 MWh line is a process test at 3,425 packs a year
 
-At 730 Wh a cell and 100 cells a pack, 250 MWh a year is 3,425 packs. At about 73 kilowatt-hours per pack and one pack per car, they would equip about 3,400 vehicles. That is 0.25 GWh a year, 0.04% of the 661 GWh CATL sold in 2025[^5]. At this size, the line matters for yield and vehicle data, not for shipments. China Battery Net reports that draft standards for solid-state battery performance and life are due to be released for comment by the end of 2026[^4].
+At 730 Wh a cell and 100 cells a pack, 250 MWh a year is 3,425 packs. At about 73 kilowatt-hours per pack and one pack per car, they would equip about 3,400 vehicles. That is 0.25 GWh a year, 0.04% of the 661 GWh CATL sold in 2025[^5]. At this size, the line is built to produce evidence rather than shipments: yield, performance and vehicle-installation data. The yardstick for those numbers is still being written: China Battery Net says draft standards for solid-state battery performance and life are due for comment by the end of 2026[^4]. Until then, the approval's own label stands: a 250 MWh "new-type battery" line, with no new capacity.
 
 ---
 
