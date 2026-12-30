@@ -5,7 +5,7 @@
 | 文件 | 用途 | 输出 |
 |---|---|---|
 | `writer.md` | 写稿人：把主编裁决的选题写成中英双语稿（英文事实母本 + 中文重写）与 claims 台账 | 落盘稿件 + 一个回执 JSON |
-| `content-reviewer.md` | L3 复核：抽取 / 中英对齐 / 语感，三遍独立执行 | 一个 JSON 对象，含 `passA` / `passB` / `passC` 与 `verdict` |
+| `content-reviewer.md` | L3 复核：编辑读稿（含 100 篇的尺子）/ 抽取 / 中英对齐 / 语感，四遍独立执行 | 一个 JSON 对象，含 `passZ` / `passA` / `passB` / `passC` 与 `verdict` |
 | `scan-editor.md` | 素材责任编辑：复核当周 raw 素材，整合成事件、判断增量、找出新热点并给选题判断 | 一个 JSON 对象，含 `material_health` / `stories` / `hotspots` / `lead_recommendation` / `verdict` |
 
 `writer.md` 的 28 条撰稿原则来自 `docs/writing/` 的 100 篇科技长文读后：篇目见 `docs/writing/corpus-100.md`，逐篇笔记见 `docs/writing/raw-*.json`，读后总论见 `docs/writing/README.md`。
@@ -56,5 +56,5 @@ app/db/seed-content/issue-063.md 与 app/db/seed-content-zh/issue-063-zh.md，�
 
 - `dev/review.mjs`：机械项（段首空转、单句成段、元话语、配图、脚注、中英单位）。
 - `dev/claims.mjs`：数字台账与来源引句。
-- `content-reviewer.md`：只有模型能做的判断（抽取、对齐、语感），且必须绑定原文片段。
+- `content-reviewer.md`：只有模型能做的判断（编辑读稿 + 100 篇尺子、抽取、对齐、语感），且必须绑定原文片段。
 - `writer.md`：写稿人身份、权限边界与完稿检查；写稿不改主线，不给自己定稿。
