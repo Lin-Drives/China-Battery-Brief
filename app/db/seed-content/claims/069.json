@@ -1,0 +1,88 @@
+{
+  "issue": 69,
+  "note": "L2 claim ledger for No.069. Energy-unit figures are registered below with source URL and verbatim quote. The remaining load-bearing figures in the drafts (Rmb261m, Rmb265m, 10 months, 75 staff, 7,200 h/yr, 730 Wh per cell, 100 cells per PACK, 10 Ah, 20 Ah, 500 Wh/kg, 400 Wh/kg, 90%, 39%) are outside claims.mjs unit parsing and are checked in dev/review.mjs and by the content reviewer. Derived entries record the arithmetic used in the drafts; 'from' ids are the claim inputs, not additional sources.",
+  "claims": [
+    {
+      "id": "c-catl-250mwh",
+      "value": 0.25,
+      "unit": "GWh",
+      "basis": "宁德时代新型动力电池生产项目年研发能力（250 MWh）",
+      "asOf": "2026-12-16",
+      "kind": "source",
+      "url": "http://sthjj.ningde.gov.cn/zfxxgkzl/zc/qtzdgkwj/202612/t20261224_2518952.htm",
+      "quote": "形成年产约250MWh新型电池研发能力,不新增产能",
+      "note": "批复原文为 250 MWh；claims.mjs 按 0.001 折算为 0.25 GWh 后匹配"
+    },
+    {
+      "id": "c-catl-661gwh",
+      "value": 661,
+      "unit": "GWh",
+      "basis": "CATL 2025 年锂电池销量",
+      "asOf": "2026-03-10",
+      "kind": "source",
+      "url": "https://www.catl.com/news/9654.html",
+      "quote": "公司全年锂电池销量达661GWh，同比增长39%",
+      "note": "2025 年年度报告新闻稿；同比增速 39%"
+    },
+    {
+      "id": "c-gotion-2gwh",
+      "value": 2,
+      "unit": "GWh",
+      "basis": "国轩高科金石全固态电池量产线（筹备中）",
+      "asOf": "2026-12-17",
+      "kind": "source",
+      "url": "http://www.cbea.com/djgc/202612/297873.html",
+      "quote": "2GWh量产线相关筹备工作",
+      "note": "电池中国网报道，量产线仍在筹备，不是已投产产能"
+    },
+    {
+      "id": "c-catl-cells-year",
+      "value": 342500,
+      "unit": "cells",
+      "basis": "250 MWh ÷ 730 Wh 每颗电芯，取约数",
+      "asOf": "2026-12-16",
+      "kind": "derived",
+      "from": [
+        "c-catl-250mwh"
+      ],
+      "note": "报告表表注：一个电芯大概 730 Wh。250,000 kWh ÷ 0.73 kWh ≈ 342,466 颗，稿中取约 342,500 颗"
+    },
+    {
+      "id": "c-catl-packs-year",
+      "value": 3425,
+      "unit": "packs",
+      "basis": "250 MWh、730 Wh/颗、100 颗/ PACK 换算",
+      "asOf": "2026-12-16",
+      "kind": "derived",
+      "from": [
+        "c-catl-250mwh"
+      ],
+      "note": "报告表表注：100 个电芯装成一个 PACK。342,466 颗 ÷ 100 ≈ 3,425 个 PACK"
+    },
+    {
+      "id": "c-pack-73kwh",
+      "value": 73,
+      "unit": "kWh",
+      "basis": "一个 PACK = 100 颗 × 730 Wh",
+      "asOf": "2026-12-16",
+      "kind": "derived",
+      "from": [
+        "c-catl-250mwh"
+      ],
+      "note": "100 × 730 Wh = 73,000 Wh = 73 kWh；稿中以“73 千瓦时”/“73-kilowatt-hour”出现"
+    },
+    {
+      "id": "c-share-004pct",
+      "value": 0.04,
+      "unit": "%",
+      "basis": "0.25 GWh 占 661 GWh 的比例",
+      "asOf": "2026-12-16",
+      "kind": "derived",
+      "from": [
+        "c-catl-250mwh",
+        "c-catl-661gwh"
+      ],
+      "note": "0.25 ÷ 661 = 0.0378%，稿中写 0.04%"
+    }
+  ]
+}

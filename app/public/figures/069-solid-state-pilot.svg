@@ -1,0 +1,47 @@
+<svg width="960" height="540" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 069 — the permit names a new-type battery line; process steps and equipment orders point to a sulfide all-solid-state pilot line">
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0 H0 V26" fill="none" stroke="#1B2A33" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="540" fill="#0C1017"/>
+  <rect width="960" height="540" fill="url(#grid)" opacity="0.55"/>
+
+  <text x="48" y="38" font-family="Courier,monospace" font-size="18" letter-spacing="2" fill="#8E97A8">FIGURE 01 · THE PAPER TRAIL TO A 2027 CELL</text>
+  <text x="48" y="86" font-family="Georgia,serif" font-size="32" fill="#F4F0E6">A “new-type battery” line with a sulfide paper trail</text>
+  <line x1="48" y1="102" x2="912" y2="102" stroke="#1B2A33"/>
+
+  <text x="48" y="140" font-family="Courier,monospace" font-size="18" letter-spacing="1.5" fill="#F0A832">THE PERMIT · 16 DEC 2026</text>
+  <text x="48" y="188" font-family="Georgia,serif" font-size="32" fill="#F4F0E6">250 MWh/yr</text>
+  <text x="48" y="222" font-family="Georgia,serif" font-size="20" fill="#F4F0E6">RMB 261m · 10-month build</text>
+  <text x="48" y="252" font-family="Georgia,serif" font-size="18" fill="#8E97A8">E1 + E4 workshops · 10,000 m²</text>
+  <text x="48" y="278" font-family="Georgia,serif" font-size="18" fill="#8E97A8">75 staff · 7,200 h/yr</text>
+  <text x="48" y="304" font-family="Georgia,serif" font-size="18" fill="#8E97A8">~730 Wh cell · 100-cell pack</text>
+  <text x="48" y="340" font-family="Georgia,serif" font-size="20" fill="#F0A832">No chemistry is named.</text>
+
+  <line x1="360" y1="120" x2="360" y2="410" stroke="#1B2A33" stroke-width="1.5"/>
+  <text x="384" y="140" font-family="Courier,monospace" font-size="18" letter-spacing="1.5" fill="#F0A832">THE PROCESS CLUES</text>
+  <text x="384" y="178" font-family="Georgia,serif" font-size="18" fill="#F4F0E6">electrolyte slurry mixing</text>
+  <text x="384" y="206" font-family="Georgia,serif" font-size="18" fill="#F4F0E6">warm isostatic pressing ×2</text>
+  <text x="384" y="234" font-family="Georgia,serif" font-size="18" fill="#F4F0E6">hydrogen sulphide abatement</text>
+  <text x="384" y="278" font-family="Georgia,serif" font-size="20" fill="#5ADFC3">RMB 265m equipment order</text>
+  <text x="384" y="306" font-family="Georgia,serif" font-size="18" fill="#8E97A8">isostatic + dry-electrode gear</text>
+  <text x="384" y="346" font-family="Georgia,serif" font-size="18" fill="#F4F0E6">10Ah validated → 20Ah trial</text>
+  <text x="384" y="374" font-family="Georgia,serif" font-size="18" fill="#F4F0E6">target 500 Wh/kg</text>
+
+  <rect x="684" y="128" width="228" height="282" fill="#C9F24B"/>
+  <text x="700" y="162" font-family="Courier,monospace" font-size="18" letter-spacing="1.5" fill="#0C1017">THE READING</text>
+  <text x="700" y="214" font-family="Georgia,serif" font-size="28" fill="#0C1017">Sulfide</text>
+  <text x="700" y="248" font-family="Georgia,serif" font-size="28" fill="#0C1017">all-solid-state</text>
+  <text x="700" y="282" font-family="Georgia,serif" font-size="28" fill="#0C1017">pilot line</text>
+  <text x="700" y="322" font-family="Georgia,serif" font-size="18" fill="#0C1017">Trade press and brokers</text>
+  <text x="700" y="346" font-family="Georgia,serif" font-size="18" fill="#0C1017">read the paper trail</text>
+  <text x="700" y="370" font-family="Georgia,serif" font-size="18" fill="#0C1017">this way. CATL has not</text>
+  <text x="700" y="394" font-family="Georgia,serif" font-size="18" fill="#0C1017">confirmed this route.</text>
+
+  <line x1="48" y1="432" x2="912" y2="432" stroke="#1B2A33" stroke-width="1.5"/>
+  <text x="48" y="462" font-family="Courier,monospace" font-size="18" letter-spacing="1.5" fill="#F0A832">THE 2027 TEST</text>
+  <text x="48" y="494" font-family="Georgia,serif" font-size="18" fill="#F4F0E6">CATL's 27 October guidance: small-batch all-solid-state production is “possible” in 2027.</text>
+  <text x="48" y="520" font-family="Georgia,serif" font-size="15" fill="#5C6675">Sources: Ningde Ecology Bureau 2026-12-16; EIA report; CBEA 2026-12-17; CATL 2026-10-27</text>
+</svg>

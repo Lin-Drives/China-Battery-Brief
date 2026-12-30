@@ -1,0 +1,47 @@
+<svg width="960" height="540" viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="图 069 — 环评只写“新型电池”，工艺工序与设备招标指向硫化物全固态中试线">
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0 H0 V26" fill="none" stroke="#1B2A33" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="540" fill="#0C1017"/>
+  <rect width="960" height="540" fill="url(#grid)" opacity="0.55"/>
+
+  <text x="48" y="38" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="2" fill="#8E97A8">图 01 · 通往 2027 年电芯的纸面证据</text>
+  <text x="48" y="86" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="32" fill="#F4F0E6">一条“新型电池”线，留下的硫化物线索</text>
+  <line x1="48" y1="102" x2="912" y2="102" stroke="#1B2A33"/>
+
+  <text x="48" y="140" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="1.5" fill="#F0A832">环评批复 · 2026-12-16</text>
+  <text x="48" y="188" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="32" fill="#F4F0E6">250 MWh/年</text>
+  <text x="48" y="222" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="20" fill="#F4F0E6">2.61 亿元 · 施工期 10 个月</text>
+  <text x="48" y="252" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#8E97A8">E1、E4 现有厂房 · 1 万平方米</text>
+  <text x="48" y="278" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#8E97A8">新增 75 人 · 年工作 7,200 小时</text>
+  <text x="48" y="304" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#8E97A8">电芯约 730 Wh · 100 颗一包</text>
+  <text x="48" y="340" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="20" fill="#F0A832">没有写化学路线</text>
+
+  <line x1="360" y1="120" x2="360" y2="410" stroke="#1B2A33" stroke-width="1.5"/>
+  <text x="384" y="140" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="1.5" fill="#F0A832">工艺与招标线索</text>
+  <text x="384" y="178" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#F4F0E6">电解质搅拌制浆</text>
+  <text x="384" y="206" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#F4F0E6">温等静压废气 ×2</text>
+  <text x="384" y="234" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#F4F0E6">硫化氢排放控制</text>
+  <text x="384" y="278" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="20" fill="#5ADFC3">2.65 亿元设备招标</text>
+  <text x="384" y="306" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#8E97A8">等静压 + 干法设备</text>
+  <text x="384" y="346" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#F4F0E6">10Ah 验证 → 20Ah 试产</text>
+  <text x="384" y="374" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#F4F0E6">目标 500 Wh/kg</text>
+
+  <rect x="684" y="128" width="228" height="282" fill="#C9F24B"/>
+  <text x="700" y="162" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="1.5" fill="#0C1017">解读</text>
+  <text x="700" y="214" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="28" fill="#0C1017">硫化物</text>
+  <text x="700" y="248" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="28" fill="#0C1017">全固态</text>
+  <text x="700" y="282" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="28" fill="#0C1017">中试线</text>
+  <text x="700" y="322" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#0C1017">电池中国网与券商</text>
+  <text x="700" y="346" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#0C1017">这样读这份纸面材料。</text>
+  <text x="700" y="370" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#0C1017">CATL 未确认这条线</text>
+  <text x="700" y="394" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#0C1017">采用什么化学路线。</text>
+
+  <line x1="48" y1="432" x2="912" y2="432" stroke="#1B2A33" stroke-width="1.5"/>
+  <text x="48" y="462" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" letter-spacing="1.5" fill="#F0A832">2027 年的检验</text>
+  <text x="48" y="494" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="18" fill="#F4F0E6">CATL 10 月 27 日口径：全固态电池 2027 年“有望”小批量生产。</text>
+  <text x="48" y="520" font-family="'Noto Serif SC','Songti SC',Georgia,serif" font-size="15" fill="#5C6675">来源：宁德市生态环境局 2026-12-16；环评报告表；电池中国网 2026-12-17；CATL 2026-10-27</text>
+</svg>
